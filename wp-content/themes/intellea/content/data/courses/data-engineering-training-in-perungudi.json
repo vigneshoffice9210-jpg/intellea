@@ -1,0 +1,665 @@
+{
+ "slug": "data-engineering-training-in-perungudi",
+ "title": "Data Engineering Training in Perungudi",
+ "h1": "Data Engineering <em>Training</em> in Perungudi",
+ "points": [
+  "Build Your Career in Data Engineering with <b>Industry-Focused Training.</b>",
+  "Advance Your Skills with <b>Industry-Recognized Course Certification.</b>",
+  "Gain Hands-On Experience with Python, SQL, &amp; Data Engineering.",
+  "Stay Updated with <b>Modern Tools, Technologies,</b> and Industry Practices."
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{uploads}}/2026/10/Full-Stack-Data-Engineer-Brochure-Career-Ready.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "Data Engineering training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "PySpark",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#e15919\" d=\"M57.646.004c-2.269.064-4.51 1.143-6.384 3.223-1.03 1.146-1.905 2.51-2.63 3.855-1.89 3.54-2.262 7.547-2.962 11.43l-3.852 21.81c-.148.856-.532 1.21-1.3 1.455l-28.268 8.98c-2.06.673-4.125 1.543-5.947 2.7-5.558 3.53-6.38 9.338-2.207 14.438 1.842 2.256 4.216 3.843 6.85 4.996l17.603 7.843c.147.08.304.132.463.162l3.717 2.682s-3.7 40.948 3.246 43.781c-.061-.01-.41-.082-.41-.082s.704.761 2.603.537c1.454.27 1.262.226.074-.01 2.583-.334 7.337-2.497 15.578-10.784a47.396 47.396 0 0 0 1.776-1.676l17.8-19.217 4.163 1.465c.15.207.367.34.714.443l19.823 6.031c2.709.836 5.389 1.448 8.277 1.026 5.156-.755 8.951-5 8.9-10.192-.02-2.28-.82-4.339-1.87-6.324l-13.128-24.898c-.418-.787-.405-1.296.196-2l22.054-25.922c1.428-1.703 2.717-3.529 3.465-5.645 1.643-4.67-.482-8.382-5.33-9.289-2.229-.398-4.427-.188-6.6.385l-31.597 8.395c-.93.25-1.39.075-1.895-.772l-12.9-21.434c-.975-1.615-2.14-3.194-3.477-4.527C62.212.89 59.915-.059 57.646.004zm.944 19.736c.51.358.768.727 1.01 1.125l13.88 23.13c.382.628.725.85 1.485.648l24.443-6.497 5.885-1.54c-.087.493-.302.79-.537 1.068l-20.16 23.672c-.57.688-.623 1.17-.194 1.976l12.743 24.16.585 1.237-.015.02-22.727-6.264-.006-.018-4.298-1.205-25.493 28.256 4.663-37.15-4.184-1.82.008-.007-23.674-9.4c.454-.413.86-.585 1.285-.717l28.777-9.096c.676-.21 1.061-.47 1.125-1.242l.403-2.355 3.875-21.807 1.12-6.174z\"></path></svg>"
+  },
+  {
+   "name": "Delta Lake",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96.8 93.83\"><g><g><path style=\"fill:#00add4;\" d=\"M95.89,77.27L51.45,1.28c-.99-1.7-3.45-1.7-4.44,0L9.23,65.85c-.66,1.14,.53,2.45,1.73,1.89,.49-.23,1.05-.46,1.67-.69v.03s1.02-.4,2.76-.95c1.92-.59,4.03-1.15,5.93-1.62,5.33-1.23,12.33-2.23,18.63-1.19,5.8,.96,9.84,2.52,12.78,4.05,1.35,.7,2.62-1.06,1.53-2.12-4.22-4.1-10.71-9.05-20.58-11.12-.43-.09-.65-.58-.43-.96l14.87-25.42c.49-.84,1.7-.84,2.18,0l28.4,48.56c.6,1.02,.1,2.33-1.03,2.7-2.23,.74-4.88,1.3-7.86,1.3-1.89,0-3.8-.22-5.71-.67,0,0-5.5-.87-12.86-5.26s-21.54-9.99-37.45-.92c-6.78,4.36-11.3,10.32-13.68,14.06-.37,.59,.27,1.28,.88,.96,5.47-2.92,20.21-9.82,33.5-7.34,7.9,1.47,16.92,7.43,26.3,10.85h0c15.52,5.75,30.73-3.88,30.76-3.9,1.61-1.06,2.55-1.87,2.71-2.01l.19-.17c2.48-2.16,3.07-5.79,1.41-8.62h0l.03-.02Z\"></path></g></g></svg>"
+  },
+  {
+   "name": "Data Factory",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\"><path fill=\"url(#i7fa1c1-a-t3)\" fill-rule=\"evenodd\" d=\"m5.64 31.6-.586 2.144c-.218.685-.524 1.693-.689 2.59a5.63 5.63 0 0 0 4.638 7.588c.792.114 1.688.108 2.692-.04l4.613-.636a2.92 2.92 0 0 0 2.421-2.127l3.175-11.662L5.64 31.599Z\" clip-rule=\"evenodd\"></path><path fill=\"url(#i7fa1c1-b-t3)\" d=\"M10.14 32.152c-4.863.753-5.861 4.423-5.861 4.423l4.656-17.11 24.333-3.292-3.318 12.052a1.71 1.71 0 0 1-1.388 1.244l-.136.022-18.423 2.684z\"></path><path fill=\"url(#i7fa1c1-c-t3)\" fill-opacity=\".8\" d=\"M10.14 32.152c-4.863.753-5.861 4.423-5.861 4.423l4.656-17.11 24.333-3.292-3.318 12.052a1.71 1.71 0 0 1-1.388 1.244l-.136.022-18.423 2.684z\"></path><path fill=\"url(#i7fa1c1-d-t3)\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-e-t3)\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-f-t3)\" fill-opacity=\".4\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-g-t3)\" d=\"M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z\"></path><path fill=\"url(#i7fa1c1-h-t3)\" fill-opacity=\".2\" d=\"M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z\"></path><path fill=\"url(#i7fa1c1-i-t3)\" fill-rule=\"evenodd\" d=\"M10.075 32.167c-4.06.657-5.392 3.345-5.71 4.164a5.63 5.63 0 0 0 4.638 7.59c.792.114 1.688.108 2.692-.039l4.613-.637a2.92 2.92 0 0 0 2.421-2.127l2.894-10.633-11.547 1.683z\" clip-rule=\"evenodd\"></path><defs><linearGradient id=\"i7fa1c1-a-t3\" x1=\"12.953\" x2=\"12.953\" y1=\"44.001\" y2=\"29.457\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".056\" stop-color=\"#2AAC94\"></stop><stop offset=\".155\" stop-color=\"#239C87\"></stop><stop offset=\".372\" stop-color=\"#177E71\"></stop><stop offset=\".588\" stop-color=\"#0E6961\"></stop><stop offset=\".799\" stop-color=\"#095D57\"></stop><stop offset=\"1\" stop-color=\"#085954\"></stop></linearGradient><linearGradient id=\"i7fa1c1-b-t3\" x1=\"31.331\" x2=\"17.286\" y1=\"33.448\" y2=\"18.173\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".042\" stop-color=\"#ABE88E\"></stop><stop offset=\".549\" stop-color=\"#2AAA92\"></stop><stop offset=\".906\" stop-color=\"#117865\"></stop></linearGradient><linearGradient id=\"i7fa1c1-c-t3\" x1=\"-3.182\" x2=\"10.183\" y1=\"32.706\" y2=\"28.148\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#6AD6F9\"></stop><stop offset=\"1\" stop-color=\"#6AD6F9\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-d-t3\" x1=\"7.013\" x2=\"42.589\" y1=\"15.219\" y2=\"15.219\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".043\" stop-color=\"#25FFD4\"></stop><stop offset=\".874\" stop-color=\"#55DDB9\"></stop></linearGradient><linearGradient id=\"i7fa1c1-e-t3\" x1=\"7.013\" x2=\"39.06\" y1=\"10.247\" y2=\"25.128\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#6AD6F9\"></stop><stop offset=\".23\" stop-color=\"#60E9D0\"></stop><stop offset=\".651\" stop-color=\"#6DE9BB\"></stop><stop offset=\".994\" stop-color=\"#ABE88E\"></stop></linearGradient><linearGradient id=\"i7fa1c1-f-t3\" x1=\"9.978\" x2=\"27.404\" y1=\"13.031\" y2=\"16.885\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\".459\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-g-t3\" x1=\"15.756\" x2=\"16.168\" y1=\"27.96\" y2=\"15.74\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".205\" stop-color=\"#063D3B\" stop-opacity=\"0\"></stop><stop offset=\".586\" stop-color=\"#063D3B\" stop-opacity=\".237\"></stop><stop offset=\".872\" stop-color=\"#063D3B\" stop-opacity=\".75\"></stop></linearGradient><linearGradient id=\"i7fa1c1-h-t3\" x1=\"2.81\" x2=\"17.701\" y1=\"26.744\" y2=\"29.545\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\".459\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-i-t3\" x1=\"13.567\" x2=\"10.662\" y1=\"39.97\" y2=\"25.764\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".064\" stop-color=\"#063D3B\" stop-opacity=\"0\"></stop><stop offset=\".17\" stop-color=\"#063D3B\" stop-opacity=\".135\"></stop><stop offset=\".562\" stop-color=\"#063D3B\" stop-opacity=\".599\"></stop><stop offset=\".85\" stop-color=\"#063D3B\" stop-opacity=\".9\"></stop><stop offset=\"1\" stop-color=\"#063D3B\"></stop></linearGradient></defs></svg>"
+  },
+  {
+   "name": "Azure",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"azure-original-a-t4\" x1=\"60.919\" y1=\"9.602\" x2=\"18.667\" y2=\"134.423\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#114A8B\"></stop><stop offset=\"1\" stop-color=\"#0669BC\"></stop></linearGradient><linearGradient id=\"azure-original-b-t4\" x1=\"74.117\" y1=\"67.772\" x2=\"64.344\" y2=\"71.076\" gradientUnits=\"userSpaceOnUse\"><stop stop-opacity=\".3\"></stop><stop offset=\".071\" stop-opacity=\".2\"></stop><stop offset=\".321\" stop-opacity=\".1\"></stop><stop offset=\".623\" stop-opacity=\".05\"></stop><stop offset=\"1\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"azure-original-c-t4\" x1=\"68.742\" y1=\"5.961\" x2=\"115.122\" y2=\"129.525\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#3CCBF4\"></stop><stop offset=\"1\" stop-color=\"#2892DF\"></stop></linearGradient></defs><path d=\"M46.09.002h40.685L44.541 125.137a6.485 6.485 0 01-6.146 4.413H6.733a6.482 6.482 0 01-5.262-2.699 6.474 6.474 0 01-.876-5.848L39.944 4.414A6.488 6.488 0 0146.09 0z\" fill=\"url(#azure-original-a-t4)\" transform=\"translate(.587 4.468) scale(.91904)\"></path><path d=\"M97.28 81.607H37.987a2.743 2.743 0 00-1.874 4.751l38.1 35.562a5.991 5.991 0 004.087 1.61h33.574z\" fill=\"#0078d4\"></path><path d=\"M46.09.002A6.434 6.434 0 0039.93 4.5L.644 120.897a6.469 6.469 0 006.106 8.653h32.48a6.942 6.942 0 005.328-4.531l7.834-23.089 27.985 26.101a6.618 6.618 0 004.165 1.519h36.396l-15.963-45.616-46.533.011L86.922.002z\" fill=\"url(#azure-original-b-t4)\" transform=\"translate(.587 4.468) scale(.91904)\"></path><path d=\"M98.055 4.408A6.476 6.476 0 0091.917.002H46.575a6.478 6.478 0 016.137 4.406l39.35 116.594a6.476 6.476 0 01-6.137 8.55h45.344a6.48 6.48 0 006.136-8.55z\" fill=\"url(#azure-original-c-t4)\" transform=\"translate(.587 4.468) scale(.91904)\"></path></svg>"
+  },
+  {
+   "name": "Unity Catalog",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" fill=\"#FF3621\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M.95 14.184L12 20.403l9.919-5.55v2.21L12 22.662l-10.484-5.96-.565.308v.77L12 24l11.05-6.218v-4.317l-.515-.309L12 19.118l-9.867-5.653v-2.21L12 16.805l11.05-6.218V6.32l-.515-.308L12 11.974 2.647 6.681 12 1.388l7.76 4.368.668-.411v-.566L12 0 .95 6.27v.72L12 13.207l9.919-5.55v2.26L12 15.52 1.516 9.56l-.565.308Z\"></path></svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20Data%20Engineering%20Training%20in%20Perungudi%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the Data Engineering Course in Perungudi",
+  "sub": "",
+  "paras": [
+   "Our Data Engineering Course in Perungudi is designed for beginners, freshers, developers, and working professionals who want to build practical, job-ready data skills. You’ll learn step by step how to work with Python, advanced SQL, ETL/ELT pipelines, cloud data platforms, and modern data architectures. The course focuses more on doing than just theory, with hands-on exercises, real-world projects, and a comprehensive capstone project. Expert trainers guide you through the learning process and help clear your doubts along the way. You’ll also get complete support with resume building, interview preparation, mock interviews, and placement assistance to help you secure top Data Engineering roles."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "Data Engineering training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start with Data Engineering fundamentals without needing prior experience. Learn step by step through practical SQL, Python, databases, and data pipeline exercises."
+   },
+   {
+    "title": "IT & Data Professionals",
+    "text": "Strengthen your existing technical skills with practical Data Engineering knowledge. Work with SQL, Python, ETL/ELT, data warehouses, cloud platforms, and modern data tools."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Build job-ready Data Engineering skills to help you move into data-focused technology roles. Gain hands-on experience by working on real-world projects and end-to-end data pipelines."
+   },
+   {
+    "title": "Anyone Ready to Learn Snowflake",
+    "text": "Explore Data Engineering through practical exercises, projects, and real business data scenarios. Build skills you can apply across data pipelines, and cloud platforms."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "AI Engineering Training in Perungudi Curriculum",
+  "sub": "Build job-ready AI Engineering skills in LLMs, RAG, AI agents, MCP, multimodal AI, and model fine-tuning. Learn through hands-on projects and build working applications for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 01 · FOUNDATIONS OF MODERN DATA ENGINEERING",
+    "modules": [
+     {
+      "no": "01",
+      "title": "Data Engineering Fundamentals & Architecture",
+      "summary": "Understand core principles, the data lifecycle, and how to design scalable data systems from scratch.",
+      "topics": [
+       "Introduction to the Modern Data Stack and Data Lifecycle",
+       "Understanding Batch vs. Real-Time Data Processing",
+       "Core Data Architecture Patterns (Lambda, Kappa, Data Mesh basics)",
+       "Data Modeling Fundamentals (Normalization vs. Denormalization)",
+       "Introduction to Data Quality, Governance, and Security"
+      ],
+      "level": "Beginner",
+      "build": "Design and document a scalable conceptual data architecture for a mock e-commerce company."
+     },
+     {
+      "no": "02",
+      "title": "Advanced SQL & Relational Data Modeling",
+      "summary": "Master complex, highly optimized SQL queries and design efficient, modern data warehouse schemas.",
+      "topics": [
+       "Advanced SQL: Window Functions, CTEs, and Complex Joins",
+       "Query Optimization, Indexing, and Execution Plans",
+       "Dimensional Data Modeling: Star and Snowflake Schemas",
+       "Handling Slowly Changing Dimensions (SCD Types 1, 2, and 3)",
+       "Introduction to Modern Cloud Data Warehouses (Snowflake/BigQuery)"
+      ],
+      "level": "Beginner to Intermediate",
+      "build": "Build an optimized, multi-layer data warehouse schema (Bronze, Silver, Gold) using advanced SQL."
+     },
+     {
+      "no": "03",
+      "title": "Python for Data Engineering & Automation",
+      "summary": "Learn Python specifically for data manipulation, API integration, and automating repetitive data workflows.",
+      "topics": [
+       "Python Fundamentals: Data Structures, Functions, and Error Handling",
+       "Advanced Data Manipulation with Pandas and Polars",
+       "Working with APIs, JSON, and Web Scraping for Data Ingestion",
+       "Handling Modern File Formats: Parquet, Avro, and ORC",
+       "Writing Clean, Modular, and Automated Python Scripts for Data Tasks"
+      ],
+      "level": "Intermediate",
+      "build": "Automate a Python script extracting REST API data, transforming it, and saving as Parquet."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 02 · CLOUD, BIG DATA & THE LAKEHOUSE",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Cloud Data Platforms (AWS / Azure / GCP)",
+      "summary": "Navigate the cloud ecosystem, provisioning storage, compute, and networking services specifically for data workloads.",
+      "topics": [
+       "Cloud Fundamentals: IAM, VPCs, and Security Best Practices",
+       "Cloud Storage Solutions: Data Lakes (S3, ADLS, GCS)",
+       "Serverless Compute and Event-Driven Data Triggers (Lambda/Functions)",
+       "Managed Database Services vs. Cloud Data Warehouses",
+       "Introduction to Cloud Infrastructure as Code (Terraform basics)"
+      ],
+      "level": "Intermediate",
+      "build": "Deploy a secure, multi-tier cloud data lake infrastructure using Infrastructure as Code (IaC)."
+     },
+     {
+      "no": "05",
+      "title": "Big Data Processing with Apache Spark & PySpark",
+      "summary": "Master distributed computing to process terabytes of data efficiently using Apache Spark, the industry standard.",
+      "topics": [
+       "Apache Spark Architecture: Drivers, Executors, and Clusters",
+       "PySpark DataFrames: Transformations, Actions, and Spark SQL",
+       "Handling Large-Scale Joins, Aggregations, and Window Functions",
+       "Advanced Performance Tuning: Partitioning, Bucketing, and Caching",
+       "Debugging Spark: Understanding the UI and resolving Data Skew"
+      ],
+      "level": "Advanced",
+      "build": "Process a large messy dataset using PySpark, optimizing job performance 3x faster via tuning."
+     },
+     {
+      "no": "06",
+      "title": "Modern Data Lakehouse & Open Table Formats",
+      "summary": "Bring ACID transactions, time travel, and schema evolution directly to your cloud data lake.",
+      "topics": [
+       "The Evolution from Data Lake to Data Lakehouse",
+       "Deep Dive into Apache Iceberg and Delta Lake",
+       "Implementing ACID Transactions on Object Storage",
+       "Time Travel, Schema Evolution, and Partition Evolution",
+       "Integrating Lakehouse formats with Spark and Flink"
+      ],
+      "level": "Advanced",
+      "build": "Build a production-grade Data Lakehouse with Apache Iceberg, implementing time-travel and schema evolution."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 03 · ADVANCED PIPELINES, STREAMING & DATAOPS",
+    "modules": [
+     {
+      "no": "07",
+      "title": "ETL/ELT, dbt & Analytics Engineering",
+      "summary": "Transform data inside the warehouse using dbt, effectively bridging the gap between data engineering and analytics.",
+      "topics": [
+       "The Shift from ETL to ELT in Modern Cloud Warehouses",
+       "dbt Fundamentals: Models, Sources, and Materializations",
+       "Advanced dbt: Jinja Templating, Macros, and Custom Tests",
+       "Building Incremental Models and Handling Late-Arriving Data",
+       "Data Lineage, Documentation, and dbt Cloud integration"
+      ],
+      "level": "Advanced",
+      "build": "Build an end-to-end ELT pipeline using dbt with automated data quality tests and documentation."
+     },
+     {
+      "no": "08",
+      "title": "Real-Time Streaming with Kafka & Flink",
+      "summary": "Ingest, process, and route continuous streams of data with ultra-low latency, moving beyond batch processing.",
+      "topics": [
+       "Event-Driven Architecture and the Pub/Sub Model",
+       "Apache Kafka Core Concepts: Topics, Partitions, Brokers, and Consumers",
+       "Building Producers and Consumers with Python/Java",
+       "Kafka Connect and Kafka Streams for Data Integration",
+       "Introduction to Apache Flink for Stateful Stream Processing"
+      ],
+      "level": "Advanced",
+      "build": "Build a real-time clickstream analytics pipeline ingesting live events via Kafka and aggregating via Flink."
+     },
+     {
+      "no": "09",
+      "title": "DataOps, CI/CD & Cloud FinOps",
+      "summary": "Treat data like software: automate deployments, ensure data quality, and optimize cloud costs to prevent overruns.",
+      "topics": [
+       "DataOps Principles: Version Control (Git) and Branching Strategies",
+       "Containerizing Data Apps with Docker and Kubernetes basics",
+       "Building CI/CD Pipelines for Data (GitHub Actions/GitLab CI)",
+       "Automated Data Quality Monitoring with Great Expectations",
+       "Cloud FinOps: Monitoring, Alerting, and Optimizing Compute Costs"
+      ],
+      "level": "Expert",
+      "build": "Implement an automated CI/CD pipeline with data quality checks and a cloud cost-monitoring dashboard."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 04 · AI DATA ENGINEERING, DATA MESH & CAPSTONE",
+    "modules": [
+     {
+      "no": "10",
+      "title": "AI Data Engineering & Vector Databases for GenAI",
+      "summary": "Build the robust data pipelines that power Generative AI, Large Language Models, and Retrieval-Augmented Generation.",
+      "topics": [
+       "Understanding the Data Requirements for GenAI and LLMs",
+       "Processing Unstructured Data: Text, PDFs, Images, and Audio",
+       "Introduction to Vector Databases (Pinecone, Milvus, pgvector)",
+       "Building Data Pipelines for RAG (Retrieval-Augmented Generation)",
+       "Feature Stores and ML Data Pipeline Automation"
+      ],
+      "level": "Expert",
+      "build": "Build an AI-ready pipeline ingesting unstructured documents, creating embeddings, and storing them in a Vector DB."
+     },
+     {
+      "no": "11",
+      "title": "Data Mesh, Data Fabric & Governance",
+      "summary": "Understand how large organizations decentralize data ownership, manage metadata, and enforce strict enterprise governance.",
+      "topics": [
+       "Principles of Data Mesh: Domain Ownership and Data as a Product",
+       "Data Fabric Concepts and Metadata Management",
+       "Implementing Data Contracts between Producers and Consumers",
+       "Master Data Management (MDM) and Reference Data",
+       "Advanced Data Governance, Cataloging (DataHub), and PII Masking"
+      ],
+      "level": "Expert",
+      "build": "Design a comprehensive Data Mesh architecture for a global enterprise, including data contracts and catalogs."
+     },
+     {
+      "no": "12",
+      "title": "Enterprise Capstone & Production Deployment",
+      "summary": "Build, deploy, and present a massive, end-to-end data platform that will serve as the crown jewel of your portfolio.",
+      "topics": [
+       "End-to-End System Integration: Batch, Streaming, and AI pipelines",
+       "Production Deployment, Monitoring, and Alerting Strategies",
+       "Disaster Recovery, Backup, and High Availability Planning",
+       "Portfolio Building: Documenting Architecture on GitHub and Medium",
+       "Mock Interviews, Resume Review, and Career Placement Prep"
+      ],
+      "level": "Expert",
+      "build": "Deploy a complete Enterprise Data & AI Platform combining batch, streaming, dbt, and AI vector pipelines."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our Data Engineering Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "PySpark",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#e15919\" d=\"M57.646.004c-2.269.064-4.51 1.143-6.384 3.223-1.03 1.146-1.905 2.51-2.63 3.855-1.89 3.54-2.262 7.547-2.962 11.43l-3.852 21.81c-.148.856-.532 1.21-1.3 1.455l-28.268 8.98c-2.06.673-4.125 1.543-5.947 2.7-5.558 3.53-6.38 9.338-2.207 14.438 1.842 2.256 4.216 3.843 6.85 4.996l17.603 7.843c.147.08.304.132.463.162l3.717 2.682s-3.7 40.948 3.246 43.781c-.061-.01-.41-.082-.41-.082s.704.761 2.603.537c1.454.27 1.262.226.074-.01 2.583-.334 7.337-2.497 15.578-10.784a47.396 47.396 0 0 0 1.776-1.676l17.8-19.217 4.163 1.465c.15.207.367.34.714.443l19.823 6.031c2.709.836 5.389 1.448 8.277 1.026 5.156-.755 8.951-5 8.9-10.192-.02-2.28-.82-4.339-1.87-6.324l-13.128-24.898c-.418-.787-.405-1.296.196-2l22.054-25.922c1.428-1.703 2.717-3.529 3.465-5.645 1.643-4.67-.482-8.382-5.33-9.289-2.229-.398-4.427-.188-6.6.385l-31.597 8.395c-.93.25-1.39.075-1.895-.772l-12.9-21.434c-.975-1.615-2.14-3.194-3.477-4.527C62.212.89 59.915-.059 57.646.004zm.944 19.736c.51.358.768.727 1.01 1.125l13.88 23.13c.382.628.725.85 1.485.648l24.443-6.497 5.885-1.54c-.087.493-.302.79-.537 1.068l-20.16 23.672c-.57.688-.623 1.17-.194 1.976l12.743 24.16.585 1.237-.015.02-22.727-6.264-.006-.018-4.298-1.205-25.493 28.256 4.663-37.15-4.184-1.82.008-.007-23.674-9.4c.454-.413.86-.585 1.285-.717l28.777-9.096c.676-.21 1.061-.47 1.125-1.242l.403-2.355 3.875-21.807 1.12-6.174z\"></path></svg>"
+   },
+   {
+    "name": "Delta Lake",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96.8 93.83\"><g><g><path style=\"fill:#00add4;\" d=\"M95.89,77.27L51.45,1.28c-.99-1.7-3.45-1.7-4.44,0L9.23,65.85c-.66,1.14,.53,2.45,1.73,1.89,.49-.23,1.05-.46,1.67-.69v.03s1.02-.4,2.76-.95c1.92-.59,4.03-1.15,5.93-1.62,5.33-1.23,12.33-2.23,18.63-1.19,5.8,.96,9.84,2.52,12.78,4.05,1.35,.7,2.62-1.06,1.53-2.12-4.22-4.1-10.71-9.05-20.58-11.12-.43-.09-.65-.58-.43-.96l14.87-25.42c.49-.84,1.7-.84,2.18,0l28.4,48.56c.6,1.02,.1,2.33-1.03,2.7-2.23,.74-4.88,1.3-7.86,1.3-1.89,0-3.8-.22-5.71-.67,0,0-5.5-.87-12.86-5.26s-21.54-9.99-37.45-.92c-6.78,4.36-11.3,10.32-13.68,14.06-.37,.59,.27,1.28,.88,.96,5.47-2.92,20.21-9.82,33.5-7.34,7.9,1.47,16.92,7.43,26.3,10.85h0c15.52,5.75,30.73-3.88,30.76-3.9,1.61-1.06,2.55-1.87,2.71-2.01l.19-.17c2.48-2.16,3.07-5.79,1.41-8.62h0l.03-.02Z\"></path></g></g></svg>"
+   },
+   {
+    "name": "Data Factory",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\"><path fill=\"url(#i7fa1c1-a-t1)\" fill-rule=\"evenodd\" d=\"m5.64 31.6-.586 2.144c-.218.685-.524 1.693-.689 2.59a5.63 5.63 0 0 0 4.638 7.588c.792.114 1.688.108 2.692-.04l4.613-.636a2.92 2.92 0 0 0 2.421-2.127l3.175-11.662L5.64 31.599Z\" clip-rule=\"evenodd\"></path><path fill=\"url(#i7fa1c1-b-t1)\" d=\"M10.14 32.152c-4.863.753-5.861 4.423-5.861 4.423l4.656-17.11 24.333-3.292-3.318 12.052a1.71 1.71 0 0 1-1.388 1.244l-.136.022-18.423 2.684z\"></path><path fill=\"url(#i7fa1c1-c-t1)\" fill-opacity=\".8\" d=\"M10.14 32.152c-4.863.753-5.861 4.423-5.861 4.423l4.656-17.11 24.333-3.292-3.318 12.052a1.71 1.71 0 0 1-1.388 1.244l-.136.022-18.423 2.684z\"></path><path fill=\"url(#i7fa1c1-d-t1)\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-e-t1)\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-f-t1)\" fill-opacity=\".4\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-g-t1)\" d=\"M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z\"></path><path fill=\"url(#i7fa1c1-h-t1)\" fill-opacity=\".2\" d=\"M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z\"></path><path fill=\"url(#i7fa1c1-i-t1)\" fill-rule=\"evenodd\" d=\"M10.075 32.167c-4.06.657-5.392 3.345-5.71 4.164a5.63 5.63 0 0 0 4.638 7.59c.792.114 1.688.108 2.692-.039l4.613-.637a2.92 2.92 0 0 0 2.421-2.127l2.894-10.633-11.547 1.683z\" clip-rule=\"evenodd\"></path><defs><linearGradient id=\"i7fa1c1-a-t1\" x1=\"12.953\" x2=\"12.953\" y1=\"44.001\" y2=\"29.457\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".056\" stop-color=\"#2AAC94\"></stop><stop offset=\".155\" stop-color=\"#239C87\"></stop><stop offset=\".372\" stop-color=\"#177E71\"></stop><stop offset=\".588\" stop-color=\"#0E6961\"></stop><stop offset=\".799\" stop-color=\"#095D57\"></stop><stop offset=\"1\" stop-color=\"#085954\"></stop></linearGradient><linearGradient id=\"i7fa1c1-b-t1\" x1=\"31.331\" x2=\"17.286\" y1=\"33.448\" y2=\"18.173\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".042\" stop-color=\"#ABE88E\"></stop><stop offset=\".549\" stop-color=\"#2AAA92\"></stop><stop offset=\".906\" stop-color=\"#117865\"></stop></linearGradient><linearGradient id=\"i7fa1c1-c-t1\" x1=\"-3.182\" x2=\"10.183\" y1=\"32.706\" y2=\"28.148\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#6AD6F9\"></stop><stop offset=\"1\" stop-color=\"#6AD6F9\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-d-t1\" x1=\"7.013\" x2=\"42.589\" y1=\"15.219\" y2=\"15.219\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".043\" stop-color=\"#25FFD4\"></stop><stop offset=\".874\" stop-color=\"#55DDB9\"></stop></linearGradient><linearGradient id=\"i7fa1c1-e-t1\" x1=\"7.013\" x2=\"39.06\" y1=\"10.247\" y2=\"25.128\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#6AD6F9\"></stop><stop offset=\".23\" stop-color=\"#60E9D0\"></stop><stop offset=\".651\" stop-color=\"#6DE9BB\"></stop><stop offset=\".994\" stop-color=\"#ABE88E\"></stop></linearGradient><linearGradient id=\"i7fa1c1-f-t1\" x1=\"9.978\" x2=\"27.404\" y1=\"13.031\" y2=\"16.885\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\".459\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-g-t1\" x1=\"15.756\" x2=\"16.168\" y1=\"27.96\" y2=\"15.74\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".205\" stop-color=\"#063D3B\" stop-opacity=\"0\"></stop><stop offset=\".586\" stop-color=\"#063D3B\" stop-opacity=\".237\"></stop><stop offset=\".872\" stop-color=\"#063D3B\" stop-opacity=\".75\"></stop></linearGradient><linearGradient id=\"i7fa1c1-h-t1\" x1=\"2.81\" x2=\"17.701\" y1=\"26.744\" y2=\"29.545\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\".459\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-i-t1\" x1=\"13.567\" x2=\"10.662\" y1=\"39.97\" y2=\"25.764\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".064\" stop-color=\"#063D3B\" stop-opacity=\"0\"></stop><stop offset=\".17\" stop-color=\"#063D3B\" stop-opacity=\".135\"></stop><stop offset=\".562\" stop-color=\"#063D3B\" stop-opacity=\".599\"></stop><stop offset=\".85\" stop-color=\"#063D3B\" stop-opacity=\".9\"></stop><stop offset=\"1\" stop-color=\"#063D3B\"></stop></linearGradient></defs></svg>"
+   },
+   {
+    "name": "Azure",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"azure-original-a-t2\" x1=\"60.919\" y1=\"9.602\" x2=\"18.667\" y2=\"134.423\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#114A8B\"></stop><stop offset=\"1\" stop-color=\"#0669BC\"></stop></linearGradient><linearGradient id=\"azure-original-b-t2\" x1=\"74.117\" y1=\"67.772\" x2=\"64.344\" y2=\"71.076\" gradientUnits=\"userSpaceOnUse\"><stop stop-opacity=\".3\"></stop><stop offset=\".071\" stop-opacity=\".2\"></stop><stop offset=\".321\" stop-opacity=\".1\"></stop><stop offset=\".623\" stop-opacity=\".05\"></stop><stop offset=\"1\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"azure-original-c-t2\" x1=\"68.742\" y1=\"5.961\" x2=\"115.122\" y2=\"129.525\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#3CCBF4\"></stop><stop offset=\"1\" stop-color=\"#2892DF\"></stop></linearGradient></defs><path d=\"M46.09.002h40.685L44.541 125.137a6.485 6.485 0 01-6.146 4.413H6.733a6.482 6.482 0 01-5.262-2.699 6.474 6.474 0 01-.876-5.848L39.944 4.414A6.488 6.488 0 0146.09 0z\" fill=\"url(#azure-original-a-t2)\" transform=\"translate(.587 4.468) scale(.91904)\"></path><path d=\"M97.28 81.607H37.987a2.743 2.743 0 00-1.874 4.751l38.1 35.562a5.991 5.991 0 004.087 1.61h33.574z\" fill=\"#0078d4\"></path><path d=\"M46.09.002A6.434 6.434 0 0039.93 4.5L.644 120.897a6.469 6.469 0 006.106 8.653h32.48a6.942 6.942 0 005.328-4.531l7.834-23.089 27.985 26.101a6.618 6.618 0 004.165 1.519h36.396l-15.963-45.616-46.533.011L86.922.002z\" fill=\"url(#azure-original-b-t2)\" transform=\"translate(.587 4.468) scale(.91904)\"></path><path d=\"M98.055 4.408A6.476 6.476 0 0091.917.002H46.575a6.478 6.478 0 016.137 4.406l39.35 116.594a6.476 6.476 0 01-6.137 8.55h45.344a6.48 6.48 0 006.136-8.55z\" fill=\"url(#azure-original-c-t2)\" transform=\"translate(.587 4.468) scale(.91904)\"></path></svg>"
+   },
+   {
+    "name": "Unity Catalog",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" fill=\"#FF3621\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M.95 14.184L12 20.403l9.919-5.55v2.21L12 22.662l-10.484-5.96-.565.308v.77L12 24l11.05-6.218v-4.317l-.515-.309L12 19.118l-9.867-5.653v-2.21L12 16.805l11.05-6.218V6.32l-.515-.308L12 11.974 2.647 6.681 12 1.388l7.76 4.368.668-.411v-.566L12 0 .95 6.27v.72L12 13.207l9.919-5.55v2.26L12 15.52 1.516 9.56l-.565.308Z\"></path></svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with Data Engineering Training in Perungudi",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "Modern Cloud Data Lakehouse Pipeline",
+    "text": "Build a modern ELT pipeline that collects raw data from multiple sources and stores it in a cloud data lake using Apache Iceberg or Delta Lake. Leverage Apache Spark and dbt to clean, transform, and organize data inside Snowflake or BigQuery, creating business-ready datasets for reporting, dashboards, and analytics."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Real-Time Fraud Detection Streaming Pipeline",
+    "text": "Develop a real-time data pipeline that collects and processes financial transactions as they happen. Use Apache Kafka and Apache Flink or Spark Streaming to identify unusual transaction patterns and flag potential fraud, integrating Python and Redis to process data quickly and generate real-time fraud alerts."
+   },
+   {
+    "tag": "Project 3",
+    "title": "AI-Ready RAG Data Pipeline for Document Search",
+    "text": "Build a data pipeline that collects and processes unstructured documents such as PDFs, company policies, and reports. Use Python and LangChain to extract information, split documents into smaller chunks, and generate embeddings for storage in a vector database, connecting the pipeline to an AI chatbot that retrieves relevant information."
+   },
+   {
+    "tag": "Project 4",
+    "title": "Automated DataOps & Quality Monitoring System",
+    "text": "Develop an automated data quality system that checks incoming data for missing values, duplicate records, and incorrect formats. Use Apache Airflow, Great Expectations, Docker, and GitHub Actions to automate pipeline execution and quality testing, configuring alerts to identify data issues."
+   },
+   {
+    "tag": "Project 5",
+    "title": "Enterprise Customer 360° Data Mesh Platform",
+    "text": "Build a centralized customer data platform that collects information from different departments, including sales, marketing, and customer support. Use dbt, REST APIs, and DataHub to integrate, transform, and manage data from multiple sources, creating a unified customer view that helps businesses understand customer activities."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your Course Trainers",
+  "title": "Guidance From Trainers With Real-World Experience",
+  "sub": "",
+  "items": [
+   {
+    "photo": "{{uploads}}/2026/10/s-hemalatha-1-300x300.jpg",
+    "name": "Hemalatha S",
+    "role": "Industry Mentor",
+    "bio": "Industry expert and technical trainer specializing in AI, Python, SQL, and Data Analysis, with corporate training experience and a strong focus on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Analysis",
+     "AI/ML",
+     "Data Structures & Algorithms"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/manoj-d-300x300.jpg",
+    "name": "Manoj D",
+    "role": "Data Engineering Mentor",
+    "bio": "Passionate about Data Engineering and AI/ML, with hands‑on experience in Python, SQL, Data Analytics, and modern data technologies. Helps learners understand concepts through practical, industry‑oriented training.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Engineering",
+     "AI/ML",
+     "AWS"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/mentor-new-300x300.jpg",
+    "name": "Faizal Ahmed",
+    "role": "Industry Mentor",
+    "bio": "Ex‑Fidelity industry expert and technical trainer specialising in Python, SQL and Azure data engineering with Data Factory, Databricks and PySpark. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Azure Data Factory",
+     "Azure Databricks",
+     "PySpark"
+    ]
+   }
+  ]
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "Data Engineering Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "Data Engineering",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "Data Engineering Training Placement Assistance",
+  "sub": "Data Engineering Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "",
+  "title": "",
+  "items": []
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "Data Engineer",
+    "text": "Build and maintain data pipelines, ETL/ELT workflows, data warehouses, and data processing solutions for business needs."
+   },
+   {
+    "title": "Cloud Data Engineer",
+    "text": "Design scalable cloud-based data pipelines, integrate multiple data sources, and build reliable job role for cloud data engineer platforms."
+   },
+   {
+    "title": "Big Data Engineer",
+    "text": "Build and optimize large-scale data processing systems using distributed technologies such as Spark, Kafka, and cloud data platforms."
+   },
+   {
+    "title": "Data Platform Engineer",
+    "text": "Design, maintain, and optimize modern data platforms, pipelines, storage systems, and infrastructure for analytics and business applications."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "Data Engineer",
+     "₹5–8 LPA",
+     "₹8–15 LPA",
+     "₹15–25+ LPA"
+    ],
+    [
+     "Cloud Data Engineer",
+     "₹6–10 LPA",
+     "₹10–18 LPA",
+     "₹18–30+ LPA"
+    ],
+    [
+     "Big Data Engineer",
+     "₹6–10 LPA",
+     "₹10–20 LPA",
+     "₹20–32+ LPA"
+    ],
+    [
+     "Data Platform Engineer",
+     "₹7–12 LPA",
+     "₹12–22 LPA",
+     "₹22–35+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "Video stories",
+  "title": "Hear it from our learners",
+  "sub": "Real learners on what changed for them after Intellea."
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Vignesh Anand",
+    "course": "Data Engineering",
+    "initials": "VA",
+    "text": "Portfolio tasks, mock interviews and project reviews gave me confidence to explain my skills better during interviews."
+   },
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "Proudly placed",
+  "title": "Our learners, now at <b>leading companies</b>",
+  "sub": "Recent Intellea learners and the offers they earned.",
+  "items": [
+   {
+    "src": "{{theme}}/assets/home/placed-15.webp",
+    "alt": "Rohith Kumar, Data Engineer, placed at Tech Mahindra (10 LPA)",
+    "name": "Rohith Kumar",
+    "role": "Data Engineer",
+    "company": "Tech Mahindra",
+    "package": "10 LPA"
+   }
+  ]
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the Data Engineering Course in Perungudi",
+  "sub": "",
+  "items": [
+   {
+    "q": "How much does the Data Engineering course cost?",
+    "a": "<p>The Data Engineering course fee varies based on training mode, duration, and program structure. Contact Intellea’s course advisor at <a href=\"tel:+917448848481\">+91 7448848481</a> for the latest fee details, flexible payment options, and exclusive offers.</p>"
+   },
+   {
+    "q": "Who will train me in Data Engineering, and how are the trainers selected?",
+    "a": "<p>Trainers are industry experts from top tech companies like Fidelity and Amazon, rigorously selected for their technical expertise. They are chosen based on their real-world industry experience, proven teaching ability, and proficiency in modern data engineering tools.</p>"
+   },
+   {
+    "q": "What training modes are available for the Data Engineering course?",
+    "a": "<p>Intellea offers flexible training modes, including offline classroom sessions in Perungudi and interactive live online classes. You can choose weekday or weekend batches to perfectly suit your schedule; please confirm current availability with an advisor.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the Data Engineering course?",
+    "a": "<p>The course includes five major projects: a Real-Time E-Commerce Pipeline, Cloud-Based Data Warehouse, and Stock Market Pipeline. You will also build a Customer 360° Data Platform and a Log Analytics Pipeline for your professional GitHub portfolio.</p>"
+   },
+   {
+    "q": "What is the duration of the Data Engineering course?",
+    "a": "<p>The course duration typically spans 4 to 5+ months, depending on your selected training mode and learning plan. Contact our course advisor for the exact current schedule, batch timings, and complete duration details.</p>"
+   },
+   {
+    "q": "What happens if I miss a Data Engineering training session?",
+    "a": "<p>If you miss a session, Intellea provides comprehensive learning support through high-quality recorded sessions and detailed study materials to help you catch up. You can also clarify any doubts directly with your trainer during subsequent live classes or dedicated mentorship hours.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance after completing the Data Engineering course?",
+    "a": "<p>Yes, we offer comprehensive placement assistance, including expert resume building, technical mock interviews, and direct referrals to our hiring partners. Our support continues until you secure an offer, with alumni successfully placed in top MNC companies.</p>"
+   },
+   {
+    "q": "Is the Data Engineering certification worth it?",
+    "a": "<p>Yes, the certification is highly valuable as it validates your practical skills and specifically prepares you for the Microsoft DP-750 exam. Combined with hands-on projects, it significantly strengthens your professional profile and boosts global career opportunities.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor?",
+    "a": "<p>Please contact our course advisor at <a href=\"tel:+917448848481\">+91 7448848481</a>, or you can share your queries through <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a>. </p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-perungudi",
+   "digital-marketing-training-in-perungudi",
+   "generative-ai-training-in-perungudi"
+  ],
+  "all": "See all 19 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

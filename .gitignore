@@ -1,0 +1,21 @@
+# Secrets: database credentials and auth keys (copy wp-config-sample.php to set up)
+wp-config.php
+.env
+*.sql
+*.sql.gz
+
+# Full-site backup archives (contain the database, including user password hashes)
+wp-content/ai1wm-backups/
+*.wpress
+
+# Third-party plugins (install from wordpress.org / vendor instead)
+wp-content/plugins/
+
+# Caches, temporary and generated files
+wp-content/upgrade/
+wp-content/cache/
+wp-content/uploads/elementor/css/
+*.log
+.DS_Store
+Thumbs.db
+node_modules/

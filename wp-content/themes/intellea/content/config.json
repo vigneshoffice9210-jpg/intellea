@@ -1,0 +1,107 @@
+{
+ "adsId": "AW-18377777382",
+ "adsLabel": "8RNbCIq8qOMcEObBmrtE",
+ "text": {
+  "vpause": "Pause video",
+  "vresume": "Play video",
+  "vmute": "Mute",
+  "vunmute": "Turn the sound on",
+  "vclose": "Close the video",
+  "hv_play": "Play the video",
+  "hv_pause": "Pause the video",
+  "hv_mute": "Turn the sound off",
+  "hv_track": "Racetrack: move along it to jump in the video",
+  "more": "See more",
+  "less": "See less",
+  "outcomes": "See {n} more",
+  "modules": "See all {all} modules",
+  "questions": "See all {all} questions",
+  "batch_one": "See {n} more batch",
+  "batch_many": "See {n} more batches",
+  "mentor_one": "Meet {n} more mentor",
+  "mentor_many": "Meet {n} more mentors",
+  "m_idle1": "Learn by doing, every single day.",
+  "m_idle2": "Build real products with real teams.",
+  "m_idle3": "Stay curious. We handle the rest.",
+  "m_idle4": "Ship work that looks senior.",
+  "m_idle5": "Loved by 500+ learners.",
+  "m_idle6": "Your AI-era study buddy.",
+  "m_hover": "Hey there! 👋",
+  "m_click": "Aww, thanks! 💜",
+  "f_name": "Hi there! 👋 Let’s start with your name.",
+  "f_mobile": "Where can our counsellor reach you?",
+  "f_email": "Your email, we’ll send the details there.",
+  "f_place": "Which city are you in?",
+  "f_course": "Ooh, what do you want to master?",
+  "f_status": "Tell me where you’re at right now.",
+  "f_idle": "Hi! Fill this in and we’ll find your path.",
+  "f_sending": "Sending your details… 🚀",
+  "f_submitting": "Submitting…",
+  "f_repeat_title": "You’re already registered ✅",
+  "f_repeat_line": "We have your enquiry, so there’s no need to send it again. Our counsellor will reach out soon.",
+  "brochure_submit": "Download brochure →",
+  "brochure_done": "Your brochure is downloading.",
+  "brochure_again": "Didn’t start? Download it here",
+  "review_more": "See more",
+  "review_less": "See less"
+ },
+ "batches": {
+  "day": "2026-11-27",
+  "start": "2026-10-05",
+  "python": 3,
+  "sql": 2,
+  "slots": [
+   {
+    "name": "Morning 1",
+    "time": "9:30 AM to 11:00 AM",
+    "from": 1
+   },
+   {
+    "name": "Evening 1",
+    "time": "4:30 PM to 6:00 PM",
+    "from": 1
+   },
+   {
+    "name": "Morning 2",
+    "time": "11:30 AM to 1:00 PM",
+    "from": 2
+   },
+   {
+    "name": "Evening 2",
+    "time": "6:30 PM to 8:00 PM",
+    "from": 2
+   }
+  ],
+  "next": "Next batch: {date}",
+  "seats": {
+   "one": "{n} seat left",
+   "many": "{n} seats left",
+   "full": "Batch full",
+   "fast": "Filling fast",
+   "reserve": "Reserve seat",
+   "waitlist": "Join waitlist",
+   "filled": "{filled} of {seats} filled",
+   "empty": "Enrolment open",
+   "few": "Few seats left",
+   "today": "Starts today",
+   "tomorrow": "Starts tomorrow",
+   "soon": "Starts in {n} days",
+   "held": "Seat held for you",
+   "heldBtn": "Seat held",
+   "shares": {
+    "fast": 0.4,
+    "few": 0.2
+   }
+  }
+ },
+ "popup": {
+  "auto": true,
+  "wait": 15,
+  "repeat": 0,
+  "again": 0,
+  "scroll": 0,
+  "final": true,
+  "forms": true,
+  "snooze": 0
+ }
+}

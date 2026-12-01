@@ -1,0 +1,708 @@
+{
+ "slug": "data-science-training-course-in-perungudi",
+ "title": "Data Science Training in Perungudi",
+ "h1": "Data Science <em>Training</em> in Perungudi",
+ "points": [
+  "Explore a <b>Complete Learning Path</b> in Data Science, ML, and AI.",
+  "Get Expert Guidance Throughout Your Data Science Learning Journey.",
+  "Get <b>100% Placement Support</b> with Data Science Training in Perungudi.",
+  "Master Python, Statistics, ML, and Gen AI <b>Through Practical Training.</b>"
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{uploads}}/2026/10/Full-Stack-Data-Engineer-Brochure-Career-Ready.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "Data Science training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "Python",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><linearGradient id=\"python-original-a-t2\" gradientUnits=\"userSpaceOnUse\" x1=\"70.252\" y1=\"1237.476\" x2=\"170.659\" y2=\"1151.089\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#5A9FD4\"></stop><stop offset=\"1\" stop-color=\"#306998\"></stop></linearGradient><linearGradient id=\"python-original-b-t2\" gradientUnits=\"userSpaceOnUse\" x1=\"209.474\" y1=\"1098.811\" x2=\"173.62\" y2=\"1149.537\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#FFD43B\"></stop><stop offset=\"1\" stop-color=\"#FFE873\"></stop></linearGradient><path fill=\"url(#python-original-a-t2)\" d=\"M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z\" transform=\"translate(0 10.26)\"></path><path fill=\"url(#python-original-b-t2)\" d=\"M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z\" transform=\"translate(0 10.26)\"></path><radialGradient id=\"python-original-c-t2\" cx=\"1825.678\" cy=\"444.45\" r=\"26.743\" gradientTransform=\"matrix(0 -.24 -1.055 0 532.979 557.576)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#B8B8B8\" stop-opacity=\".498\"></stop><stop offset=\"1\" stop-color=\"#7F7F7F\" stop-opacity=\"0\"></stop></radialGradient><path opacity=\".444\" fill=\"url(#python-original-c-t2)\" d=\"M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z\"></path></svg>"
+  },
+  {
+   "name": "FastAPI",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path d=\"M56.813 127.586c-1.903-.227-3.899-.52-4.434-.652a48.078 48.078 0 00-2.375-.5 36.042 36.042 0 01-2.703-.633c-4.145-1.188-4.442-1.285-7.567-2.563-2.875-1.172-8.172-3.91-9.984-5.156-.496-.344-.96-.621-1.031-.621-.07 0-1.23-.816-2.578-1.813-8.57-6.343-15.004-14.043-19.653-23.527-.8-1.629-1.453-3.074-1.453-3.21 0-.134-.144-.505-.32-.817-.363-.649-.88-2.047-1.297-3.492a20.047 20.047 0 00-.625-1.813c-.195-.46-.352-1.02-.352-1.246 0-.227-.195-.965-.433-1.645-.238-.675-.43-1.472-.43-1.77 0-.296-.187-1.32-.418-2.276C.598 73.492 0 67.379 0 63.953c0-3.422.598-9.535 1.16-11.894.23-.957.418-2 .418-2.32 0-.321.145-.95.32-1.4.18-.448.41-1.253.516-1.788.11-.535.36-1.457.563-2.055l.59-1.726c.433-1.293.835-2.387 1.027-2.813.11-.238.539-1.21.957-2.16.676-1.535 2.125-4.43 2.972-5.945.309-.555.426-.739 2.098-3.352 2.649-4.148 7.176-9.309 11.39-12.988 1.485-1.297 6.446-5.063 6.669-5.063.062 0 .53-.281 1.043-.625 1.347-.902 2.668-1.668 4.39-2.531a53.06 53.06 0 001.836-.953c.285-.164.82-.41 3.567-1.64.605-.27 1.257-.516 3.136-1.173.414-.144 1.246-.449 1.84-.672.598-.222 1.301-.406 1.563-.406.258 0 .937-.18 1.508-.402.57-.223 1.605-.477 2.304-.563.696-.082 1.621-.277 2.055-.43.43-.148 1.61-.34 2.621-.425a72.572 72.572 0 003.941-.465c2.688-.394 8.532-.394 11.192 0a75.02 75.02 0 003.781.445c.953.079 2.168.278 2.703.442.535.16 1.461.36 2.055.433.594.079 1.594.325 2.222.551.63.23 1.344.414 1.59.414s.754.137 1.125.309c.375.168 1.168.449 1.766.625.594.18 1.613.535 2.27.797.652.261 1.527.605 1.945.761.77.29 6.46 3.137 7.234 3.622 6.281 3.917 9.512 6.476 13.856 10.964 5.238 5.414 8.715 10.57 12.254 18.16.25.536.632 1.329.851 1.758.215.434.395.942.395 1.13 0 .19.18.76.402 1.269.602 1.383 1.117 2.957 1.36 4.16.12.59.343 1.32.495 1.621.153.3.332 1.063.403 1.688.07.624.277 1.648.453 2.269 1.02 3.531 1.527 13.934.91 18.535-.183 1.367-.39 3.02-.46 3.672-.118 1.117-.708 4.004-1.212 5.945l-.52 2.055c-.98 3.957-3.402 9.594-6.359 14.809-1.172 2.07-5.101 7.668-5.843 8.324-.067.058-.399.45-.735.863-.336.418-1.414 1.586-2.39 2.594-4.301 4.441-7.77 7.187-13.86 10.969-.722.449-6.847 3.441-7.992 3.906-.594.238-1.586.64-2.203.89-.613.247-1.297.454-1.512.458-.215.003-.781.195-1.258.425-.476.23-1.082.422-1.351.426-.266.004-1.043.192-1.727.418-.683.23-1.633.477-2.11.55-.476.075-1.495.278-2.269.45-.773.172-3.11.508-5.187.746a59.06 59.06 0 01-13.945-.031zm4.703-12.5c.3-.234.609-.7.691-1.027.18-.723 29.234-58.97 29.781-59.7.461-.617.504-1.605.082-1.953-.222-.187-3.004-.246-10.43-.234-5.57.012-10.253.016-10.406.012-.226-.008-.273-3.73-.25-19.672.016-10.817-.035-19.766-.113-19.89-.078-.126-.383-.227-.68-.227-.418 0-.613.18-.87.808-.485 1.168-1.825 3.82-8.348 16.485a3554.569 3554.569 0 00-4.055 7.89c-1.156 2.262-2.98 5.813-4.047 7.89a8751.248 8751.248 0 00-8.598 16.759c-4.933 9.636-5.53 10.785-5.742 11.039-.41.496-.633 1.64-.402 2.07.21.394.629.41 11.043.394 5.953-.007 10.863.024 10.914.07.137.141.086 37.31-.055 38.196-.093.582-.031.89.235 1.156.46.461.586.457 1.25-.066zm0 0\" fill=\"#049688\"></path></svg>"
+  },
+  {
+   "name": "Pandas",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#130754\" d=\"M46.236 7.567h13.99v29.047h-13.99Zm0 59.668h13.99V96.28h-13.99Z\"></path><path fill=\"#ffca00\" d=\"M46.236 45.092h13.99v13.705h-13.99Z\"></path><path fill=\"#130754\" d=\"M23.763 31.446h13.989V128h-13.99ZM68.245 91.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z\"></path><path fill=\"#e70488\" d=\"M68.245 69.011h13.99v13.705h-13.99Z\"></path><path fill=\"#130754\" d=\"M90.248 0h13.99v96.554h-13.99Z\"></path></svg>"
+  },
+  {
+   "name": "TensorFlow",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 128 128\">\n  <path d=\"m61.55 128-21.84-12.68V40.55L6.81 59.56l.08-28.32L61.55 0zM66.46 0v128l21.84-12.68V79.31l16.49 9.53-.1-24.63-16.39-9.36v-14.3l32.89 19.01-.08-28.32z\" fill=\"#ff6f00\"></path>\n</svg>"
+  },
+  {
+   "name": "Numpy",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#4DABCF\" d=\"m55.012 26.006-21.38-10.789L10.154 26.93l21.969 11.027Zm9.808 4.951L87.241 42.28 63.982 53.955l-22-11.043Zm29.948-15.581 23.037 11.552L97.2 37.272 74.735 25.938ZM84.853 10.4 64.113 0 43.598 10.24 64.97 21.014ZM68.64 99.702V128l25.122-12.537-.023-28.31ZM93.727 77.27l-.028-28.012-25.06 12.458V89.74Zm30.158-5.246v28.41l-21.43 10.69-.017-28.279zm0-9.935V34.25l-21.47 10.673.016 28.068z\"></path><path fill=\"#4c75cf\" d=\"m59.77 61.716-16.918-8.512V89.97s-20.7-44.033-22.612-47.99c-.246-.513-1.263-1.07-1.522-1.209-3.731-1.947-14.603-7.45-14.603-7.45v64.977l15.04 8.063V72.382s20.478 39.346 20.689 39.78c.214.429 2.257 4.57 4.459 6.028 2.92 1.939 15.458 9.477 15.458 9.477z\"></path></svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20Data%20Science%20Training%20in%20Perungudi%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the Data Science Course in Perungudi",
+  "sub": "",
+  "paras": [
+   "Our Data Science Course in Perungudi is for students, freshers, working professionals and beginners who learn best by building, not just watching. Start with Python, SQL and statistics, then move into machine learning, Generative AI, RAG and AI agents through live classes, hands-on practice, assignments and real-world projects. Our mentors stay close to clear your doubts, review your code and keep you moving forward. Notes, ready-to-use code, project templates and session recordings make revision easy, even on busy days. Your projects and end-to-end capstone build a portfolio worth showing employers, while resume guidance, mock interviews, career support and a completion certificate help you take that next step with real confidence."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "Data Science training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start from the basics with no prior Data Science experience required. Learn step by step and build confidence as you go."
+   },
+   {
+    "title": "Level Up as a Developer",
+    "text": "Learn how to use Python, SQL, ML, and Data Analytics to turn your existing coding skills into practical Data Science skills."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Build practical Data Science and analytical skills that can help you move from your current role toward a career in Data Science."
+   },
+   {
+    "title": "Anyone Ready to Learn Data Science",
+    "text": "Explore Data Science through practical projects and real-world datasets, and build skills you can apply to real-world problems."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "Data Science Training in Perungudi Curriculum",
+  "sub": "Build job-ready Data Science skills across Python, SQL, statistics, data analysis, ML, and model deployment. Learn through hands-on projects and real-world datasets while building practical solutions for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 01 · PYTHON, MATHEMATICS & ML FOUNDATIONS",
+    "modules": [
+     {
+      "no": "01",
+      "title": "Python Programming for Data Science",
+      "summary": "Master Python programming and essential tools to process real-world datasets, automate tasks, and build robust data workflows.",
+      "topics": [
+       "Python fundamentals, OOP, functions, and advanced programming",
+       "Data analysis using NumPy, Pandas, and Polars",
+       "SQL queries and relational database management",
+       "Data cleaning, transformation, and processing",
+       "Git and GitHub for version control",
+       "Building basic ETL pipelines using Python"
+      ],
+      "level": "Beginner",
+      "build": "Build an automated Python pipeline extracting API data, cleaning it, and loading to PostgreSQL."
+     },
+     {
+      "no": "02",
+      "title": "Mathematics, Statistics & Data Analysis",
+      "summary": "Understand the core mathematical and statistical concepts needed to analyze data, identify patterns, and drive business decisions.",
+      "topics": [
+       "Basic linear algebra and calculus for data science",
+       "Probability, distributions, and statistical concepts",
+       "Descriptive and inferential statistics",
+       "Hypothesis testing and A/B testing",
+       "Data visualization and exploratory data analysis (EDA)",
+       "Statistical analysis and business data interpretation"
+      ],
+      "level": "Beginner to Intermediate",
+      "build": "Develop a customer segmentation system using statistical analysis and clustering to identify business opportunities."
+     },
+     {
+      "no": "03",
+      "title": "Machine Learning & Deep Learning",
+      "summary": "Build intelligent models that identify complex patterns, make accurate predictions, and solve real-world business problems.",
+      "topics": [
+       "Introduction to machine learning and its applications",
+       "Supervised learning – Regression and Classification",
+       "Unsupervised learning – Clustering and PCA",
+       "Decision Trees, Random Forest, and SVM",
+       "Neural networks and deep learning fundamentals",
+       "Model training, testing, and performance evaluation"
+      ],
+      "level": "Intermediate",
+      "build": "Develop a customer churn prediction model to identify users likely to stop using services."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 02 · ADVANCED MACHINE LEARNING & MLOps",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Advanced Machine Learning & Predictive Analytics",
+      "summary": "Explore advanced machine learning techniques to solve complex prediction and business problems using real-world datasets.",
+      "topics": [
+       "Advanced algorithms using XGBoost, LightGBM, and CatBoost",
+       "Feature engineering and feature selection",
+       "Time-series forecasting and trend analysis",
+       "Recommendation systems",
+       "Handling missing values and imbalanced datasets",
+       "Model interpretation using SHAP and LIME"
+      ],
+      "level": "Intermediate",
+      "build": "Build a real-time fraud detection system using XGBoost to identify suspicious financial transactions."
+     },
+     {
+      "no": "05",
+      "title": "MLOps & Model Deployment",
+      "summary": "Master the engineering practices required to deploy, manage, and monitor machine learning models in production environments.",
+      "topics": [
+       "Model deployment using Flask and FastAPI",
+       "Docker fundamentals and containerization",
+       "Experiment tracking using MLflow",
+       "Model versioning and management",
+       "CI/CD pipelines for machine learning",
+       "Model monitoring and performance tracking"
+      ],
+      "level": "Advanced",
+      "build": "Deploy an ML model via FastAPI and Docker, setting up an automated CI/CD pipeline."
+     },
+     {
+      "no": "06",
+      "title": "Big Data Processing & Vector Databases",
+      "summary": "Process massive datasets and leverage modern vector database technologies powering today's AI and data-driven applications.",
+      "topics": [
+       "Introduction to Big Data processing",
+       "Data processing using Apache Spark and PySpark",
+       "Vector database fundamentals",
+       "Working with Pinecone, Chroma, and Milvus",
+       "Text embeddings and semantic search",
+       "Data ingestion and retrieval techniques"
+      ],
+      "level": "Intermediate to Advanced",
+      "build": "Build a vector-powered semantic search engine to query large PDF corpora using natural language."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 03 · GENERATIVE AI, LLMs & INTELLIGENT APPLICATIONS",
+    "modules": [
+     {
+      "no": "07",
+      "title": "Generative AI & Large Language Models",
+      "summary": "Understand how Generative AI works and leverage Large Language Models to build intelligent, domain-specific applications.",
+      "topics": [
+       "Introduction to Generative AI and LLMs",
+       "Transformer architecture and attention mechanisms",
+       "Prompt engineering techniques",
+       "Working with OpenAI and open-source LLMs",
+       "Model fine-tuning using LoRA and QLoRA",
+       "LLM evaluation and hallucination management"
+      ],
+      "level": "Advanced",
+      "build": "Fine-tune an open-source LLM using QLoRA to act as an expert domain assistant."
+     },
+     {
+      "no": "08",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "summary": "Connect Large Language Models with external data to build AI applications providing accurate, context-based answers.",
+      "topics": [
+       "Introduction to RAG architecture",
+       "Document loading and text chunking",
+       "Embeddings and vector database integration",
+       "Semantic search and information retrieval",
+       "Advanced RAG and GraphRAG fundamentals",
+       "RAG evaluation using RAGAS and DeepEval"
+      ],
+      "level": "Advanced",
+      "build": "Build a GraphRAG-powered assistant ingesting corporate documents to provide cited, highly accurate answers."
+     },
+     {
+      "no": "09",
+      "title": "AI Agents & Model Context Protocol (MCP)",
+      "summary": "Build AI agents that understand instructions, utilize external tools, and autonomously automate complex business tasks.",
+      "topics": [
+       "Introduction to AI agents and agent workflows",
+       "Reasoning, planning, and memory management",
+       "Model Context Protocol (MCP) fundamentals",
+       "Building custom MCP servers",
+       "Tool calling and API integration",
+       "Multi-agent systems and workflow automation"
+      ],
+      "level": "Expert",
+      "build": "Create an MCP-powered agent to query databases, check CRM, and draft automated follow-ups."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 04 · ENTERPRISE AI APPLICATIONS & CAREER DEVELOPMENT",
+    "modules": [
+     {
+      "no": "10",
+      "title": "Deep Learning & Multimodal AI",
+      "summary": "Explore advanced AI models processing text, images, audio, and video to develop rich, multimodal intelligent applications.",
+      "topics": [
+       "Computer vision and image processing",
+       "Convolutional Neural Networks (CNNs)",
+       "Natural Language Processing (NLP)",
+       "Vision-Language Models (VLMs)",
+       "Speech recognition using Whisper",
+       "Model optimization using ONNX and TensorRT"
+      ],
+      "level": "Expert",
+      "build": "Build a multimodal API using VLMs to analyze images, extract audio, and generate descriptions."
+     },
+     {
+      "no": "11",
+      "title": "AI Security, Evaluation & Governance",
+      "summary": "Build reliable, secure AI applications by implementing industry-standard guardrails, evaluation metrics, and responsible AI practices.",
+      "topics": [
+       "AI security fundamentals and prompt injection",
+       "AI guardrails and output validation",
+       "Data privacy and PII protection",
+       "AI model testing and evaluation",
+       "Bias detection and responsible AI",
+       "AI monitoring and performance assessment"
+      ],
+      "level": "Advanced",
+      "build": "Build a secure AI research system filtering hallucinations and PII using strict automated guardrails."
+     },
+     {
+      "no": "12",
+      "title": "Industry Capstone Project & Career Preparation",
+      "summary": "Synthesize your skills into a massive, portfolio-defining capstone project while preparing for the rigorous AI job market.",
+      "topics": [
+       "End-to-end data science project development",
+       "Data collection, cleaning, and analysis",
+       "Machine learning model development",
+       "AI application development and deployment",
+       "Resume building and GitHub portfolio preparation",
+       "Technical interviews and career guidance"
+      ],
+      "level": "Expert",
+      "build": "Deploy a full-stack AI data science application from scratch with ML, GenAI, and scalable backend."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our Data Science Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "Python",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><linearGradient id=\"python-original-a-t1\" gradientUnits=\"userSpaceOnUse\" x1=\"70.252\" y1=\"1237.476\" x2=\"170.659\" y2=\"1151.089\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#5A9FD4\"></stop><stop offset=\"1\" stop-color=\"#306998\"></stop></linearGradient><linearGradient id=\"python-original-b-t1\" gradientUnits=\"userSpaceOnUse\" x1=\"209.474\" y1=\"1098.811\" x2=\"173.62\" y2=\"1149.537\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#FFD43B\"></stop><stop offset=\"1\" stop-color=\"#FFE873\"></stop></linearGradient><path fill=\"url(#python-original-a-t1)\" d=\"M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z\" transform=\"translate(0 10.26)\"></path><path fill=\"url(#python-original-b-t1)\" d=\"M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z\" transform=\"translate(0 10.26)\"></path><radialGradient id=\"python-original-c-t1\" cx=\"1825.678\" cy=\"444.45\" r=\"26.743\" gradientTransform=\"matrix(0 -.24 -1.055 0 532.979 557.576)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#B8B8B8\" stop-opacity=\".498\"></stop><stop offset=\"1\" stop-color=\"#7F7F7F\" stop-opacity=\"0\"></stop></radialGradient><path opacity=\".444\" fill=\"url(#python-original-c-t1)\" d=\"M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z\"></path></svg>"
+   },
+   {
+    "name": "FastAPI",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path d=\"M56.813 127.586c-1.903-.227-3.899-.52-4.434-.652a48.078 48.078 0 00-2.375-.5 36.042 36.042 0 01-2.703-.633c-4.145-1.188-4.442-1.285-7.567-2.563-2.875-1.172-8.172-3.91-9.984-5.156-.496-.344-.96-.621-1.031-.621-.07 0-1.23-.816-2.578-1.813-8.57-6.343-15.004-14.043-19.653-23.527-.8-1.629-1.453-3.074-1.453-3.21 0-.134-.144-.505-.32-.817-.363-.649-.88-2.047-1.297-3.492a20.047 20.047 0 00-.625-1.813c-.195-.46-.352-1.02-.352-1.246 0-.227-.195-.965-.433-1.645-.238-.675-.43-1.472-.43-1.77 0-.296-.187-1.32-.418-2.276C.598 73.492 0 67.379 0 63.953c0-3.422.598-9.535 1.16-11.894.23-.957.418-2 .418-2.32 0-.321.145-.95.32-1.4.18-.448.41-1.253.516-1.788.11-.535.36-1.457.563-2.055l.59-1.726c.433-1.293.835-2.387 1.027-2.813.11-.238.539-1.21.957-2.16.676-1.535 2.125-4.43 2.972-5.945.309-.555.426-.739 2.098-3.352 2.649-4.148 7.176-9.309 11.39-12.988 1.485-1.297 6.446-5.063 6.669-5.063.062 0 .53-.281 1.043-.625 1.347-.902 2.668-1.668 4.39-2.531a53.06 53.06 0 001.836-.953c.285-.164.82-.41 3.567-1.64.605-.27 1.257-.516 3.136-1.173.414-.144 1.246-.449 1.84-.672.598-.222 1.301-.406 1.563-.406.258 0 .937-.18 1.508-.402.57-.223 1.605-.477 2.304-.563.696-.082 1.621-.277 2.055-.43.43-.148 1.61-.34 2.621-.425a72.572 72.572 0 003.941-.465c2.688-.394 8.532-.394 11.192 0a75.02 75.02 0 003.781.445c.953.079 2.168.278 2.703.442.535.16 1.461.36 2.055.433.594.079 1.594.325 2.222.551.63.23 1.344.414 1.59.414s.754.137 1.125.309c.375.168 1.168.449 1.766.625.594.18 1.613.535 2.27.797.652.261 1.527.605 1.945.761.77.29 6.46 3.137 7.234 3.622 6.281 3.917 9.512 6.476 13.856 10.964 5.238 5.414 8.715 10.57 12.254 18.16.25.536.632 1.329.851 1.758.215.434.395.942.395 1.13 0 .19.18.76.402 1.269.602 1.383 1.117 2.957 1.36 4.16.12.59.343 1.32.495 1.621.153.3.332 1.063.403 1.688.07.624.277 1.648.453 2.269 1.02 3.531 1.527 13.934.91 18.535-.183 1.367-.39 3.02-.46 3.672-.118 1.117-.708 4.004-1.212 5.945l-.52 2.055c-.98 3.957-3.402 9.594-6.359 14.809-1.172 2.07-5.101 7.668-5.843 8.324-.067.058-.399.45-.735.863-.336.418-1.414 1.586-2.39 2.594-4.301 4.441-7.77 7.187-13.86 10.969-.722.449-6.847 3.441-7.992 3.906-.594.238-1.586.64-2.203.89-.613.247-1.297.454-1.512.458-.215.003-.781.195-1.258.425-.476.23-1.082.422-1.351.426-.266.004-1.043.192-1.727.418-.683.23-1.633.477-2.11.55-.476.075-1.495.278-2.269.45-.773.172-3.11.508-5.187.746a59.06 59.06 0 01-13.945-.031zm4.703-12.5c.3-.234.609-.7.691-1.027.18-.723 29.234-58.97 29.781-59.7.461-.617.504-1.605.082-1.953-.222-.187-3.004-.246-10.43-.234-5.57.012-10.253.016-10.406.012-.226-.008-.273-3.73-.25-19.672.016-10.817-.035-19.766-.113-19.89-.078-.126-.383-.227-.68-.227-.418 0-.613.18-.87.808-.485 1.168-1.825 3.82-8.348 16.485a3554.569 3554.569 0 00-4.055 7.89c-1.156 2.262-2.98 5.813-4.047 7.89a8751.248 8751.248 0 00-8.598 16.759c-4.933 9.636-5.53 10.785-5.742 11.039-.41.496-.633 1.64-.402 2.07.21.394.629.41 11.043.394 5.953-.007 10.863.024 10.914.07.137.141.086 37.31-.055 38.196-.093.582-.031.89.235 1.156.46.461.586.457 1.25-.066zm0 0\" fill=\"#049688\"></path></svg>"
+   },
+   {
+    "name": "Pandas",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#130754\" d=\"M46.236 7.567h13.99v29.047h-13.99Zm0 59.668h13.99V96.28h-13.99Z\"></path><path fill=\"#ffca00\" d=\"M46.236 45.092h13.99v13.705h-13.99Z\"></path><path fill=\"#130754\" d=\"M23.763 31.446h13.989V128h-13.99ZM68.245 91.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z\"></path><path fill=\"#e70488\" d=\"M68.245 69.011h13.99v13.705h-13.99Z\"></path><path fill=\"#130754\" d=\"M90.248 0h13.99v96.554h-13.99Z\"></path></svg>"
+   },
+   {
+    "name": "TensorFlow",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 128 128\">\n  <path d=\"m61.55 128-21.84-12.68V40.55L6.81 59.56l.08-28.32L61.55 0zM66.46 0v128l21.84-12.68V79.31l16.49 9.53-.1-24.63-16.39-9.36v-14.3l32.89 19.01-.08-28.32z\" fill=\"#ff6f00\"></path>\n</svg>"
+   },
+   {
+    "name": "Numpy",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#4DABCF\" d=\"m55.012 26.006-21.38-10.789L10.154 26.93l21.969 11.027Zm9.808 4.951L87.241 42.28 63.982 53.955l-22-11.043Zm29.948-15.581 23.037 11.552L97.2 37.272 74.735 25.938ZM84.853 10.4 64.113 0 43.598 10.24 64.97 21.014ZM68.64 99.702V128l25.122-12.537-.023-28.31ZM93.727 77.27l-.028-28.012-25.06 12.458V89.74Zm30.158-5.246v28.41l-21.43 10.69-.017-28.279zm0-9.935V34.25l-21.47 10.673.016 28.068z\"></path><path fill=\"#4c75cf\" d=\"m59.77 61.716-16.918-8.512V89.97s-20.7-44.033-22.612-47.99c-.246-.513-1.263-1.07-1.522-1.209-3.731-1.947-14.603-7.45-14.603-7.45v64.977l15.04 8.063V72.382s20.478 39.346 20.689 39.78c.214.429 2.257 4.57 4.459 6.028 2.92 1.939 15.458 9.477 15.458 9.477z\"></path></svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with Data Science Training in Perungudi",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "Enterprise RAG Knowledge Assistant with GraphRAG",
+    "text": "Build an AI-powered knowledge assistant that searches company documents, PDFs, and internal knowledge bases to answer complex questions accurately. Integrate vector databases with Neo4j to retrieve information through semantic search and connected relationships, generating context-based answers with supporting references using Python, LangChain, and GraphRAG."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Autonomous Multi-Agent Financial Research & Reporting System",
+    "text": "Develop an AI-powered financial research system using multiple specialized agents to collect, analyze, and summarize financial data. Leverage Python, financial APIs, Pandas, and visualization tools to calculate metrics and identify trends, while integrating researcher, analyst, writer, and reviewer agents to automate the complete financial reporting process end-to-end."
+   },
+   {
+    "tag": "Project 3",
+    "title": "Real-Time Fraud Detection & Alert System",
+    "text": "Build a machine learning application that identifies suspicious financial transactions using historical data and predictive models. Implement XGBoost, Kafka, and FastAPI to process transactions, detect unusual patterns, and generate real-time fraud alerts, while creating Grafana monitoring dashboards to track detection results, model performance, and system activity."
+   },
+   {
+    "tag": "Project 4",
+    "title": "AI-Powered Supply Chain Demand Forecasting & Optimization",
+    "text": "Develop a demand forecasting system that predicts future product sales using historical data, seasonal trends, and external factors. Apply machine learning and time-series algorithms to estimate demand and recommend optimal inventory levels, integrating Generative AI to create business reports that explain predictions, inventory risks, and recommended actions."
+   },
+   {
+    "tag": "Project 5",
+    "title": "AI-Powered Healthcare Diagnostic Support System",
+    "text": "Build an AI-powered healthcare application that analyzes patient information and medical images to support clinical assessment. Use NLP, deep learning, and computer vision to process patient records, identify image patterns, and generate explainable predictions, integrating SHAP and an interactive dashboard to display results, and contributing factors."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your Course Trainers",
+  "title": "Guidance From Trainers With Real-World Experience",
+  "sub": "",
+  "items": [
+   {
+    "photo": "{{uploads}}/2026/10/s-hemalatha-1-300x300.jpg",
+    "name": "Hemalatha S",
+    "role": "Industry Mentor",
+    "bio": "Industry expert and technical trainer specializing in AI, Python, SQL, and Data Analysis, with corporate training experience and a strong focus on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Analysis",
+     "AI/ML",
+     "Data Structures & Algorithms"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/manoj-d-300x300.jpg",
+    "name": "Manoj D",
+    "role": "Data Engineering Mentor",
+    "bio": "Passionate about Data Engineering and AI/ML, with hands‑on experience in Python, SQL, Data Analytics, and modern data technologies. Helps learners understand concepts through practical, industry‑oriented training.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Engineering",
+     "AI/ML",
+     "AWS"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/mentor-new-300x300.jpg",
+    "name": "Faizal Ahmed",
+    "role": "Industry Mentor",
+    "bio": "Ex‑Fidelity industry expert and technical trainer specialising in Python, SQL and Azure data engineering with Data Factory, Databricks and PySpark. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Azure Data Factory",
+     "Azure Databricks",
+     "PySpark"
+    ]
+   }
+  ]
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "Data Science Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "Data Science",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "Data Science Training Placement Assistance",
+  "sub": "Data Science Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "Skills You’ll Gain from Data Science Training in Perungudi",
+  "title": "By the end, you can do this",
+  "items": [
+   "Master practical Data Science skills through mentor-guided, hands-on learning and enterprise-grade real-world projects.",
+   "Gain expert-level proficiency in Python, SQL, Pandas, and Machine Learning through proven, industry-standard applications.",
+   "Develop reliable data analysis and problem-solving skills to tackle complex, real-world business challenges with confidence.",
+   "Apply data engineering techniques to clean, transform, and prepare raw data for high-impact analysis.",
+   "Create professional, enterprise-ready data visualizations and dashboards that effectively communicate insights to stakeholders.",
+   "Build, deploy, and evaluate Machine Learning models for real-world industry use cases.",
+   "Build a professional portfolio by completing industry-relevant capstone projects.",
+   "Gain hands-on experience using real-world datasets and standard Data Science workflows.",
+   "Strengthen your career with resume building, technical mock interviews, and career coaching.",
+   "Earn a course completion certificate backed by practical skills for your next career step."
+  ]
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "Data Scientist",
+    "text": "Analyze complex datasets, build predictive models and apply machine learning techniques to solve real-world business problems."
+   },
+   {
+    "title": "Machine Learning Engineer",
+    "text": "Build, train and deploy machine learning models for scalable, data-driven applications and business solutions."
+   },
+   {
+    "title": "Data Analyst",
+    "text": "Transform raw data into meaningful insights using SQL, Python, Excel and visualization tools to support business decisions."
+   },
+   {
+    "title": "Data Engineer",
+    "text": "Build reliable data pipelines, integrate large datasets and manage data infrastructure to support analytics and machine learning applications."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "Data Scientist",
+     "₹5–8 LPA",
+     "₹8–15 LPA",
+     "₹15–25+ LPA"
+    ],
+    [
+     "Machine Learning Engineer",
+     "₹5–9 LPA",
+     "₹9–17 LPA",
+     "₹17–28+ LPA"
+    ],
+    [
+     "Data Analyst",
+     "₹4–7 LPA",
+     "₹7–12 LPA",
+     "₹12–20+ LPA"
+    ],
+    [
+     "Data Engineer",
+     "₹5–8 LPA",
+     "₹8–15 LPA",
+     "₹15–25+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "Video stories",
+  "title": "Hear it from our learners",
+  "sub": "Real learners on what changed for them after Intellea."
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Karthik Raja",
+    "course": "Data Science",
+    "initials": "KR",
+    "text": "The Python and machine-learning sessions finally clicked, because we built models instead of just watching slides."
+   },
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "Proudly placed",
+  "title": "Our learners, now at <b>leading companies</b>",
+  "sub": "Recent Intellea learners and the offers they earned.",
+  "items": [
+   {
+    "src": "{{theme}}/assets/home/placed-3.webp",
+    "alt": "Divya Bharathi, Data Scientist, placed at Zoho (9 LPA)",
+    "name": "Divya Bharathi",
+    "role": "Data Scientist",
+    "company": "Zoho",
+    "package": "9 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-10.webp",
+    "alt": "Arjun Kumar, Data Scientist, placed at Altimetrik (24 LPA)",
+    "name": "Arjun Kumar",
+    "role": "Data Scientist",
+    "company": "Altimetrik",
+    "package": "24 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-22.webp",
+    "alt": "Anuradha, Data Scientist, placed at Tech Mahindra (10 LPA)",
+    "name": "Anuradha",
+    "role": "Data Scientist",
+    "company": "Tech Mahindra",
+    "package": "10 LPA"
+   }
+  ]
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the Data Science Course in Perungudi",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for Data Science Training in Perungudi?",
+    "a": "<p>Choose Intellea for our industry-validated curriculum and expert-led live training that perfectly bridges the gap between academic learning and real-world industry demands. We have a proven track record of transforming beginners and working professionals in Perungudi into job-ready data experts with comprehensive, 100% placement support.</p>"
+   },
+   {
+    "q": "How much does the Data Science course cost in Perungudi?",
+    "a": "<p>We offer transparent, competitive pricing with flexible EMI options to ensure you receive premium, industry-backed education without any financial stress. </p>"
+   },
+   {
+    "q": "Who will train me in Data Science, and how are trainers selected?",
+    "a": "<p>Your trainers are industry experts, including experts from top companies like Fidelity and Amazon, who bring extensive real-world Data Science experience to the classroom. They undergo a rigorous selection and peer-review process to ensure they deliver practical, expert-level mentorship tailored specifically to your learning pace.</p>"
+   },
+   {
+    "q": "What training modes are available for the Data Science course?",
+    "a": "<p>We offer flexible, learner-centric formats including interactive live online classes, offline hands-on sessions at our Perungudi center, and hybrid learning options. </p>"
+   },
+   {
+    "q": "What real-world projects are included in the Data Science course?",
+    "a": "<p>You will build an authoritative, job-ready portfolio by working on industry-grade projects like Enterprise Customer Churn Prediction, Real-Time Fraud Detection, and AI-Driven Sales Forecasting. </p>"
+   },
+   {
+    "q": "What is the duration of the Data Science course in Perungudi?",
+    "a": "<p>The comprehensive program features a structured, multi-phase timeline designed to balance deep, hands-on learning with your personal and professional schedule. </p>"
+   },
+   {
+    "q": "What happens if I miss a Data Science training session?",
+    "a": "<p>You will never fall behind, as we provide trusted, lifetime access to high-quality session recordings, detailed notes, and reusable code templates. </p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance after completing the Data Science course?",
+    "a": "<p>Yes, we provide dedicated, end-to-end career support that actively continues even after your learning modules are fully complete. This includes expert resume building, technical mock interviews, portfolio reviews, and direct referrals to our trusted network of hiring partners until you successfully land your job.</p>"
+   },
+   {
+    "q": "Is the Data Science certification worth it?",
+    "a": "<p>Absolutely, our industry-recognized Intellea certification validates your hands-on expertise and practical skills to prospective tech employers. It significantly boosts your professional credibility, serves as a shareable credential on LinkedIn, and greatly enhances your employability in the competitive data market.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor?",
+    "a": "<p>Please contact our course advisor at <a href=\"tel:+917448848481\">+91 7448848481</a> , or you can share your queries through <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a>. </p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-perungudi",
+   "digital-marketing-training-in-perungudi",
+   "generative-ai-training-in-perungudi"
+  ],
+  "all": "See all 19 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

@@ -1,0 +1,733 @@
+{
+ "slug": "full-stack-development-training-course-in-perungudi",
+ "title": "Full Stack Development Training in Perungudi",
+ "h1": "Full Stack Development <em>Training</em> in Perungudi",
+ "points": [
+  "Start Your <b>Full-Stack Web Developer Career</b> in Chennai Right Now.",
+  "Get <b>100% Placement Support</b> with Full Stack Development Training.",
+  "Complete Practical Web Development Training with Course Certification.",
+  "Work on Practical Projects Using <b>Modern Development Technologies.</b>"
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{uploads}}/2026/10/Full-Stack-Data-Engineer-Brochure-Career-Ready.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "Full Stack Development training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "JavaScript",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#F0DB4F\" d=\"M1.408 1.408h125.184v125.185H1.408z\"></path><path fill=\"#323330\" d=\"M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z\"></path></svg>"
+  },
+  {
+   "name": "React",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><g fill=\"#61DAFB\"><circle cx=\"64\" cy=\"64\" r=\"11.4\"></circle><path d=\"M107.3 45.2c-2.2-.8-4.5-1.6-6.9-2.3.6-2.4 1.1-4.8 1.5-7.1 2.1-13.2-.2-22.5-6.6-26.1-1.9-1.1-4-1.6-6.4-1.6-7 0-15.9 5.2-24.9 13.9-9-8.7-17.9-13.9-24.9-13.9-2.4 0-4.5.5-6.4 1.6-6.4 3.7-8.7 13-6.6 26.1.4 2.3.9 4.7 1.5 7.1-2.4.7-4.7 1.4-6.9 2.3C8.2 50 1.4 56.6 1.4 64s6.9 14 19.3 18.8c2.2.8 4.5 1.6 6.9 2.3-.6 2.4-1.1 4.8-1.5 7.1-2.1 13.2.2 22.5 6.6 26.1 1.9 1.1 4 1.6 6.4 1.6 7.1 0 16-5.2 24.9-13.9 9 8.7 17.9 13.9 24.9 13.9 2.4 0 4.5-.5 6.4-1.6 6.4-3.7 8.7-13 6.6-26.1-.4-2.3-.9-4.7-1.5-7.1 2.4-.7 4.7-1.4 6.9-2.3 12.5-4.8 19.3-11.4 19.3-18.8s-6.8-14-19.3-18.8zM92.5 14.7c4.1 2.4 5.5 9.8 3.8 20.3-.3 2.1-.8 4.3-1.4 6.6-5.2-1.2-10.7-2-16.5-2.5-3.4-4.8-6.9-9.1-10.4-13 7.4-7.3 14.9-12.3 21-12.3 1.3 0 2.5.3 3.5.9zM81.3 74c-1.8 3.2-3.9 6.4-6.1 9.6-3.7.3-7.4.4-11.2.4-3.9 0-7.6-.1-11.2-.4-2.2-3.2-4.2-6.4-6-9.6-1.9-3.3-3.7-6.7-5.3-10 1.6-3.3 3.4-6.7 5.3-10 1.8-3.2 3.9-6.4 6.1-9.6 3.7-.3 7.4-.4 11.2-.4 3.9 0 7.6.1 11.2.4 2.2 3.2 4.2 6.4 6 9.6 1.9 3.3 3.7 6.7 5.3 10-1.7 3.3-3.4 6.6-5.3 10zm8.3-3.3c1.5 3.5 2.7 6.9 3.8 10.3-3.4.8-7 1.4-10.8 1.9 1.2-1.9 2.5-3.9 3.6-6 1.2-2.1 2.3-4.2 3.4-6.2zM64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3 2.3.1 4.6.2 6.9.2 2.3 0 4.6-.1 6.9-.2-2.2 2.9-4.5 5.7-6.9 8.3zm-18.6-15c-3.8-.5-7.4-1.1-10.8-1.9 1.1-3.3 2.3-6.8 3.8-10.3 1.1 2 2.2 4.1 3.4 6.1 1.2 2.2 2.4 4.1 3.6 6.1zm-7-25.5c-1.5-3.5-2.7-6.9-3.8-10.3 3.4-.8 7-1.4 10.8-1.9-1.2 1.9-2.5 3.9-3.6 6-1.2 2.1-2.3 4.2-3.4 6.2zM64 30.2c2.4 2.6 4.7 5.4 6.9 8.3-2.3-.1-4.6-.2-6.9-.2-2.3 0-4.6.1-6.9.2 2.2-2.9 4.5-5.7 6.9-8.3zm22.2 21l-3.6-6c3.8.5 7.4 1.1 10.8 1.9-1.1 3.3-2.3 6.8-3.8 10.3-1.1-2.1-2.2-4.2-3.4-6.2zM31.7 35c-1.7-10.5-.3-17.9 3.8-20.3 1-.6 2.2-.9 3.5-.9 6 0 13.5 4.9 21 12.3-3.5 3.8-7 8.2-10.4 13-5.8.5-11.3 1.4-16.5 2.5-.6-2.3-1-4.5-1.4-6.6zM7 64c0-4.7 5.7-9.7 15.7-13.4 2-.8 4.2-1.5 6.4-2.1 1.6 5 3.6 10.3 6 15.6-2.4 5.3-4.5 10.5-6 15.5C15.3 75.6 7 69.6 7 64zm28.5 49.3c-4.1-2.4-5.5-9.8-3.8-20.3.3-2.1.8-4.3 1.4-6.6 5.2 1.2 10.7 2 16.5 2.5 3.4 4.8 6.9 9.1 10.4 13-7.4 7.3-14.9 12.3-21 12.3-1.3 0-2.5-.3-3.5-.9zM96.3 93c1.7 10.5.3 17.9-3.8 20.3-1 .6-2.2.9-3.5.9-6 0-13.5-4.9-21-12.3 3.5-3.8 7-8.2 10.4-13 5.8-.5 11.3-1.4 16.5-2.5.6 2.3 1 4.5 1.4 6.6zm9-15.6c-2 .8-4.2 1.5-6.4 2.1-1.6-5-3.6-10.3-6-15.6 2.4-5.3 4.5-10.5 6-15.5 13.8 4 22.1 10 22.1 15.6 0 4.7-5.8 9.7-15.7 13.4z\"></path></g></svg>"
+  },
+  {
+   "name": "Node.js",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"url(#a-t2)\" d=\"M66.958.825a6.07 6.07 0 0 0-6.035 0L11.103 29.76c-1.895 1.072-2.96 3.095-2.96 5.24v57.988c0 2.143 1.183 4.167 2.958 5.24l49.82 28.934a6.07 6.07 0 0 0 6.036 0l49.82-28.935c1.894-1.072 2.958-3.096 2.958-5.24V35c0-2.144-1.183-4.167-2.958-5.24z\"></path><path fill=\"url(#b-t2)\" d=\"M116.897 29.76 66.841.825A8.161 8.161 0 0 0 65.302.23L9.21 96.798a6.251 6.251 0 0 0 1.657 1.43l50.057 28.934c1.42.833 3.076 1.072 4.615.595l52.66-96.925a3.702 3.702 0 0 0-1.302-1.072z\"></path><path fill=\"url(#c-t2)\" d=\"M116.898 98.225c1.42-.833 2.485-2.262 2.958-3.81L65.066.108c-1.42-.238-2.959-.119-4.26.715L11.104 29.639l53.606 98.355c.71-.12 1.54-.358 2.25-.715z\"></path><defs><linearGradient id=\"a-t2\" x1=\"34.513\" x2=\"27.157\" y1=\"15.535\" y2=\"30.448\" gradientTransform=\"translate(-129.242 -73.715) scale(6.18523)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#3F873F\"></stop><stop offset=\".33\" stop-color=\"#3F8B3D\"></stop><stop offset=\".637\" stop-color=\"#3E9638\"></stop><stop offset=\".934\" stop-color=\"#3DA92E\"></stop><stop offset=\"1\" stop-color=\"#3DAE2B\"></stop></linearGradient><linearGradient id=\"b-t2\" x1=\"30.009\" x2=\"50.533\" y1=\"23.359\" y2=\"8.288\" gradientTransform=\"translate(-129.242 -73.715) scale(6.18523)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".138\" stop-color=\"#3F873F\"></stop><stop offset=\".402\" stop-color=\"#52A044\"></stop><stop offset=\".713\" stop-color=\"#64B749\"></stop><stop offset=\".908\" stop-color=\"#6ABF4B\"></stop></linearGradient><linearGradient id=\"c-t2\" x1=\"21.917\" x2=\"40.555\" y1=\"22.261\" y2=\"22.261\" gradientTransform=\"translate(-129.242 -73.715) scale(6.18523)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".092\" stop-color=\"#6ABF4B\"></stop><stop offset=\".287\" stop-color=\"#64B749\"></stop><stop offset=\".598\" stop-color=\"#52A044\"></stop><stop offset=\".862\" stop-color=\"#3F873F\"></stop></linearGradient></defs></svg>"
+  },
+  {
+   "name": "Express",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path d=\"M126.67 98.44c-4.56 1.16-7.38.05-9.91-3.75-5.68-8.51-11.95-16.63-18-24.9-.78-1.07-1.59-2.12-2.6-3.45C89 76 81.85 85.2 75.14 94.77c-2.4 3.42-4.92 4.91-9.4 3.7l26.92-36.13L67.6 29.71c4.31-.84 7.29-.41 9.93 3.45 5.83 8.52 12.26 16.63 18.67 25.21 6.45-8.55 12.8-16.67 18.8-25.11 2.41-3.42 5-4.72 9.33-3.46-3.28 4.35-6.49 8.63-9.72 12.88-4.36 5.73-8.64 11.53-13.16 17.14-1.61 2-1.35 3.3.09 5.19C109.9 76 118.16 87.1 126.67 98.44zM1.33 61.74c.72-3.61 1.2-7.29 2.2-10.83 6-21.43 30.6-30.34 47.5-17.06C60.93 41.64 63.39 52.62 62.9 65H7.1c-.84 22.21 15.15 35.62 35.53 28.78 7.15-2.4 11.36-8 13.47-15 1.07-3.51 2.84-4.06 6.14-3.06-1.69 8.76-5.52 16.08-13.52 20.66-12 6.86-29.13 4.64-38.14-4.89C5.26 85.89 3 78.92 2 71.39c-.15-1.2-.46-2.38-.7-3.57q.03-3.04.03-6.08zm5.87-1.49h50.43c-.33-16.06-10.33-27.47-24-27.57-15-.12-25.78 11.02-26.43 27.57z\"></path></svg>"
+  },
+  {
+   "name": "MongoDB",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#439934\" d=\"M88.038 42.812c1.605 4.643 2.761 9.383 3.141 14.296.472 6.095.256 12.147-1.029 18.142-.035.165-.109.32-.164.48-.403.001-.814-.049-1.208.012-3.329.523-6.655 1.065-9.981 1.604-3.438.557-6.881 1.092-10.313 1.687-1.216.21-2.721-.041-3.212 1.641-.014.046-.154.054-.235.08l.166-10.051-.169-24.252 1.602-.275c2.62-.429 5.24-.864 7.862-1.281 3.129-.497 6.261-.98 9.392-1.465 1.381-.215 2.764-.412 4.148-.618z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#45A538\" d=\"M61.729 110.054c-1.69-1.453-3.439-2.842-5.059-4.37-8.717-8.222-15.093-17.899-18.233-29.566-.865-3.211-1.442-6.474-1.627-9.792-.13-2.322-.318-4.665-.154-6.975.437-6.144 1.325-12.229 3.127-18.147l.099-.138c.175.233.427.439.516.702 1.759 5.18 3.505 10.364 5.242 15.551 5.458 16.3 10.909 32.604 16.376 48.9.107.318.384.579.583.866l-.87 2.969z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#46A037\" d=\"M88.038 42.812c-1.384.206-2.768.403-4.149.616-3.131.485-6.263.968-9.392 1.465-2.622.417-5.242.852-7.862 1.281l-1.602.275-.012-1.045c-.053-.859-.144-1.717-.154-2.576-.069-5.478-.112-10.956-.18-16.434-.042-3.429-.105-6.857-.175-10.285-.043-2.13-.089-4.261-.185-6.388-.052-1.143-.236-2.28-.311-3.423-.042-.657.016-1.319.029-1.979.817 1.583 1.616 3.178 2.456 4.749 1.327 2.484 3.441 4.314 5.344 6.311 7.523 7.892 12.864 17.068 16.193 27.433z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#409433\" d=\"M65.036 80.753c.081-.026.222-.034.235-.08.491-1.682 1.996-1.431 3.212-1.641 3.432-.594 6.875-1.13 10.313-1.687 3.326-.539 6.652-1.081 9.981-1.604.394-.062.805-.011 1.208-.012-.622 2.22-1.112 4.488-1.901 6.647-.896 2.449-1.98 4.839-3.131 7.182a49.142 49.142 0 01-6.353 9.763c-1.919 2.308-4.058 4.441-6.202 6.548-1.185 1.165-2.582 2.114-3.882 3.161l-.337-.23-1.214-1.038-1.256-2.753a41.402 41.402 0 01-1.394-9.838l.023-.561.171-2.426c.057-.828.133-1.655.168-2.485.129-2.982.241-5.964.359-8.946z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#4FAA41\" d=\"M65.036 80.753c-.118 2.982-.23 5.964-.357 8.947-.035.83-.111 1.657-.168 2.485l-.765.289c-1.699-5.002-3.399-9.951-5.062-14.913-2.75-8.209-5.467-16.431-8.213-24.642a4498.887 4498.887 0 00-6.7-19.867c-.105-.31-.407-.552-.617-.826l4.896-9.002c.168.292.39.565.496.879a6167.476 6167.476 0 016.768 20.118c2.916 8.73 5.814 17.467 8.728 26.198.116.349.308.671.491 1.062l.67-.78-.167 10.052z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#4AA73C\" d=\"M43.155 32.227c.21.274.511.516.617.826a4498.887 4498.887 0 016.7 19.867c2.746 8.211 5.463 16.433 8.213 24.642 1.662 4.961 3.362 9.911 5.062 14.913l.765-.289-.171 2.426-.155.559c-.266 2.656-.49 5.318-.814 7.968-.163 1.328-.509 2.632-.772 3.947-.198-.287-.476-.548-.583-.866-5.467-16.297-10.918-32.6-16.376-48.9a3888.972 3888.972 0 00-5.242-15.551c-.089-.263-.34-.469-.516-.702l3.272-8.84z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#57AE47\" d=\"M65.202 70.702l-.67.78c-.183-.391-.375-.714-.491-1.062-2.913-8.731-5.812-17.468-8.728-26.198a6167.476 6167.476 0 00-6.768-20.118c-.105-.314-.327-.588-.496-.879l6.055-7.965c.191.255.463.482.562.769 1.681 4.921 3.347 9.848 5.003 14.778 1.547 4.604 3.071 9.215 4.636 13.813.105.308.47.526.714.786l.012 1.045c.058 8.082.115 16.167.171 24.251z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#60B24F\" d=\"M65.021 45.404c-.244-.26-.609-.478-.714-.786-1.565-4.598-3.089-9.209-4.636-13.813-1.656-4.93-3.322-9.856-5.003-14.778-.099-.287-.371-.514-.562-.769 1.969-1.928 3.877-3.925 5.925-5.764 1.821-1.634 3.285-3.386 3.352-5.968.003-.107.059-.214.145-.514l.519 1.306c-.013.661-.072 1.322-.029 1.979.075 1.143.259 2.28.311 3.423.096 2.127.142 4.258.185 6.388.069 3.428.132 6.856.175 10.285.067 5.478.111 10.956.18 16.434.008.861.098 1.718.152 2.577z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#A9AA88\" d=\"M62.598 107.085c.263-1.315.609-2.62.772-3.947.325-2.649.548-5.312.814-7.968l.066-.01.066.011a41.402 41.402 0 001.394 9.838c-.176.232-.425.439-.518.701-.727 2.05-1.412 4.116-2.143 6.166-.1.28-.378.498-.574.744l-.747-2.566.87-2.969z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#B6B598\" d=\"M62.476 112.621c.196-.246.475-.464.574-.744.731-2.05 1.417-4.115 2.143-6.166.093-.262.341-.469.518-.701l1.255 2.754c-.248.352-.59.669-.728 1.061l-2.404 7.059c-.099.283-.437.483-.663.722l-.695-3.985z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#C2C1A7\" d=\"M63.171 116.605c.227-.238.564-.439.663-.722l2.404-7.059c.137-.391.48-.709.728-1.061l1.215 1.037c-.587.58-.913 1.25-.717 2.097l-.369 1.208c-.168.207-.411.387-.494.624-.839 2.403-1.64 4.819-2.485 7.222-.107.305-.404.544-.614.812-.109-1.387-.22-2.771-.331-4.158z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#CECDB7\" d=\"M63.503 120.763c.209-.269.506-.508.614-.812.845-2.402 1.646-4.818 2.485-7.222.083-.236.325-.417.494-.624l-.509 5.545c-.136.157-.333.294-.398.477-.575 1.614-1.117 3.24-1.694 4.854-.119.333-.347.627-.525.938-.158-.207-.441-.407-.454-.623-.051-.841-.016-1.688-.013-2.533z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#DBDAC7\" d=\"M63.969 123.919c.178-.312.406-.606.525-.938.578-1.613 1.119-3.239 1.694-4.854.065-.183.263-.319.398-.477l.012 3.64-1.218 3.124-1.411-.495z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#EBE9DC\" d=\"M65.38 124.415l1.218-3.124.251 3.696-1.469-.572z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#CECDB7\" d=\"M67.464 110.898c-.196-.847.129-1.518.717-2.097l.337.23-1.054 1.867z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#4FAA41\" d=\"M64.316 95.172l-.066-.011-.066.01.155-.559-.023.56z\"></path></svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20Full%20Stack%20Development%20Training%20in%20Perungudi%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the Full Stack Development Course in Perungudi",
+  "sub": "",
+  "paras": [
+   "Our Full Stack Development Course in Perungudi is designed for students, freshers, working professionals, and beginners who want to build practical web development skills. The course takes you step by step from the fundamentals to modern frontend and backend development. Through instructor-led training, you’ll learn by coding, practicing, and building real-world web applications. You’ll work with HTML, CSS, JavaScript, React, backend technologies, databases, APIs, Git, and deployment. Experienced mentors will help clarify your doubts and guide you throughout your learning journey. Hands-on projects and a capstone project will help you build a strong development portfolio. You’ll also receive career guidance, interview preparation, and placement assistance as per the program terms."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "Full Stack Development training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start from the basics of web development with no prior coding experience required. Learn step by step and build your confidence through practical coding."
+   },
+   {
+    "title": "Level Up as a Developer",
+    "text": "Strengthen your existing coding skills with modern frontend, backend, database, and cloud technologies. Build better applications and take your development skills further."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Learn practical Full Stack Development skills to move into a web development career. Build real projects, create your portfolio, and prepare for developer roles."
+   },
+   {
+    "title": "Build & Explore",
+    "text": "Learn by creating websites and full stack applications with modern technologies. Turn your ideas into working projects and gain hands-on development experience."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "Full Stack Development Training in Perungudi Curriculum",
+  "sub": "Build job-ready Full Stack Development skills across HTML, CSS, JavaScript, React, Node.js, databases, APIs, authentication, and deployment. Learn through hands-on projects and build real-world web applications for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 1 · FRONTEND DEVELOPMENT",
+    "modules": [
+     {
+      "no": "01",
+      "title": "Web Fundamentals & Internet Basics",
+      "summary": "Web architecture, HTML5, accessibility, and SEO foundations.",
+      "topics": [
+       "How the Internet Works: Client–Server Architecture, HTTP/HTTPS, DNS, and Hosting",
+       "Introduction to Frontend, Backend, and Database Layers",
+       "VS Code Setup, Browser Developer Tools, Extensions, and Debugging",
+       "Semantic HTML5, Forms, Validation, Tables, Multimedia, and Accessibility",
+       "SEO Basics, Meta Tags, Open Graph, and Performance Fundamentals"
+      ],
+      "level": "Beginner",
+      "build": "Build: Responsive Personal Portfolio Landing Page"
+     },
+     {
+      "no": "02",
+      "title": "CSS3, Responsive Design & UI Frameworks",
+      "summary": "Responsive design with CSS3, Flexbox, Grid, Bootstrap, and Tailwind CSS.",
+      "topics": [
+       "CSS Box Model, Positioning, Display, Specificity, and Cascade",
+       "Flexbox and CSS Grid Layouts",
+       "Media Queries, Mobile-First Design, and Responsive Images",
+       "CSS Transitions, Animations, and Custom Properties (Variables)",
+       "Bootstrap 5 Components and Utilities",
+       "Tailwind CSS: Utility-First Workflow and Custom Themes",
+       "SCSS Basics: Nesting, Mixins, and Variables"
+      ],
+      "level": "Beginner → Intermediate",
+      "build": "Build: Responsive E-Commerce Product Listing Page Clone"
+     },
+     {
+      "no": "03",
+      "title": "JavaScript Fundamentals & DOM Manipulation",
+      "summary": "Modern JavaScript, ES6+, DOM manipulation, and browser storage.",
+      "topics": [
+       "Variables, Data Types, Operators, Conditionals, and Loops",
+       "Functions, Scope, Hoisting, Closures, and the this Keyword",
+       "Arrays, Objects, Destructuring, Spread/Rest, and Optional Chaining",
+       "ES6+ Features: Arrow Functions, Modules, and Template Literals",
+       "DOM Selection, Events, Event Bubbling, and Event Delegation",
+       "LocalStorage, SessionStorage, and Cookies",
+       "Error Handling with Try–Catch"
+      ],
+      "level": "Intermediate",
+      "build": "Build: Task Manager Application with CRUD Operations & LocalStorage Persistence"
+     }
+    ]
+   },
+   {
+    "name": "PHASE 2 · ADVANCED JAVASCRIPT & REACT DEVELOPMENT",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Advanced JavaScript & Asynchronous Programming",
+      "summary": "Async JavaScript, APIs, TypeScript, OOP, and modern developer tooling.",
+      "topics": [
+       "Promises, Async/Await, and the Event Loop",
+       "Fetch API, AJAX, and Third-Party API Integration",
+       "Closures, Prototypes, and Object-Oriented Programming (OOP)",
+       "Modules, Bundlers (Vite), and the npm Ecosystem",
+       "Working with Dates, Regular Expressions, and Data Transformation",
+       "Introduction to TypeScript: Types, Interfaces, Generics, and Type Safety"
+      ],
+      "level": "Intermediate",
+      "build": "Build: Live Weather & Currency Dashboard"
+     },
+     {
+      "no": "05",
+      "title": "Version Control, Collaboration & Developer Workflow",
+      "summary": "Git workflows, team collaboration, code quality, and project documentation.",
+      "topics": [
+       "Git Fundamentals: Init, Clone, Commit, Status, Diff, and Log",
+       "Branching, Merging, Conflict Resolution, and Rebase",
+       "GitHub/GitLab Workflows, Pull Requests, and Code Reviews",
+       ".gitignore, README Documentation, and Issue Tracking",
+       "Code Quality: ESLint, Prettier, and Husky Pre-Commit Hooks"
+      ],
+      "level": "Intermediate",
+      "build": "Build: Professional GitHub Portfolio with 5+ Repositories"
+     },
+     {
+      "no": "06",
+      "title": "React.js & Modern Frontend Development",
+      "summary": "React components, routing, state management, and scalable UI development.",
+      "topics": [
+       "JSX, Components, Props, and State",
+       "React Hooks: useState, useEffect, useRef, useMemo, and useCallback",
+       "Custom Hooks and Component Lifecycle",
+       "React Router v6: Dynamic Routes, Nested Routes, and Protected Routes",
+       "Forms, Validation, and Controlled Components",
+       "State Management with Context API and Redux Toolkit",
+       "API Integration, Loading States, and Error Handling",
+       "React Performance Optimization, Lazy Loading, and Code Splitting",
+       "UI Libraries: Material UI, ShadCN, and Ant Design"
+      ],
+      "level": "Intermediate → Advanced",
+      "build": "Build: React-Based E-Commerce Storefront Application"
+     }
+    ]
+   },
+   {
+    "name": "PHASE 3 · BACKEND DEVELOPMENT & DATA MANAGEMENT",
+    "modules": [
+     {
+      "no": "07",
+      "title": "Backend Development with Node.js & Express.js",
+      "summary": "Node.js, Express.js, REST APIs, middleware, and backend security.",
+      "topics": [
+       "Node.js Runtime, Event-Driven Architecture, and Modules",
+       "File System, Streams, and npm Package Management",
+       "Express.js: Routing, Middleware, and Request/Response Cycle",
+       "RESTful API Design Principles and Versioning",
+       "Request Validation, Error Handling, and Centralized Logging",
+       "File Uploads with Multer and Image Processing",
+       "Environment Variables, Configuration, and Security Best Practices",
+       "Rate Limiting, CORS, Helmet, and Input Sanitization"
+      ],
+      "level": "Advanced",
+      "build": "Build: Production-Ready REST API with Postman Documentation"
+     },
+     {
+      "no": "08",
+      "title": "Databases: MongoDB & MySQL",
+      "summary": "SQL, NoSQL, schema design, ORM concepts, and database optimization.",
+      "topics": [
+       "MongoDB & Mongoose",
+       "NoSQL Fundamentals: MongoDB and Mongoose",
+       "Collections, Documents, CRUD Operations, and Querying Operators",
+       "Schema Design: Embedding vs. Referencing",
+       "Mongoose Models, Validation, Middleware, and Population",
+       "Aggregation Pipeline, Indexing, and Performance Tuning",
+       "MySQL / PostgreSQL",
+       "Tables, Keys, Constraints, and Data Types",
+       "JOINs, Subqueries, Aggregation, and Indexing",
+       "Normalization, Transactions, and ACID Properties",
+       "ORM Basics with Sequelize / Prisma"
+      ],
+      "level": "Advanced",
+      "build": "Build: SQL & NoSQL Database Design for Business Applications"
+     },
+     {
+      "no": "09",
+      "title": "Authentication, Security & Payment Integration",
+      "summary": "Authentication, authorization, application security, and payment systems.",
+      "topics": [
+       "JWT-Based Authentication and Refresh Tokens",
+       "Password Hashing with bcrypt",
+       "Role-Based Access Control (RBAC) and Middleware Guards",
+       "OAuth 2.0, Google Login, and Social Login",
+       "Session-Based vs. Token-Based Authentication"
+      ],
+      "level": "Advanced",
+      "build": "Build: Secure Authentication System with Role-Based Dashboards"
+     }
+    ]
+   },
+   {
+    "name": "PHASE 4 · TESTING, DEPLOYMENT & CAPSTONE PROJECT",
+    "modules": [
+     {
+      "no": "10",
+      "title": "Testing, Quality & Performance",
+      "summary": "Testing frameworks, debugging, performance optimization, and API documentation.",
+      "topics": [
+       "Unit Testing with Jest and Vitest",
+       "React Component Testing with React Testing Library",
+       "API Testing with Postman and Supertest",
+       "End-to-End Testing Basics with Playwright / Cypress",
+       "Frontend and Backend Debugging",
+       "Lighthouse Audits, Core Web Vitals, and Bundle Optimization",
+       "API Documentation with Swagger / OpenAPI"
+      ],
+      "level": "Advanced",
+      "build": "Build: Automated Test Suite with 80%+ Code Coverage"
+     },
+     {
+      "no": "11",
+      "title": "DevOps, Deployment & Cloud Basics",
+      "summary": "Docker, CI/CD pipelines, cloud deployment, and application monitoring.",
+      "topics": [
+       "Linux Commands and Shell Basics for Developers",
+       "Development, Staging, and Production Environments",
+       "Docker Containers and Docker Compose Basics",
+       "CI/CD Pipelines with GitHub Actions",
+       "Frontend Deployment: Vercel / Netlify",
+       "Backend Deployment: Render / Railway / AWS EC2"
+      ],
+      "level": "Advanced",
+      "build": "Build: Full-Stack Application Deployment with Custom Domain"
+     },
+     {
+      "no": "12",
+      "title": "Capstone Project & Real-Time Application",
+      "summary": "End-to-end application development using modern full-stack technologies.",
+      "topics": [
+       "E-Commerce Platform: Shopping Cart, Wishlist, Checkout, and Admin Panel",
+       "CRM / HR Management System: Role-Based Access and User Management",
+       "Learning Management System (LMS): Videos and Quizzes",
+       "Food Delivery / Booking Application: Live Order Tracking",
+       "Real-Time Chat Application: Socket.IO Integration"
+      ],
+      "level": "Capstone Project",
+      "build": "Build: Industry-Ready Full-Stack Application"
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our Full Stack Development Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "JavaScript",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#F0DB4F\" d=\"M1.408 1.408h125.184v125.185H1.408z\"></path><path fill=\"#323330\" d=\"M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z\"></path></svg>"
+   },
+   {
+    "name": "React",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><g fill=\"#61DAFB\"><circle cx=\"64\" cy=\"64\" r=\"11.4\"></circle><path d=\"M107.3 45.2c-2.2-.8-4.5-1.6-6.9-2.3.6-2.4 1.1-4.8 1.5-7.1 2.1-13.2-.2-22.5-6.6-26.1-1.9-1.1-4-1.6-6.4-1.6-7 0-15.9 5.2-24.9 13.9-9-8.7-17.9-13.9-24.9-13.9-2.4 0-4.5.5-6.4 1.6-6.4 3.7-8.7 13-6.6 26.1.4 2.3.9 4.7 1.5 7.1-2.4.7-4.7 1.4-6.9 2.3C8.2 50 1.4 56.6 1.4 64s6.9 14 19.3 18.8c2.2.8 4.5 1.6 6.9 2.3-.6 2.4-1.1 4.8-1.5 7.1-2.1 13.2.2 22.5 6.6 26.1 1.9 1.1 4 1.6 6.4 1.6 7.1 0 16-5.2 24.9-13.9 9 8.7 17.9 13.9 24.9 13.9 2.4 0 4.5-.5 6.4-1.6 6.4-3.7 8.7-13 6.6-26.1-.4-2.3-.9-4.7-1.5-7.1 2.4-.7 4.7-1.4 6.9-2.3 12.5-4.8 19.3-11.4 19.3-18.8s-6.8-14-19.3-18.8zM92.5 14.7c4.1 2.4 5.5 9.8 3.8 20.3-.3 2.1-.8 4.3-1.4 6.6-5.2-1.2-10.7-2-16.5-2.5-3.4-4.8-6.9-9.1-10.4-13 7.4-7.3 14.9-12.3 21-12.3 1.3 0 2.5.3 3.5.9zM81.3 74c-1.8 3.2-3.9 6.4-6.1 9.6-3.7.3-7.4.4-11.2.4-3.9 0-7.6-.1-11.2-.4-2.2-3.2-4.2-6.4-6-9.6-1.9-3.3-3.7-6.7-5.3-10 1.6-3.3 3.4-6.7 5.3-10 1.8-3.2 3.9-6.4 6.1-9.6 3.7-.3 7.4-.4 11.2-.4 3.9 0 7.6.1 11.2.4 2.2 3.2 4.2 6.4 6 9.6 1.9 3.3 3.7 6.7 5.3 10-1.7 3.3-3.4 6.6-5.3 10zm8.3-3.3c1.5 3.5 2.7 6.9 3.8 10.3-3.4.8-7 1.4-10.8 1.9 1.2-1.9 2.5-3.9 3.6-6 1.2-2.1 2.3-4.2 3.4-6.2zM64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3 2.3.1 4.6.2 6.9.2 2.3 0 4.6-.1 6.9-.2-2.2 2.9-4.5 5.7-6.9 8.3zm-18.6-15c-3.8-.5-7.4-1.1-10.8-1.9 1.1-3.3 2.3-6.8 3.8-10.3 1.1 2 2.2 4.1 3.4 6.1 1.2 2.2 2.4 4.1 3.6 6.1zm-7-25.5c-1.5-3.5-2.7-6.9-3.8-10.3 3.4-.8 7-1.4 10.8-1.9-1.2 1.9-2.5 3.9-3.6 6-1.2 2.1-2.3 4.2-3.4 6.2zM64 30.2c2.4 2.6 4.7 5.4 6.9 8.3-2.3-.1-4.6-.2-6.9-.2-2.3 0-4.6.1-6.9.2 2.2-2.9 4.5-5.7 6.9-8.3zm22.2 21l-3.6-6c3.8.5 7.4 1.1 10.8 1.9-1.1 3.3-2.3 6.8-3.8 10.3-1.1-2.1-2.2-4.2-3.4-6.2zM31.7 35c-1.7-10.5-.3-17.9 3.8-20.3 1-.6 2.2-.9 3.5-.9 6 0 13.5 4.9 21 12.3-3.5 3.8-7 8.2-10.4 13-5.8.5-11.3 1.4-16.5 2.5-.6-2.3-1-4.5-1.4-6.6zM7 64c0-4.7 5.7-9.7 15.7-13.4 2-.8 4.2-1.5 6.4-2.1 1.6 5 3.6 10.3 6 15.6-2.4 5.3-4.5 10.5-6 15.5C15.3 75.6 7 69.6 7 64zm28.5 49.3c-4.1-2.4-5.5-9.8-3.8-20.3.3-2.1.8-4.3 1.4-6.6 5.2 1.2 10.7 2 16.5 2.5 3.4 4.8 6.9 9.1 10.4 13-7.4 7.3-14.9 12.3-21 12.3-1.3 0-2.5-.3-3.5-.9zM96.3 93c1.7 10.5.3 17.9-3.8 20.3-1 .6-2.2.9-3.5.9-6 0-13.5-4.9-21-12.3 3.5-3.8 7-8.2 10.4-13 5.8-.5 11.3-1.4 16.5-2.5.6 2.3 1 4.5 1.4 6.6zm9-15.6c-2 .8-4.2 1.5-6.4 2.1-1.6-5-3.6-10.3-6-15.6 2.4-5.3 4.5-10.5 6-15.5 13.8 4 22.1 10 22.1 15.6 0 4.7-5.8 9.7-15.7 13.4z\"></path></g></svg>"
+   },
+   {
+    "name": "Node.js",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"url(#a-t1)\" d=\"M66.958.825a6.07 6.07 0 0 0-6.035 0L11.103 29.76c-1.895 1.072-2.96 3.095-2.96 5.24v57.988c0 2.143 1.183 4.167 2.958 5.24l49.82 28.934a6.07 6.07 0 0 0 6.036 0l49.82-28.935c1.894-1.072 2.958-3.096 2.958-5.24V35c0-2.144-1.183-4.167-2.958-5.24z\"></path><path fill=\"url(#b-t1)\" d=\"M116.897 29.76 66.841.825A8.161 8.161 0 0 0 65.302.23L9.21 96.798a6.251 6.251 0 0 0 1.657 1.43l50.057 28.934c1.42.833 3.076 1.072 4.615.595l52.66-96.925a3.702 3.702 0 0 0-1.302-1.072z\"></path><path fill=\"url(#c-t1)\" d=\"M116.898 98.225c1.42-.833 2.485-2.262 2.958-3.81L65.066.108c-1.42-.238-2.959-.119-4.26.715L11.104 29.639l53.606 98.355c.71-.12 1.54-.358 2.25-.715z\"></path><defs><linearGradient id=\"a-t1\" x1=\"34.513\" x2=\"27.157\" y1=\"15.535\" y2=\"30.448\" gradientTransform=\"translate(-129.242 -73.715) scale(6.18523)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#3F873F\"></stop><stop offset=\".33\" stop-color=\"#3F8B3D\"></stop><stop offset=\".637\" stop-color=\"#3E9638\"></stop><stop offset=\".934\" stop-color=\"#3DA92E\"></stop><stop offset=\"1\" stop-color=\"#3DAE2B\"></stop></linearGradient><linearGradient id=\"b-t1\" x1=\"30.009\" x2=\"50.533\" y1=\"23.359\" y2=\"8.288\" gradientTransform=\"translate(-129.242 -73.715) scale(6.18523)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".138\" stop-color=\"#3F873F\"></stop><stop offset=\".402\" stop-color=\"#52A044\"></stop><stop offset=\".713\" stop-color=\"#64B749\"></stop><stop offset=\".908\" stop-color=\"#6ABF4B\"></stop></linearGradient><linearGradient id=\"c-t1\" x1=\"21.917\" x2=\"40.555\" y1=\"22.261\" y2=\"22.261\" gradientTransform=\"translate(-129.242 -73.715) scale(6.18523)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".092\" stop-color=\"#6ABF4B\"></stop><stop offset=\".287\" stop-color=\"#64B749\"></stop><stop offset=\".598\" stop-color=\"#52A044\"></stop><stop offset=\".862\" stop-color=\"#3F873F\"></stop></linearGradient></defs></svg>"
+   },
+   {
+    "name": "Express",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path d=\"M126.67 98.44c-4.56 1.16-7.38.05-9.91-3.75-5.68-8.51-11.95-16.63-18-24.9-.78-1.07-1.59-2.12-2.6-3.45C89 76 81.85 85.2 75.14 94.77c-2.4 3.42-4.92 4.91-9.4 3.7l26.92-36.13L67.6 29.71c4.31-.84 7.29-.41 9.93 3.45 5.83 8.52 12.26 16.63 18.67 25.21 6.45-8.55 12.8-16.67 18.8-25.11 2.41-3.42 5-4.72 9.33-3.46-3.28 4.35-6.49 8.63-9.72 12.88-4.36 5.73-8.64 11.53-13.16 17.14-1.61 2-1.35 3.3.09 5.19C109.9 76 118.16 87.1 126.67 98.44zM1.33 61.74c.72-3.61 1.2-7.29 2.2-10.83 6-21.43 30.6-30.34 47.5-17.06C60.93 41.64 63.39 52.62 62.9 65H7.1c-.84 22.21 15.15 35.62 35.53 28.78 7.15-2.4 11.36-8 13.47-15 1.07-3.51 2.84-4.06 6.14-3.06-1.69 8.76-5.52 16.08-13.52 20.66-12 6.86-29.13 4.64-38.14-4.89C5.26 85.89 3 78.92 2 71.39c-.15-1.2-.46-2.38-.7-3.57q.03-3.04.03-6.08zm5.87-1.49h50.43c-.33-16.06-10.33-27.47-24-27.57-15-.12-25.78 11.02-26.43 27.57z\"></path></svg>"
+   },
+   {
+    "name": "MongoDB",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#439934\" d=\"M88.038 42.812c1.605 4.643 2.761 9.383 3.141 14.296.472 6.095.256 12.147-1.029 18.142-.035.165-.109.32-.164.48-.403.001-.814-.049-1.208.012-3.329.523-6.655 1.065-9.981 1.604-3.438.557-6.881 1.092-10.313 1.687-1.216.21-2.721-.041-3.212 1.641-.014.046-.154.054-.235.08l.166-10.051-.169-24.252 1.602-.275c2.62-.429 5.24-.864 7.862-1.281 3.129-.497 6.261-.98 9.392-1.465 1.381-.215 2.764-.412 4.148-.618z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#45A538\" d=\"M61.729 110.054c-1.69-1.453-3.439-2.842-5.059-4.37-8.717-8.222-15.093-17.899-18.233-29.566-.865-3.211-1.442-6.474-1.627-9.792-.13-2.322-.318-4.665-.154-6.975.437-6.144 1.325-12.229 3.127-18.147l.099-.138c.175.233.427.439.516.702 1.759 5.18 3.505 10.364 5.242 15.551 5.458 16.3 10.909 32.604 16.376 48.9.107.318.384.579.583.866l-.87 2.969z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#46A037\" d=\"M88.038 42.812c-1.384.206-2.768.403-4.149.616-3.131.485-6.263.968-9.392 1.465-2.622.417-5.242.852-7.862 1.281l-1.602.275-.012-1.045c-.053-.859-.144-1.717-.154-2.576-.069-5.478-.112-10.956-.18-16.434-.042-3.429-.105-6.857-.175-10.285-.043-2.13-.089-4.261-.185-6.388-.052-1.143-.236-2.28-.311-3.423-.042-.657.016-1.319.029-1.979.817 1.583 1.616 3.178 2.456 4.749 1.327 2.484 3.441 4.314 5.344 6.311 7.523 7.892 12.864 17.068 16.193 27.433z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#409433\" d=\"M65.036 80.753c.081-.026.222-.034.235-.08.491-1.682 1.996-1.431 3.212-1.641 3.432-.594 6.875-1.13 10.313-1.687 3.326-.539 6.652-1.081 9.981-1.604.394-.062.805-.011 1.208-.012-.622 2.22-1.112 4.488-1.901 6.647-.896 2.449-1.98 4.839-3.131 7.182a49.142 49.142 0 01-6.353 9.763c-1.919 2.308-4.058 4.441-6.202 6.548-1.185 1.165-2.582 2.114-3.882 3.161l-.337-.23-1.214-1.038-1.256-2.753a41.402 41.402 0 01-1.394-9.838l.023-.561.171-2.426c.057-.828.133-1.655.168-2.485.129-2.982.241-5.964.359-8.946z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#4FAA41\" d=\"M65.036 80.753c-.118 2.982-.23 5.964-.357 8.947-.035.83-.111 1.657-.168 2.485l-.765.289c-1.699-5.002-3.399-9.951-5.062-14.913-2.75-8.209-5.467-16.431-8.213-24.642a4498.887 4498.887 0 00-6.7-19.867c-.105-.31-.407-.552-.617-.826l4.896-9.002c.168.292.39.565.496.879a6167.476 6167.476 0 016.768 20.118c2.916 8.73 5.814 17.467 8.728 26.198.116.349.308.671.491 1.062l.67-.78-.167 10.052z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#4AA73C\" d=\"M43.155 32.227c.21.274.511.516.617.826a4498.887 4498.887 0 016.7 19.867c2.746 8.211 5.463 16.433 8.213 24.642 1.662 4.961 3.362 9.911 5.062 14.913l.765-.289-.171 2.426-.155.559c-.266 2.656-.49 5.318-.814 7.968-.163 1.328-.509 2.632-.772 3.947-.198-.287-.476-.548-.583-.866-5.467-16.297-10.918-32.6-16.376-48.9a3888.972 3888.972 0 00-5.242-15.551c-.089-.263-.34-.469-.516-.702l3.272-8.84z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#57AE47\" d=\"M65.202 70.702l-.67.78c-.183-.391-.375-.714-.491-1.062-2.913-8.731-5.812-17.468-8.728-26.198a6167.476 6167.476 0 00-6.768-20.118c-.105-.314-.327-.588-.496-.879l6.055-7.965c.191.255.463.482.562.769 1.681 4.921 3.347 9.848 5.003 14.778 1.547 4.604 3.071 9.215 4.636 13.813.105.308.47.526.714.786l.012 1.045c.058 8.082.115 16.167.171 24.251z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#60B24F\" d=\"M65.021 45.404c-.244-.26-.609-.478-.714-.786-1.565-4.598-3.089-9.209-4.636-13.813-1.656-4.93-3.322-9.856-5.003-14.778-.099-.287-.371-.514-.562-.769 1.969-1.928 3.877-3.925 5.925-5.764 1.821-1.634 3.285-3.386 3.352-5.968.003-.107.059-.214.145-.514l.519 1.306c-.013.661-.072 1.322-.029 1.979.075 1.143.259 2.28.311 3.423.096 2.127.142 4.258.185 6.388.069 3.428.132 6.856.175 10.285.067 5.478.111 10.956.18 16.434.008.861.098 1.718.152 2.577z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#A9AA88\" d=\"M62.598 107.085c.263-1.315.609-2.62.772-3.947.325-2.649.548-5.312.814-7.968l.066-.01.066.011a41.402 41.402 0 001.394 9.838c-.176.232-.425.439-.518.701-.727 2.05-1.412 4.116-2.143 6.166-.1.28-.378.498-.574.744l-.747-2.566.87-2.969z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#B6B598\" d=\"M62.476 112.621c.196-.246.475-.464.574-.744.731-2.05 1.417-4.115 2.143-6.166.093-.262.341-.469.518-.701l1.255 2.754c-.248.352-.59.669-.728 1.061l-2.404 7.059c-.099.283-.437.483-.663.722l-.695-3.985z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#C2C1A7\" d=\"M63.171 116.605c.227-.238.564-.439.663-.722l2.404-7.059c.137-.391.48-.709.728-1.061l1.215 1.037c-.587.58-.913 1.25-.717 2.097l-.369 1.208c-.168.207-.411.387-.494.624-.839 2.403-1.64 4.819-2.485 7.222-.107.305-.404.544-.614.812-.109-1.387-.22-2.771-.331-4.158z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#CECDB7\" d=\"M63.503 120.763c.209-.269.506-.508.614-.812.845-2.402 1.646-4.818 2.485-7.222.083-.236.325-.417.494-.624l-.509 5.545c-.136.157-.333.294-.398.477-.575 1.614-1.117 3.24-1.694 4.854-.119.333-.347.627-.525.938-.158-.207-.441-.407-.454-.623-.051-.841-.016-1.688-.013-2.533z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#DBDAC7\" d=\"M63.969 123.919c.178-.312.406-.606.525-.938.578-1.613 1.119-3.239 1.694-4.854.065-.183.263-.319.398-.477l.012 3.64-1.218 3.124-1.411-.495z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#EBE9DC\" d=\"M65.38 124.415l1.218-3.124.251 3.696-1.469-.572z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#CECDB7\" d=\"M67.464 110.898c-.196-.847.129-1.518.717-2.097l.337.23-1.054 1.867z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#4FAA41\" d=\"M64.316 95.172l-.066-.011-.066.01.155-.559-.023.56z\"></path></svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with Full Stack Development Training in Perungudi",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "AI-Powered SaaS Content Generator",
+    "text": "Build an AI-powered platform that generates blog posts, marketing copy, and images using AI APIs. Implement user authentication, usage tracking, subscription plans, and secure payment integration. Gain hands-on experience with Next.js, TypeScript, OpenAI API, and PostgreSQL."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Real-Time Collaborative Workspace",
+    "text": "Develop a collaborative workspace where teams can create documents, manage tasks, and share updates in real time. Integrate live chat, user presence, and interactive task boards. Learn React.js, Node.js, Socket.IO, and MongoDB. Enable real-time collaboration with synchronized document editing."
+   },
+   {
+    "tag": "Project 3",
+    "title": "E-Commerce Website & Admin Dashboard",
+    "text": "Create a modern e-commerce platform with product search, shopping cart, secure checkout, and order management. Build an admin dashboard to manage inventory and monitor sales performance. Gain practical experience with Next.js, Node.js, MongoDB, and payment gateway integration."
+   },
+   {
+    "tag": "Project 4",
+    "title": "Smart FinTech Dashboard",
+    "text": "Develop a personal finance application to track expenses, manage budgets, and visualize spending patterns. Add interactive charts, budget alerts, secure authentication, and PDF/CSV report exports. Learn SQL/ NoSQL database management, API development, and data visualization using React.js and Node.js."
+   },
+   {
+    "tag": "Project 5",
+    "title": "Telemedicine & Patient Management Portal",
+    "text": "Build a healthcare platform that connects doctors and patients through appointment scheduling and online consultations. Implement role-based access, real-time chat, video calling, and prescription management. Gain experience with React.js, Node.js, MongoDB, WebRTC, and app development."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your Course Trainers",
+  "title": "Guidance From Trainers With Real-World Experience",
+  "sub": "",
+  "items": [
+   {
+    "photo": "{{uploads}}/2026/10/s-hemalatha-1-300x300.jpg",
+    "name": "Hemalatha S",
+    "role": "Industry Mentor",
+    "bio": "Industry expert and technical trainer specializing in AI, Python, SQL, and Data Analysis, with corporate training experience and a strong focus on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Analysis",
+     "AI/ML",
+     "Data Structures & Algorithms"
+    ]
+   }
+  ]
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "Full Stack Development Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "Full Stack Development",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "Full Stack Development Training Placement Assistance",
+  "sub": "Full Stack Development Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "Skills You’ll Gain from Full Stack Development Training in Perungudi",
+  "title": "By the end, you can do this",
+  "items": [
+   "Develop responsive, scalable web applications using modern frontend and backend technologies.",
+   "Create interactive user interfaces using HTML, CSS, JavaScript, React, and modern frontend tools.",
+   "Build secure and scalable backend services using technologies such as Node.js, Express, Python, or Java.",
+   "Design, manage, and query relational and NoSQL databases for real-world applications.",
+   "Create and integrate APIs that connect frontend applications with backend services and databases.",
+   "Add user authentication, authorization, validation, and essential security practices to web applications.",
+   "Manage source code, collaborate with developers, track changes, and maintain professional project repositories.",
+   "Deploy full stack applications using cloud platforms, hosting services, CI/CD workflows, and production-ready practices.",
+   "Work on practical projects that combine frontend, backend, databases, APIs, authentication, and deployment.",
+   "Build job-ready technical skills, a strong project portfolio, and practical experience for Full Stack Developer opportunities."
+  ]
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "Full Stack Developer",
+    "text": "Build and maintain complete web applications using frontend, backend, databases, APIs, and cloud technologies."
+   },
+   {
+    "title": "Frontend Developer",
+    "text": "Create responsive and interactive user interfaces using HTML, CSS, JavaScript, React, and modern frontend tools."
+   },
+   {
+    "title": "Backend Developer",
+    "text": "Develop server-side applications, REST APIs, databases, authentication, and backend services."
+   },
+   {
+    "title": "React Developer",
+    "text": "Build modern and reusable web interfaces using React, JavaScript, TypeScript, and API integrations."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "Full Stack Developer",
+     "₹4–6 LPA",
+     "₹7–12 LPA",
+     "₹12–20+ LPA"
+    ],
+    [
+     "Frontend Developer",
+     "₹3.5–5.5 LPA",
+     "₹6–10 LPA",
+     "₹10–16+ LPA"
+    ],
+    [
+     "Backend Developer",
+     "₹4–6 LPA",
+     "₹7–12 LPA",
+     "₹12–18+ LPA"
+    ],
+    [
+     "React Developer",
+     "₹4–6 LPA",
+     "₹7–11 LPA",
+     "₹11–17+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "",
+  "title": "",
+  "sub": ""
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "Proudly placed",
+  "title": "Our learners, now at <b>leading companies</b>",
+  "sub": "Recent Intellea learners and the offers they earned.",
+  "items": [
+   {
+    "src": "{{theme}}/assets/home/placed-1.webp",
+    "alt": "Arjun Prakash, Software Engineer, placed at Cognizant (7 LPA)",
+    "name": "Arjun Prakash",
+    "role": "Software Engineer",
+    "company": "Cognizant",
+    "package": "7 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-2.webp",
+    "alt": "Vignesh Kumar S, Software Engineer, placed at Caterpillar (8.5 LPA)",
+    "name": "Vignesh Kumar S",
+    "role": "Software Engineer",
+    "company": "Caterpillar",
+    "package": "8.5 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-5.webp",
+    "alt": "Arjun Nair, Software Engineer, placed at Caterpillar (8.5 LPA)",
+    "name": "Arjun Nair",
+    "role": "Software Engineer",
+    "company": "Caterpillar",
+    "package": "8.5 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-8.webp",
+    "alt": "Kavin Raj S, Software Engineer, placed at Caterpillar (8.5 LPA)",
+    "name": "Kavin Raj S",
+    "role": "Software Engineer",
+    "company": "Caterpillar",
+    "package": "8.5 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-14.webp",
+    "alt": "Divya S, Software Engineer, placed at Tech Mahindra (10 LPA)",
+    "name": "Divya S",
+    "role": "Software Engineer",
+    "company": "Tech Mahindra",
+    "package": "10 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-16.webp",
+    "alt": "Hari Prasath S, Software Engineer, placed at Zoho (7.0 LPA)",
+    "name": "Hari Prasath S",
+    "role": "Software Engineer",
+    "company": "Zoho",
+    "package": "7.0 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-18.webp",
+    "alt": "Sanjay Venkatesh, Software Engineer, placed at HCLTech (6 LPA)",
+    "name": "Sanjay Venkatesh",
+    "role": "Software Engineer",
+    "company": "HCLTech",
+    "package": "6 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-19.webp",
+    "alt": "Nivetha Suresh, Software Engineer, placed at Wipro (6.5 LPA)",
+    "name": "Nivetha Suresh",
+    "role": "Software Engineer",
+    "company": "Wipro",
+    "package": "6.5 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-20.webp",
+    "alt": "Aravind Kumar, Software Engineer, placed at Chargebee (8 LPA)",
+    "name": "Aravind Kumar",
+    "role": "Software Engineer",
+    "company": "Chargebee",
+    "package": "8 LPA"
+   }
+  ]
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the Full Stack Development Course in Perungudi",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for Full Stack Development Training in Perungudi?",
+    "a": "<p>Intellea offers industry-aligned Full Stack Development training in Perungudi with expert mentors, hands-on projects, and dedicated placement support. Our updated curriculum covers both frontend and backend technologies to help build job-ready skills.</p>"
+   },
+   {
+    "q": "How much does the Full Stack Development course cost?",
+    "a": "<p>The course is competitively priced with flexible EMI options to suit different budgets. Contact our advisors for the latest fee structure, offers, and available discounts.</p>"
+   },
+   {
+    "q": "Who will train me in Full Stack Development, and how do they select trainers?",
+    "a": "<p>You will be trained by certified industry professionals with extensive real-world development experience. Trainers are selected through technical assessments and teaching proficiency evaluations to ensure quality instruction.</p>"
+   },
+   {
+    "q": "What are the training modes available for the Full Stack Development course?",
+    "a": "<p>We offer classroom training in Perungudi, live instructor-led online sessions, and flexible learning schedules. You can choose the option that best matches your availability and learning preferences.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the Full Stack Development course?",
+    "a": "<p>You will work on industry-relevant projects such as e-commerce platforms, CRM systems, and dynamic web applications. These projects provide practical exposure to databases, APIs, frontend frameworks, and backend development.</p>"
+   },
+   {
+    "q": "Why should I choose Intellea for Full Stack Development Training in Perungudi?",
+    "a": "<p>Intellea offers industry-aligned Full Stack training in Perungudi with expert mentors, hands-on projects, and dedicated placement support. Our updated curriculum ensures you master both frontend and backend technologies efficiently.</p>"
+   },
+   {
+    "q": "How much does the Full Stack Development course cost?",
+    "a": "<p>The course is competitively priced with flexible EMI options to suit every student’s budget. Contact our advisors for the latest fee structure and exclusive early-bird discounts.</p>"
+   },
+   {
+    "q": "Who will train me in Full Stack Development, and how do they select trainers?",
+    "a": "<p>You will be trained by certified industry experts with 5+ years of real-world development experience. Our trainers are rigorously selected through technical assessments and teaching proficiency evaluations.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the Full Stack Development course?",
+    "a": "<p>You will build industry-relevant projects like e-commerce platforms, CRM systems, and dynamic web applications. This ensures practical, hands-on experience with databases, APIs, and modern frameworks.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor?",
+    "a": "<p>Please contact our expert course advisor at <a href=\"tel:+917448848481\">+91 74488 48481</a>, or share your queries through <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a>.</p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-perungudi",
+   "digital-marketing-training-in-perungudi",
+   "generative-ai-training-in-perungudi"
+  ],
+  "all": "See all 19 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

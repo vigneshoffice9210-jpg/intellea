@@ -1,0 +1,12 @@
+/*
+Theme Name: Intellea
+Theme URI: https://intelleatech.com/
+Author: Intellea
+Description: Theme for Intellea, the Work & Learn software training institute in Chennai. Pages, styles and scripts are ported from intelleatech.com; the blog and enquiry forms run on WordPress.
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+Text Domain: intellea
+*/
+
+/* Styles live in assets/css/b/ and are printed per page (see inc/render.php). */

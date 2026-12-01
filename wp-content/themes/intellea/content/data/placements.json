@@ -1,0 +1,308 @@
+{
+ "hero": {
+  "eyebrow": "Placements",
+  "title": "Learn with purpose.<br> <em>Move with confidence.</em>",
+  "sub": "Build industry-ready skills, strengthen your confidence and take the next step towards your professional goals.",
+  "photo": {
+   "src": "{{theme}}/assets/photos/placements-hero.webp",
+   "alt": "Learners coding at their desks in an Intellea lab"
+  },
+  "secondary": "Read success stories"
+ },
+ "alumni": {
+  "eyebrow": "",
+  "title": "Intellea <b>alumni</b> work at leading tech companies and growing startups",
+  "sub": "From large tech firms to young startups, these are some of the places our learners now work."
+ },
+ "offers": {
+  "eyebrow": "Offer letter days",
+  "title": "The day the hard work <b>pays off</b>",
+  "sub": "Real learners, photographed at our Chennai office on the day their training turned into a result."
+ },
+ "wall": {
+  "eyebrow": "Placed learners",
+  "title": "Every Offer Has a Story.",
+  "sub": "Behind every placement is a learner, a journey and an achievement worth celebrating."
+ },
+ "placedAll": [
+  {
+   "src": "{{theme}}/assets/home/placed-1.webp",
+   "alt": "Arjun Prakash, Software Engineer, placed at Cognizant (7 LPA)",
+   "name": "Arjun Prakash",
+   "role": "Software Engineer",
+   "company": "Cognizant",
+   "package": "7 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-2.webp",
+   "alt": "Vignesh Kumar S, Software Engineer, placed at Caterpillar (8.5 LPA)",
+   "name": "Vignesh Kumar S",
+   "role": "Software Engineer",
+   "company": "Caterpillar",
+   "package": "8.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-3.webp",
+   "alt": "Divya Bharathi, Data Scientist, placed at Zoho (9 LPA)",
+   "name": "Divya Bharathi",
+   "role": "Data Scientist",
+   "company": "Zoho",
+   "package": "9 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-5.webp",
+   "alt": "Arjun Nair, Software Engineer, placed at Caterpillar (8.5 LPA)",
+   "name": "Arjun Nair",
+   "role": "Software Engineer",
+   "company": "Caterpillar",
+   "package": "8.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-6.webp",
+   "alt": "Ayesha Fathima, ETL Tester, placed at Amazon (14 LPA)",
+   "name": "Ayesha Fathima",
+   "role": "ETL Tester",
+   "company": "Amazon",
+   "package": "14 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-7.webp",
+   "alt": "Rohit S, ETL Testing, placed at Tata Elxsi (26 LPA)",
+   "name": "Rohit S",
+   "role": "ETL Testing",
+   "company": "Tata Elxsi",
+   "package": "26 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-8.webp",
+   "alt": "Kavin Raj S, Software Engineer, placed at Caterpillar (8.5 LPA)",
+   "name": "Kavin Raj S",
+   "role": "Software Engineer",
+   "company": "Caterpillar",
+   "package": "8.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-9.webp",
+   "alt": "Harish Kumar R, ETL Testing, placed at Zoho (7.2 LPA)",
+   "name": "Harish Kumar R",
+   "role": "ETL Testing",
+   "company": "Zoho",
+   "package": "7.2 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-10.webp",
+   "alt": "Arjun Kumar, Data Scientist, placed at Altimetrik (24 LPA)",
+   "name": "Arjun Kumar",
+   "role": "Data Scientist",
+   "company": "Altimetrik",
+   "package": "24 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-11.webp",
+   "alt": "Arjun Karthik, Python Developer, placed at Zoho (6 LPA)",
+   "name": "Arjun Karthik",
+   "role": "Python Developer",
+   "company": "Zoho",
+   "package": "6 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-12.webp",
+   "alt": "Srinidhi R, Data Analyst, placed at TCS (36 LPA)",
+   "name": "Srinidhi R",
+   "role": "Data Analyst",
+   "company": "TCS",
+   "package": "36 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-13.webp",
+   "alt": "Vignesh S, Gen AI Engineer, placed at TCS (9 LPA)",
+   "name": "Vignesh S",
+   "role": "Gen AI Engineer",
+   "company": "TCS",
+   "package": "9 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-14.webp",
+   "alt": "Divya S, Software Engineer, placed at Tech Mahindra (10 LPA)",
+   "name": "Divya S",
+   "role": "Software Engineer",
+   "company": "Tech Mahindra",
+   "package": "10 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-15.webp",
+   "alt": "Rohith Kumar, Data Engineer, placed at Tech Mahindra (10 LPA)",
+   "name": "Rohith Kumar",
+   "role": "Data Engineer",
+   "company": "Tech Mahindra",
+   "package": "10 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-16.webp",
+   "alt": "Hari Prasath S, Software Engineer, placed at Zoho (7.0 LPA)",
+   "name": "Hari Prasath S",
+   "role": "Software Engineer",
+   "company": "Zoho",
+   "package": "7.0 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-17.webp",
+   "alt": "Arun Prakash R, Gen AI Engineer, placed at Siemens (12 LPA)",
+   "name": "Arun Prakash R",
+   "role": "Gen AI Engineer",
+   "company": "Siemens",
+   "package": "12 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-18.webp",
+   "alt": "Sanjay Venkatesh, Software Engineer, placed at HCLTech (6 LPA)",
+   "name": "Sanjay Venkatesh",
+   "role": "Software Engineer",
+   "company": "HCLTech",
+   "package": "6 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-19.webp",
+   "alt": "Nivetha Suresh, Software Engineer, placed at Wipro (6.5 LPA)",
+   "name": "Nivetha Suresh",
+   "role": "Software Engineer",
+   "company": "Wipro",
+   "package": "6.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-20.webp",
+   "alt": "Aravind Kumar, Software Engineer, placed at Chargebee (8 LPA)",
+   "name": "Aravind Kumar",
+   "role": "Software Engineer",
+   "company": "Chargebee",
+   "package": "8 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-21.webp",
+   "alt": "Rohan S, Gen AI Engineer, placed at Microsoft (22 LPA)",
+   "name": "Rohan S",
+   "role": "Gen AI Engineer",
+   "company": "Microsoft",
+   "package": "22 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-22.webp",
+   "alt": "Anuradha, Data Scientist, placed at Tech Mahindra (10 LPA)",
+   "name": "Anuradha",
+   "role": "Data Scientist",
+   "company": "Tech Mahindra",
+   "package": "10 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-23.webp",
+   "alt": "Arun Kumar, Digital Marketer, placed at Zoho (6 LPA)",
+   "name": "Arun Kumar",
+   "role": "Digital Marketer",
+   "company": "Zoho",
+   "package": "6 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-24.webp",
+   "alt": "Divya S, Digital Marketer, placed at Accenture (7 LPA)",
+   "name": "Divya S",
+   "role": "Digital Marketer",
+   "company": "Accenture",
+   "package": "7 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-25.webp",
+   "alt": "Harini M, Digital Marketer, placed at Siemens (9 LPA)",
+   "name": "Harini M",
+   "role": "Digital Marketer",
+   "company": "Siemens",
+   "package": "9 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-26.webp",
+   "alt": "Karthik Raj, Digital Marketer, placed at Oracle (8 LPA)",
+   "name": "Karthik Raj",
+   "role": "Digital Marketer",
+   "company": "Oracle",
+   "package": "8 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-27.webp",
+   "alt": "Nithya R, Digital Marketer, placed at Tech Mahindra (5.5 LPA)",
+   "name": "Nithya R",
+   "role": "Digital Marketer",
+   "company": "Tech Mahindra",
+   "package": "5.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-28.webp",
+   "alt": "Priya Sharma, Digital Marketing Executive, placed at Infosys (5 LPA)",
+   "name": "Priya Sharma",
+   "role": "Digital Marketing Executive",
+   "company": "Infosys",
+   "package": "5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-29.webp",
+   "alt": "Sanjay Kumar, Digital Marketer, placed at Caterpillar (6.5 LPA)",
+   "name": "Sanjay Kumar",
+   "role": "Digital Marketer",
+   "company": "Caterpillar",
+   "package": "6.5 LPA"
+  }
+ ],
+ "stats": {
+  "eyebrow": "Placement support",
+  "title": "Support that doesn’t stop at the syllabus",
+  "sub": "Placement assistance is included with every program, and it continues until you’re hired.",
+  "items": [
+   {
+    "value": "94",
+    "suffix": "%",
+    "label": "Placement rate"
+   },
+   {
+    "value": "500",
+    "suffix": "+",
+    "label": "Learners supported"
+   },
+   {
+    "value": "120",
+    "suffix": "+",
+    "label": "Industry projects"
+   },
+   {
+    "value": "7.2L",
+    "suffix": "",
+    "label": "Avg. package (₹)"
+   }
+  ]
+ },
+ "journey": {
+  "eyebrow": "",
+  "title": "Your career transformation, step by step",
+  "sub": "A clear, supported path with no guesswork and no plateaus.",
+  "steps": [
+   {
+    "title": "Skill assessment & career roadmap",
+    "text": "We map where you are and design the exact path to where you want to be."
+   },
+   {
+    "title": "Classroom training & practical sessions",
+    "text": "Learn by doing: regular, interactive batch sessions with mentors who ship for a living."
+   },
+   {
+    "title": "Industry projects & portfolio building",
+    "text": "Build real, reviewed projects that become an interview-winning portfolio."
+   },
+   {
+    "title": "Interview preparation & placement support",
+    "text": "Mock interviews, referrals and support that continues until you're hired."
+   }
+  ]
+ },
+ "final": {
+  "title": "Ready to start your placement journey?",
+  "text": "Talk to a counsellor about the assessment, the roadmap and how our placement support gets you interview-ready.",
+  "button": "Book a free counselling session"
+ }
+}

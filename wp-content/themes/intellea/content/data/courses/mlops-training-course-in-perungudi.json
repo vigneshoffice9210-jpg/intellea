@@ -1,0 +1,675 @@
+{
+ "slug": "mlops-training-course-in-perungudi",
+ "title": "MLOps Training in Perungudi",
+ "h1": "MLOps <em>Training</em> in Perungudi",
+ "points": [
+  "Stay Updated with Modern <b>MLOps Tools, Frameworks, and Practices.</b>",
+  "Learn at Your Convenience with <b>Flexible Training Schedules.</b>",
+  "Master the ML Lifecycle, from Model Development to Deployment.",
+  "Complete Your MLOps Training Journey with <b>Industry-Recognized Certification.</b>"
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{theme}}/assets/intellea-work-learn-brochure.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "MLOps training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "MLflow",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 109 40\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M0 31.0316V15.5024H3.54258V17.4699C4.43636 15.8756 6.38278 15.045 8.13589 15.045C10.178 15.045 11.9636 15.9713 12.7943 17.7895C14.0096 15.7474 15.8278 15.045 17.8373 15.045C20.6469 15.045 23.3263 16.8325 23.3263 20.9493V31.0316H19.7531V21.5541C19.7531 19.7359 18.8268 18.3636 16.7522 18.3636C14.8057 18.3636 13.5292 19.8947 13.5292 21.8086V31.0297H9.89282V21.5541C9.89282 19.7684 8.99522 18.3732 6.88995 18.3732C4.91292 18.3732 3.66699 19.8412 3.66699 21.8182V31.0392Z\" fill=\"#333333\"></path>\n<path d=\"M27.8546 31.0316V7.92917H31.5579V31.0316Z\" fill=\"#333333\"></path>\n<path d=\"M30.0708 39.4871C30.9033 39.7187 31.6517 39.8699 33.2402 39.8699C36.1933 39.8699 39.6765 38.2048 40.5933 33.5311L44.3789 14.7923H50.0076L50.6947 11.6746H45.0086L45.7741 7.95023C46.3598 5.05837 47.9598 3.59234 50.5282 3.59234C51.1962 3.59234 51.0086 3.64975 51.6038 3.76267L52.4268 0.570327C51.6344 0.333006 50.9244 0.191379 49.378 0.191379C47.7454 0.166831 46.1514 0.688934 44.8497 1.67463C43.4086 2.78851 42.4574 4.42487 42.023 6.53779L40.9569 11.6746H35.9234L35.5119 14.7943H40.3349L36.8593 32.1206C36.4765 34.0861 35.3588 36.4364 32.1512 36.4364C31.4239 36.4364 31.688 36.3809 31.0297 36.2737Z\" fill=\"#0194E2\"></path>\n<path d=\"M53.3416 30.9053H49.6402L54.7139 7.59616H58.4153Z\" fill=\"#0194E2\"></path>\n<path d=\"M71.8067 16.4766C68.5762 14.2161 64.1778 14.6606 61.4649 17.5216C58.7519 20.3826 58.5416 24.7984 60.9703 27.9043L63.3952 26.1244C62.1915 24.6312 61.9471 22.5815 62.7658 20.8471C63.5845 19.1127 65.3224 17.9987 67.2402 17.979V19.8737Z\" fill=\"#43C9ED\"></path>\n<path d=\"M62.6179 29.4717C65.8484 31.7322 70.2468 31.2877 72.9597 28.4267C75.6727 25.5657 75.883 21.1499 73.4543 18.044L71.0294 19.8239C72.2331 21.3171 72.4775 23.3668 71.6588 25.1012C70.8401 26.8356 69.1022 27.9496 67.1844 27.9693V26.0746Z\" fill=\"#0194E2\"></path>\n<path d=\"M78.0919 15.4928H82.1359L82.9588 26.1053L88.7177 15.4928L92.5569 15.5483L94.0651 26.1053L99.1387 15.4928L102.84 15.5483L95.1617 31.0412H91.4603L89.6765 19.9349L83.7818 31.0412H79.9426Z\" fill=\"#0194E2\"></path>\n<path d=\"M105.072 15.7684H104.306V15.5024H106.151V15.7741H105.386V18.0172H105.072Z\" fill=\"#0194E2\"></path>\n<path d=\"M106.614 15.5024H106.997L107.479 16.8421C107.541 17.0143 107.598 17.1904 107.657 17.3665H107.675C107.734 17.1904 107.788 17.0143 107.847 16.8421L108.325 15.5024H108.708V18.0172H108.41V16.6297C108.41 16.4096 108.434 16.1072 108.45 15.8832H108.434L108.243 16.4574L107.768 17.7608H107.56L107.079 16.4593L106.888 15.8852H106.873C106.89 16.1091 106.915 16.4115 106.915 16.6316V18.0191H106.624Z\" fill=\"#0194E2\"></path>\n</svg>"
+  },
+  {
+   "name": "Docker",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#3A4D54\" d=\"M73.8 50.8h11.3v11.5h5.7c2.6 0 5.3-.5 7.8-1.3 1.2-.4 2.6-1 3.8-1.7-1.6-2.1-2.4-4.7-2.6-7.3-.3-3.5.4-8.1 2.8-10.8l1.2-1.4 1.4 1.1c3.6 2.9 6.5 6.8 7.1 11.4 4.3-1.3 9.3-1 13.1 1.2l1.5.9-.8 1.6c-3.2 6.2-9.9 8.2-16.4 7.8-9.8 24.3-31 35.8-56.8 35.8-13.3 0-25.5-5-32.5-16.8l-.1-.2-1-2.1c-2.4-5.2-3.1-10.9-2.6-16.6l.2-1.7h9.6V50.8h11.3V39.6h22.5V28.3h13.5v22.5z\"></path><path fill=\"#00AADA\" d=\"M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7H18.6c-.6 6.2.5 11.9 3 16.8l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5 1.1-8.3 1.3h-.6c-1.3.1-2.7.1-4.2.1-1.6 0-3.1 0-4.9-.1 6 6.8 15.4 10.8 27.2 10.8 25 0 46.2-11.1 55.5-35.9 6.7.7 13.1-1 16-6.7-4.5-2.7-10.5-1.8-13.9-.1z\"></path><path fill=\"#28B8EB\" d=\"M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7h-68c-.3 9.5 3.2 16.7 9.5 21 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4l-.1-.1c8.5 4.4 20.8 4.3 35-1.1 15.8-6.1 30.6-17.7 40.9-30.9-.2.1-.4.1-.5.2z\"></path><path fill=\"#028BB8\" d=\"M18.7 71.8c.4 3.3 1.4 6.4 2.9 9.3l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4h-.4c-1.3.1-2.7.1-4.1.1-1.6 0-3.2 0-4.9-.1 6 6.8 15.5 10.8 27.3 10.8 21.4 0 40-8.1 50.8-26H18.7v-.1z\"></path><path fill=\"#019BC6\" d=\"M23.5 71.8c1.3 5.8 4.3 10.4 8.8 13.5 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.6 1.4 8.5 4.4 20.8 4.3 34.9-1.1 8.5-3.3 16.8-8.2 24.2-14.1H23.5z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M28.4 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3-12h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M39.6 52.7h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M50.9 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M50.9 41.5h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3.1 10.4H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M62.2 41.5H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M62.2 30.2H72V40h-9.8v-9.8zm.8.8h.8v8.1H63V31zm1.5 0h.8v8.1h-.8V31zm1.4 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M73.5 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#D4EEF1\" d=\"M48.8 78.3c1.5 0 2.7 1.2 2.7 2.7 0 1.5-1.2 2.7-2.7 2.7-1.5 0-2.7-1.2-2.7-2.7 0-1.5 1.2-2.7 2.7-2.7\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#3A4D54\" d=\"M48.8 79.1c.2 0 .5 0 .7.1-.2.1-.4.4-.4.7 0 .4.4.8.8.8.3 0 .6-.2.7-.4.1.2.1.5.1.7 0 1.1-.9 1.9-1.9 1.9-1.1 0-1.9-.9-1.9-1.9 0-1 .8-1.9 1.9-1.9M1.1 72.8h125.4c-2.7-.7-8.6-1.6-7.7-5.2-5 5.7-16.9 4-20 1.2-3.4 4.9-23 3-24.3-.8-4.2 5-17.3 5-21.5 0-1.4 3.8-21 5.7-24.3.8-3 2.8-15 4.5-20-1.2 1.1 3.5-4.9 4.5-7.6 5.2\"></path><path fill=\"#BFDBE0\" d=\"M56 97.8c-6.7-3.2-10.3-7.5-12.4-12.2-2.5.7-5.5 1.2-8.9 1.4-1.3.1-2.7.1-4.1.1-1.7 0-3.4 0-5.2-.1 6 6 13.6 10.7 27.5 10.8H56z\"></path><path fill=\"#D4EEF1\" d=\"M46.1 89.9c-.9-1.3-1.8-2.8-2.5-4.3-2.5.7-5.5 1.2-8.9 1.4 2.3 1.2 5.7 2.4 11.4 2.9z\"></path></svg>"
+  },
+  {
+   "name": "Kubernetes",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#326ce5\" d=\"M63.556 1.912a8.51 8.44 0 0 0-3.26.826L15.795 24a8.51 8.44 0 0 0-4.604 5.725L.214 77.485a8.51 8.44 0 0 0 1.155 6.47 8.51 8.44 0 0 0 .484.672l30.8 38.296a8.51 8.44 0 0 0 6.653 3.176l49.394-.012a8.51 8.44 0 0 0 6.653-3.17l30.789-38.301a8.51 8.44 0 0 0 1.645-7.142l-10.996-47.76a8.51 8.44 0 0 0-4.604-5.726L67.682 2.738a8.51 8.44 0 0 0-4.126-.826z\"></path><path fill=\"#fff\" d=\"M63.975 18.143v.01c-1.472.014-2.664 1.336-2.664 2.972 0 .028.005.052.005.074-.002.222-.012.49-.005.684.035.946.24 1.668.365 2.535.17 1.42.215 2.547.224 3.687l.036-.164a40.909 40.909 0 0 0-.118-2.394c.139 1.228.24 2.364.186 3.392-.015-.325-.061-.677-.066-.982l-.036.164c.003.347.096.79.069 1.123-.061.29-.291.495-.467.742l-.025.121c.173-.227.354-.444.46-.699-.134.423-.42.796-.707 1.094.08-.124.146-.262.24-.385l.026-.12c-.145.203-.227.457-.385.61l-.006.006-.064 1.12a34.702 34.702 0 0 0-4.797.736 34.279 34.279 0 0 0-17.398 9.935c-.296-.202-.8-.56-.95-.672l-.005-.005-.01.002c-.478.064-.95.207-1.57-.153-1.187-.8-2.271-1.907-3.584-3.24-.601-.637-1.037-1.246-1.754-1.861-.163-.141-.41-.33-.592-.473a3.193 3.193 0 0 0-1.87-.705c-.825-.028-1.62.294-2.14.947-.925 1.16-.628 2.933.658 3.96l.04.026c.174.143.39.326.552.446.762.561 1.457.849 2.21 1.293 1.594.984 2.91 1.798 3.956 2.779.402.427.474 1.19.53 1.525v.008l.847.754c-4.561 6.874-6.675 15.36-5.432 24.006l-1.103.324-.004.006c-.295.381-.712.972-1.135 1.147-1.366.43-2.908.588-4.77.783-.872.073-1.626.031-2.556.207-.205.04-.49.112-.713.164l-.023.006-.04.011c-1.58.383-2.6 1.837-2.27 3.272.327 1.435 1.873 2.306 3.464 1.963l.039-.006h.002c.02-.005.038-.015.05-.018.22-.048.496-.101.69-.154.913-.245 1.574-.603 2.393-.916 1.76-.632 3.218-1.16 4.637-1.365.582-.046 1.204.362 1.517.537l.008.004 1.152-.197c2.674 8.274 8.266 14.96 15.346 19.162l-.48 1.152.003.01c.174.45.364 1.057.237 1.492-.516 1.336-1.4 2.749-2.408 4.326-.488.728-.99 1.295-1.43 2.131-.107.201-.24.507-.342.717-.69 1.475-.184 3.177 1.143 3.816 1.335.643 2.99-.036 3.707-1.513l.007-.008v-.01c.1-.207.242-.478.329-.674.378-.866.505-1.607.77-2.441h-.003c.706-1.773 1.094-3.627 2.059-4.778.26-.31.688-.432 1.136-.552l.01-.004.6-1.084a34.436 34.436 0 0 0 24.556.062c.172.303.478.865.563 1.01l.004.006.008.004c.458.149.948.223 1.35.816.722 1.237 1.218 2.703 1.822 4.475.265.832.397 1.575.775 2.441.087.2.23.475.33.684.715 1.482 2.375 2.163 3.713 1.52 1.326-.64 1.832-2.34 1.143-3.815-.102-.21-.243-.518-.348-.719-.441-.836-.943-1.397-1.43-2.125-1.01-1.577-1.843-2.885-2.36-4.222-.213-.685.036-1.104.206-1.555l.006-.014-.01-.01a.834.834 0 0 1-.09-.168 6.23 6.23 0 0 1-.12-.29c-.08-.21-.16-.442-.224-.596 7.358-4.35 12.786-11.285 15.34-19.295.347.054.93.155 1.12.193l.01.002.009-.004c.402-.265.76-.606 1.475-.549 1.419.205 2.876.734 4.638 1.366.817.312 1.479.677 2.393.921.194.052.47.101.69.149.012.003.029.012.05.017h.002l.04.004c1.59.341 3.137-.528 3.464-1.963.327-1.435-.691-2.888-2.272-3.269-.227-.052-.551-.141-.775-.184-.93-.176-1.683-.132-2.557-.205-1.86-.195-3.402-.353-4.77-.783-.547-.213-.942-.872-1.138-1.148l-.006-.006-1.066-.31a34.42 34.42 0 0 0-.56-12.425 34.497 34.497 0 0 0-4.983-11.525c.278-.252.785-.701.932-.836l.007-.006v-.01c.044-.48.006-.97.495-1.494 1.045-.98 2.364-1.797 3.957-2.779.754-.444 1.454-.731 2.214-1.293.174-.128.408-.328.588-.473 1.286-1.026 1.584-2.798.658-3.959-.925-1.16-2.718-1.267-4.003-.242-.182.145-.43.332-.594.473-.717.618-1.16 1.226-1.76 1.863-1.313 1.335-2.398 2.446-3.586 3.246-.507.294-1.258.193-1.603.172h-.008l-1.004.719c-5.775-6.048-13.63-9.916-22.09-10.672a63.543 63.543 0 0 1-.064-1.174v-.008l-.006-.006c-.35-.333-.76-.61-.864-1.318v-.002c-.115-1.428.077-2.967.3-4.824.125-.867.332-1.59.366-2.535.009-.216-.005-.527-.005-.758 0-1.645-1.203-2.982-2.688-2.982zm-3.514 13.7a34.663 34.663 0 0 0-3.59.552 34.618 34.618 0 0 1 3.59-.551zm-4.781.823a34.262 34.262 0 0 0-3.711 1.133 34.208 34.208 0 0 1 3.71-1.133zm-4.825 1.564a34.262 34.262 0 0 0-3.496 1.666 34.216 34.216 0 0 1 3.496-1.666zM28.8 35.377c.142.02.28.048.418.086a3.168 3.168 0 0 0-.418-.086zm.943.283c.132.064.259.137.38.219a3.168 3.168 0 0 0-.38-.219zm16.549.848a34.262 34.262 0 0 0-3.176 2.14 34.228 34.228 0 0 1 3.176-2.14zm14.346 2.344-.787 13.93-.057.029-.002.013c-.002.05-.014.095-.02.143a2.348 2.348 0 0 1-.263.857c-.038.07-.076.141-.121.207a2.348 2.348 0 0 1-.69.662c-.07.045-.147.08-.222.118a2.348 2.348 0 0 1-.873.226c-.045.003-.088.014-.133.014-.05 0-.094-.022-.143-.026a2.334 2.334 0 0 1-.943-.304c-.045-.026-.094-.041-.137-.069l-.006.022.004-.022c-.044-.027-.102-.016-.144-.047l-.012-.01-.022.014-11.421-8.097c.093-.091.192-.174.287-.264a27.438 27.438 0 0 1 3.23-2.635c.237-.165.473-.332.715-.49a27.438 27.438 0 0 1 3.816-2.078c.24-.107.487-.204.73-.305a27.438 27.438 0 0 1 4.044-1.312c.12-.03.238-.067.36-.094.576-.13 1.162-.206 1.745-.299l.006-.025a28.076 28.076 0 0 1 .004 0l-.006.025c.355-.056.704-.14 1.06-.183zm6.726.002c.197.024.39.068.586.097a27.668 27.668 0 0 1 3.16.656c.412.111.82.23 1.225.36a27.668 27.668 0 0 1 3.033 1.168c.375.17.745.348 1.112.535a27.668 27.668 0 0 1 2.83 1.662c.344.23.68.47 1.015.717a27.668 27.668 0 0 1 2.496 2.074c.144.134.297.257.438.395l-11.346 8.044-.04-.015-.01.008c-.045.032-.094.045-.14.074a2.35 2.35 0 0 1-.882.334c-.077.012-.153.03-.23.033a2.35 2.35 0 0 1-.99-.176 2.34 2.34 0 0 1-.265-.127 2.35 2.35 0 0 1-.746-.65c-.05-.069-.088-.146-.13-.22a2.35 2.35 0 0 1-.288-.887c-.006-.055-.026-.103-.03-.159v-.011l-.011-.006zm-25.238.576a34.262 34.262 0 0 0-2.81 2.576 34.228 34.228 0 0 1 2.81-2.576zm50.916 8.14a34.483 34.483 0 0 1 1.522 2.594 34.478 34.478 0 0 0-1.522-2.594zm1.994 3.508c.488.993.927 2.01 1.317 3.045a34.478 34.478 0 0 0-1.317-3.045zm-54.576.69 10.43 9.328-.012.056.01.008c.94.817 1.07 2.23.293 3.203-.028.035-.068.057-.098.09a2.348 2.348 0 0 1-.986.65c-.043.015-.078.043-.121.055l-.014.002-.012.047-13.367 3.86c-.02-.185-.02-.37-.037-.555a27.432 27.432 0 0 1-.092-3.344c.013-.387.033-.773.063-1.158a27.432 27.432 0 0 1 .457-3.307c.08-.407.173-.812.273-1.215a27.432 27.432 0 0 1 .99-3.162c.14-.37.29-.734.448-1.097a27.432 27.432 0 0 1 1.51-2.987c.09-.156.17-.32.265-.474zm47.002.007c.097.158.176.324.27.483a27.774 27.774 0 0 1 1.53 3.01c.15.346.298.694.434 1.046a27.774 27.774 0 0 1 1.04 3.288c.045.175.104.346.144.523.69 3.002.86 5.999.578 8.896l-13.434-3.87-.011-.057-.014-.004c-.045-.012-.084-.034-.127-.049a2.35 2.35 0 0 1-.79-.455c-.058-.052-.116-.103-.17-.16a2.35 2.35 0 0 1-.491-.824c-.027-.078-.044-.158-.063-.239a2.35 2.35 0 0 1-.03-.892c.009-.049.01-.096.02-.145.01-.045.038-.084.05-.129a2.329 2.329 0 0 1 .599-.996c.034-.033.054-.076.09-.107l.01-.01-.006-.03 10.37-9.279zm9.228 3.305c.332.965.619 1.945.864 2.938a34.478 34.478 0 0 0-.864-2.938zm-34.824 6.752h4.262l2.65 3.314-.95 4.133-3.83 1.84-3.837-1.848-.953-4.132zm13.727 11.395c.18-.01.357.008.533.04l.014.003.023-.03 13.828 2.338c-.064.18-.147.351-.215.53a27.466 27.466 0 0 1-1.36 3.011c-.19.363-.386.721-.593 1.074a27.466 27.466 0 0 1-1.853 2.768c-.243.32-.492.633-.748.941a27.466 27.466 0 0 1-2.29 2.432c-.29.274-.588.54-.892.8a27.466 27.466 0 0 1-2.64 2.012c-.16.107-.31.225-.471.329l-5.365-12.967.015-.022-.004-.011c-.02-.045-.026-.092-.043-.137a2.351 2.351 0 0 1-.135-.889c.004-.081.006-.162.018-.242a2.351 2.351 0 0 1 .334-.89c.045-.072.098-.137.15-.204a2.351 2.351 0 0 1 .68-.578c.043-.024.079-.055.123-.076.289-.139.59-.218.89-.232zm-23.31.056.013.002c.03 0 .06.008.092.01a2.349 2.349 0 0 1 1.226.445c.07.05.133.101.196.158a2.349 2.349 0 0 1 .689 1.106c.008.03.022.059.03.09.11.479.065.98-.13 1.431l-.005.012.04.05-5.31 12.837c-.155-.1-.3-.212-.451-.315a27.58 27.58 0 0 1-2.64-2.011 27.508 27.508 0 0 1-.891-.803 27.58 27.58 0 0 1-2.272-2.408c-.26-.312-.513-.629-.76-.951a27.58 27.58 0 0 1-1.82-2.704 27.294 27.294 0 0 1-.627-1.123 27.58 27.58 0 0 1-1.346-2.947c-.07-.181-.154-.356-.22-.539l13.707-2.326.023.03.014-.005c.147-.027.294-.04.443-.039zm2.304 1.994a2.326 2.326 0 0 1 .02.344 2.286 2.286 0 0 0-.02-.344zm-.008.703a2.326 2.326 0 0 1-.1.4c.046-.13.077-.264.1-.4zm9.334 2.944c.058-.002.114.013.172.015a2.32 2.32 0 0 1 .752.159c.054.021.112.03.164.056v.002a2.31 2.31 0 0 1 1.043.99l.006.012h.053l6.757 12.213c-.276.092-.557.173-.836.256a28.056 28.056 0 0 1-.996.277c-.283.074-.564.15-.85.215-.124.029-.25.046-.376.072a27.542 27.542 0 0 1-4.18.561c-.28.016-.558.035-.838.043a27.542 27.542 0 0 1-4.32-.223c-.28-.036-.56-.085-.838-.13a27.542 27.542 0 0 1-4.055-.975c-.127-.041-.257-.072-.384-.115l6.742-12.188h.01l.007-.012c.026-.048.065-.085.094-.13a2.351 2.351 0 0 1 .606-.647c.083-.06.168-.115.26-.164a2.351 2.351 0 0 1 .85-.262c.054-.005.103-.023.157-.025zM52.297 98.69a34.413 34.413 0 0 0 3.758 1.137 34.352 34.352 0 0 1-3.758-1.137zm23.385.09c-1.07.381-2.156.709-3.258.983a34.56 34.56 0 0 0 3.258-.983zm-4.575 1.281a34.399 34.399 0 0 1-3.718.563 34.413 34.413 0 0 0 3.718-.563zm-13.937.016a34.413 34.413 0 0 0 3.898.572 34.358 34.358 0 0 1-3.898-.572zm8.91.649a34.36 34.36 0 0 1-3.851.005 34.413 34.413 0 0 0 3.85-.005z\"></path></svg>"
+  },
+  {
+   "name": "Kubeflow",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#4279f4\" d=\"m35.59 43.66 2.836 70.645 51.027-65.121a4.716 4.716 0 0 1 3.164-1.774 4.705 4.705 0 0 1 3.48 1.004l31.829 25.547-10.38-45.395Zm0 0\"></path><path fill=\"#0028aa\" d=\"M40.191 127.262h45.266l-27.793-22.297Zm0 0\"></path><path fill=\"#014bd1\" d=\"M93.902 58.723 63.461 97.566l32.434 26.024 30.77-38.582Zm0 0\"></path><path fill=\"#bedcff\" d=\"m27.055 36.848.004-.008 26.77-33.57L10.66 24.059 0 70.769Zm0 0\"></path><path fill=\"#6ca1ff\" d=\"m.594 85.105 28.672 35.954-2.73-68.485Zm0 0\"></path><path fill=\"#a1c3ff\" d=\"M109.215 20.54 67.937.66l-25.69 32.215Zm0 0\"></path></svg>"
+  },
+  {
+   "name": "Jupyter",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path d=\"M109.766 7.281a7.691 7.691 0 01-1.09 4.282 7.583 7.583 0 01-3.262 2.949 7.49 7.49 0 01-4.34.62 7.525 7.525 0 01-3.953-1.913A7.642 7.642 0 0195.137 5a7.606 7.606 0 012.629-3.531 7.509 7.509 0 014.136-1.461 7.51 7.51 0 015.422 1.996 7.627 7.627 0 012.438 5.273zm0 0\" fill=\"#767677\"></path><path d=\"M65.758 96.79c-20.098 0-37.649-7.364-46.766-18.267a49.95 49.95 0 0018.102 24.254 49.251 49.251 0 0028.676 9.215 49.279 49.279 0 0028.675-9.215 49.917 49.917 0 0018.094-24.254C103.406 89.426 85.855 96.79 65.758 96.79zm0 0M65.75 25.883c20.098 0 37.652 7.367 46.766 18.265a49.95 49.95 0 00-18.102-24.253 49.27 49.27 0 00-28.672-9.22 49.27 49.27 0 00-28.672 9.22A49.909 49.909 0 0018.97 44.148C28.102 33.27 45.652 25.883 65.75 25.883zm0 0\" fill=\"#f37726\"></path><path d=\"M38.164 117.984a9.671 9.671 0 01-1.371 5.399 9.5 9.5 0 01-9.59 4.504 9.405 9.405 0 01-4.98-2.418 9.671 9.671 0 01-2.809-4.797 9.73 9.73 0 01.313-5.567 9.624 9.624 0 013.328-4.453 9.466 9.466 0 0112.043.688 9.63 9.63 0 013.066 6.648zm0 0\" fill=\"#989798\"></path><path d=\"M21.285 23.418a5.53 5.53 0 01-3.14-.816 5.627 5.627 0 01-2.618-5.672 5.612 5.612 0 011.407-2.95 5.593 5.593 0 012.789-1.664 5.46 5.46 0 013.238.184 5.539 5.539 0 012.586 1.969 5.66 5.66 0 01-.399 7.129 5.557 5.557 0 01-3.867 1.82zm0 0\" fill=\"#6f7070\"></path></svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20MLOps%20Training%20in%20Perungudi%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the MLOps Course in Perungudi",
+  "sub": "",
+  "paras": [
+   "Our MLOps Course in Perungudi is built for students, freshers, professionals, and beginners ready to gain hands-on expertise. We begin with core fundamentals and smoothly transition into real machine learning deployment and automation. During live, expert-led sessions, you will easily grasp concepts and apply them using MLflow, Docker, Kubernetes, Git, CI/CD, and cloud platforms. You will complete practical assignments, hands-on projects, and a final capstone to gain real industry experience. Expert mentors are always ready to clear your doubts and guide you. We also provide study notes, source code, templates, and recordings for revision. Finally, our resume, interview, and placement assistance will guide you toward MLOps roles."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "MLOps training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start with the basics of MLOps and learn how machine learning models move from development to deployment and production, step by step."
+   },
+   {
+    "title": "Level Up as a Developer",
+    "text": "Build on your existing development skills by learning Git, Docker, CI/CD, cloud platforms, and automation for machine learning workflows."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Develop practical MLOps skills that can help you move from software, data, or other technology roles into machine learning operations and deployment."
+   },
+   {
+    "title": "Anyone Ready to Learn MLOps",
+    "text": "Work on practical projects and learn how to deploy, monitor, automate, and manage machine learning systems in real-world environments."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "MLOps Training in Perungudi Curriculum",
+  "sub": "Build job-ready MLOps skills across ML lifecycle management, CI/CD, Docker, Kubernetes, model deployment, cloud MLOps, and production automation. Learn through hands-on projects and build working applications for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 01 · FOUNDATIONS OF ML ENGINEERING & INFRASTRUCTURE",
+    "modules": [
+     {
+      "no": "01",
+      "title": "Python for ML Engineering & Software Best Practices",
+      "summary": "Build enterprise-grade Python applications with clean, testable, and maintainable code.",
+      "topics": [
+       "Advanced Python programming and Object-Oriented Design for ML",
+       "Writing unit and integration tests using PyTest and mocking",
+       "Code quality enforcement using pre-commit hooks, Black, and Ruff",
+       "Packaging ML projects using Poetry and managing virtual environments",
+       "Implementing structured logging and error handling for production",
+       "Version control best practices and collaborative Git workflows"
+      ],
+      "level": "Beginner",
+      "build": "Build a tested, packaged, and linted Python ML library with automated CI checks."
+     },
+     {
+      "no": "02",
+      "title": "Containerization & Kubernetes for ML",
+      "summary": "Master the foundational infrastructure for deploying scalable and reproducible machine learning workloads across any environment.",
+      "topics": [
+       "Building optimized, multi-stage Docker images for ML models",
+       "Managing multi-container applications with Docker Compose",
+       "Understanding Kubernetes architecture, nodes, and control planes",
+       "Deploying ML workloads using Pods, Deployments, and Services",
+       "Managing configuration and secrets in Kubernetes",
+       "Introduction to Helm charts for packaging ML applications"
+      ],
+      "level": "Intermediate",
+      "build": "Dockerize and deploy an ML model API to a local Kubernetes cluster with auto-scaling."
+     },
+     {
+      "no": "03",
+      "title": "Cloud Data Engineering & Feature Pipelines",
+      "summary": "Build robust, automated data pipelines in the cloud to feed machine learning models reliably and securely.",
+      "topics": [
+       "Managing cloud storage (AWS S3 / GCP GCS) and data lakes",
+       "Orchestrating data workflows using Apache Airflow basics",
+       "Transforming data for ML using dbt (data build tool)",
+       "Handling data quality checks and schema validation at ingestion",
+       "Implementing data partitioning and optimization for ML training",
+       "Managing cloud IAM, security, and access policies for data"
+      ],
+      "level": "Intermediate",
+      "build": "Build an Airflow DAG extracting raw data, transforming via dbt, and loading to a cloud warehouse."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 02 · CORE MLOps & TRADITIONAL ML PIPELINES",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Experiment Tracking & Model Registry",
+      "summary": "Manage ML lifecycles with reproducible experiments and model versioning.",
+      "topics": [
+       "Setting up and configuring MLflow for experiment tracking",
+       "Logging parameters, metrics, and artifacts automatically",
+       "Managing the Model Registry, staging, and production transitions",
+       "Using Weights & Biases (W&B) for deep learning experiment tracking",
+       "Tracking model lineage and data-to-model dependencies",
+       "Integrating hyperparameter tuning tools (Optuna) with tracking"
+      ],
+      "level": "Intermediate",
+      "build": "Deploy an MLflow server to track, compare, and register multiple classification model versions with metadata."
+     },
+     {
+      "no": "05",
+      "title": "Data Versioning & Feature Stores",
+      "summary": "Solve the critical challenges of data reproducibility and real-time feature serving in enterprise machine learning.",
+      "topics": [
+       "Introduction to Data Version Control (DVC) for large datasets",
+       "Configuring DVC with remote cloud storage backends",
+       "Understanding the architecture and need for Feature Stores",
+       "Implementing Feast for managing offline and online feature stores",
+       "Ensuring point-in-time correctness for training and serving",
+       "Handling feature transformations and monitoring feature drift"
+      ],
+      "level": "Advanced",
+      "build": "Build a Feast feature store serving consistent, low-latency features to batch training pipelines and real-time APIs."
+     },
+     {
+      "no": "06",
+      "title": "CI/CD/CT for Machine Learning",
+      "summary": "Automate ML model testing, building, and deployment using DevOps and continuous training.",
+      "topics": [
+       "Building CI/CD pipelines for ML using GitHub Actions",
+       "Implementing Continuous Integration (code, data, and model tests)",
+       "Implementing Continuous Delivery (automated model packaging)",
+       "Setting up Continuous Training (CT) triggers based on data drift",
+       "Using CML (Continuous Machine Learning) for PR reporting",
+       "Automating model validation and performance regression testing"
+      ],
+      "level": "Advanced",
+      "build": "Create a GitHub Actions workflow automatically testing, retraining, and deploying models when new data is pushed."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 03 · ADVANCED MLOps, LLMOps & GenAI ENGINEERING",
+    "modules": [
+     {
+      "no": "07",
+      "title": "LLMOps & RAG Pipeline Engineering",
+      "summary": "Deploy and scale LLMs and RAG systems for enterprise applications.",
+      "topics": [
+       "Architecting production-grade LLM applications",
+       "Deploying and managing Vector Databases (Pinecone, Milvus)",
+       "Optimizing chunking, embedding, and retrieval strategies",
+       "Implementing RAG evaluation metrics using RAGAS",
+       "Managing prompt versioning and prompt engineering workflows",
+       "Deploying LangChain and LlamaIndex applications at scale"
+      ],
+      "level": "Advanced",
+      "build": "Build an enterprise knowledge-base chatbot with automated evaluation pipelines measuring retrieval accuracy and hallucination rates."
+     },
+     {
+      "no": "08",
+      "title": "High-Performance Model Serving & Scaling",
+      "summary": "Serve ML models with scalable infrastructure for high-throughput, low-latency enterprise traffic.",
+      "topics": [
+       "Building robust ML APIs using FastAPI and Pydantic",
+       "Scaling inference using Ray Serve for distributed computing",
+       "Deploying deep learning models with NVIDIA Triton Inference Server",
+       "Serving models on Kubernetes using KServe and Seldon",
+       "Implementing dynamic batching and request queuing strategies",
+       "Executing A/B testing, shadow deployments, and canary releases"
+      ],
+      "level": "Advanced",
+      "build": "Serve a computer vision model using Ray Serve and KServe, configured to auto-scale based on real-time traffic."
+     },
+     {
+      "no": "09",
+      "title": "Advanced Observability & LLM Tracing",
+      "summary": "Monitor model health, detect drift, and trace complex AI workflows in a live production environment.",
+      "topics": [
+       "Detecting data drift and concept drift in production models",
+       "Building monitoring dashboards using Evidently AI",
+       "Tracing LLM inputs, outputs, and tool calls using LangSmith/Arize",
+       "Implementing custom business metrics and SLA logging",
+       "Setting up automated alerting systems (PagerDuty, Slack)",
+       "Performing root cause analysis for model performance degradation"
+      ],
+      "level": "Advanced",
+      "build": "Create a monitoring system detecting data drift in tabular models and tracing LLM hallucinations in GenAI apps."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 04 · ENTERPRISE MLOps, SECURITY & REAL-WORLD DEPLOYMENT",
+    "modules": [
+     {
+      "no": "10",
+      "title": "ML Security, Governance & FinOps",
+      "summary": "Ensure your AI systems are secure, compliant, and cost-effective, which is critical for enterprise adoption.",
+      "topics": [
+       "Implementing Model Risk Management (MRM) frameworks",
+       "Configuring Role-Based Access Control (RBAC) for ML pipelines",
+       "Understanding adversarial ML and securing model endpoints",
+       "Implementing ML FinOps to optimize GPU and cloud compute costs",
+       "Maintaining audit logs and ensuring compliance (GDPR, SOC2)",
+       "Managing model lineage and automated governance policies"
+      ],
+      "level": "Expert",
+      "build": "Configure strict access controls, GPU usage alerts, and compliance audit reports for a production ML system."
+     },
+     {
+      "no": "11",
+      "title": "Advanced Orchestration & ML Platform Engineering",
+      "summary": "Build internal ML platforms that empower data scientists with self-service infrastructure and scalable orchestration.",
+      "topics": [
+       "Orchestrating complex ML workflows with Kubeflow Pipelines",
+       "Managing scalable workflows using Argo Workflows",
+       "Introduction to ML platform backends (e.g., Zenon, Backdrop)",
+       "Building Internal Developer Portals (Backstage) for ML teams",
+       "Creating self-service infrastructure for data scientists",
+       "Managing multi-tenant ML environments and resource quotas"
+      ],
+      "level": "Expert",
+      "build": "Build a self-service portal allowing data scientists to spin up isolated training environments and register models."
+     },
+     {
+      "no": "12",
+      "title": "Capstone Project & Real-World Enterprise Deployment",
+      "summary": "Act as the Lead MLOps Engineer to deliver a comprehensive, production-ready AI solution for a corporate engagement.",
+      "topics": [
+       "Gathering business requirements and designing system architecture",
+       "Building end-to-end automated data and training pipelines",
+       "Deploying models with high-availability and auto-scaling",
+       "Implementing full observability, drift detection, and alerting",
+       "Applying security, governance, and cost-optimization policies",
+       "Creating technical documentation and presenting to stakeholders"
+      ],
+      "level": "Expert",
+      "build": "Deploy a fully automated, monitored, and secure Intelligent Document Processing (IDP) system from scratch to production."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our MLOps Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "MLflow",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 109 40\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M0 31.0316V15.5024H3.54258V17.4699C4.43636 15.8756 6.38278 15.045 8.13589 15.045C10.178 15.045 11.9636 15.9713 12.7943 17.7895C14.0096 15.7474 15.8278 15.045 17.8373 15.045C20.6469 15.045 23.3263 16.8325 23.3263 20.9493V31.0316H19.7531V21.5541C19.7531 19.7359 18.8268 18.3636 16.7522 18.3636C14.8057 18.3636 13.5292 19.8947 13.5292 21.8086V31.0297H9.89282V21.5541C9.89282 19.7684 8.99522 18.3732 6.88995 18.3732C4.91292 18.3732 3.66699 19.8412 3.66699 21.8182V31.0392Z\" fill=\"#333333\"></path>\n<path d=\"M27.8546 31.0316V7.92917H31.5579V31.0316Z\" fill=\"#333333\"></path>\n<path d=\"M30.0708 39.4871C30.9033 39.7187 31.6517 39.8699 33.2402 39.8699C36.1933 39.8699 39.6765 38.2048 40.5933 33.5311L44.3789 14.7923H50.0076L50.6947 11.6746H45.0086L45.7741 7.95023C46.3598 5.05837 47.9598 3.59234 50.5282 3.59234C51.1962 3.59234 51.0086 3.64975 51.6038 3.76267L52.4268 0.570327C51.6344 0.333006 50.9244 0.191379 49.378 0.191379C47.7454 0.166831 46.1514 0.688934 44.8497 1.67463C43.4086 2.78851 42.4574 4.42487 42.023 6.53779L40.9569 11.6746H35.9234L35.5119 14.7943H40.3349L36.8593 32.1206C36.4765 34.0861 35.3588 36.4364 32.1512 36.4364C31.4239 36.4364 31.688 36.3809 31.0297 36.2737Z\" fill=\"#0194E2\"></path>\n<path d=\"M53.3416 30.9053H49.6402L54.7139 7.59616H58.4153Z\" fill=\"#0194E2\"></path>\n<path d=\"M71.8067 16.4766C68.5762 14.2161 64.1778 14.6606 61.4649 17.5216C58.7519 20.3826 58.5416 24.7984 60.9703 27.9043L63.3952 26.1244C62.1915 24.6312 61.9471 22.5815 62.7658 20.8471C63.5845 19.1127 65.3224 17.9987 67.2402 17.979V19.8737Z\" fill=\"#43C9ED\"></path>\n<path d=\"M62.6179 29.4717C65.8484 31.7322 70.2468 31.2877 72.9597 28.4267C75.6727 25.5657 75.883 21.1499 73.4543 18.044L71.0294 19.8239C72.2331 21.3171 72.4775 23.3668 71.6588 25.1012C70.8401 26.8356 69.1022 27.9496 67.1844 27.9693V26.0746Z\" fill=\"#0194E2\"></path>\n<path d=\"M78.0919 15.4928H82.1359L82.9588 26.1053L88.7177 15.4928L92.5569 15.5483L94.0651 26.1053L99.1387 15.4928L102.84 15.5483L95.1617 31.0412H91.4603L89.6765 19.9349L83.7818 31.0412H79.9426Z\" fill=\"#0194E2\"></path>\n<path d=\"M105.072 15.7684H104.306V15.5024H106.151V15.7741H105.386V18.0172H105.072Z\" fill=\"#0194E2\"></path>\n<path d=\"M106.614 15.5024H106.997L107.479 16.8421C107.541 17.0143 107.598 17.1904 107.657 17.3665H107.675C107.734 17.1904 107.788 17.0143 107.847 16.8421L108.325 15.5024H108.708V18.0172H108.41V16.6297C108.41 16.4096 108.434 16.1072 108.45 15.8832H108.434L108.243 16.4574L107.768 17.7608H107.56L107.079 16.4593L106.888 15.8852H106.873C106.89 16.1091 106.915 16.4115 106.915 16.6316V18.0191H106.624Z\" fill=\"#0194E2\"></path>\n</svg>"
+   },
+   {
+    "name": "Docker",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#3A4D54\" d=\"M73.8 50.8h11.3v11.5h5.7c2.6 0 5.3-.5 7.8-1.3 1.2-.4 2.6-1 3.8-1.7-1.6-2.1-2.4-4.7-2.6-7.3-.3-3.5.4-8.1 2.8-10.8l1.2-1.4 1.4 1.1c3.6 2.9 6.5 6.8 7.1 11.4 4.3-1.3 9.3-1 13.1 1.2l1.5.9-.8 1.6c-3.2 6.2-9.9 8.2-16.4 7.8-9.8 24.3-31 35.8-56.8 35.8-13.3 0-25.5-5-32.5-16.8l-.1-.2-1-2.1c-2.4-5.2-3.1-10.9-2.6-16.6l.2-1.7h9.6V50.8h11.3V39.6h22.5V28.3h13.5v22.5z\"></path><path fill=\"#00AADA\" d=\"M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7H18.6c-.6 6.2.5 11.9 3 16.8l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5 1.1-8.3 1.3h-.6c-1.3.1-2.7.1-4.2.1-1.6 0-3.1 0-4.9-.1 6 6.8 15.4 10.8 27.2 10.8 25 0 46.2-11.1 55.5-35.9 6.7.7 13.1-1 16-6.7-4.5-2.7-10.5-1.8-13.9-.1z\"></path><path fill=\"#28B8EB\" d=\"M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7h-68c-.3 9.5 3.2 16.7 9.5 21 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4l-.1-.1c8.5 4.4 20.8 4.3 35-1.1 15.8-6.1 30.6-17.7 40.9-30.9-.2.1-.4.1-.5.2z\"></path><path fill=\"#028BB8\" d=\"M18.7 71.8c.4 3.3 1.4 6.4 2.9 9.3l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4h-.4c-1.3.1-2.7.1-4.1.1-1.6 0-3.2 0-4.9-.1 6 6.8 15.5 10.8 27.3 10.8 21.4 0 40-8.1 50.8-26H18.7v-.1z\"></path><path fill=\"#019BC6\" d=\"M23.5 71.8c1.3 5.8 4.3 10.4 8.8 13.5 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.6 1.4 8.5 4.4 20.8 4.3 34.9-1.1 8.5-3.3 16.8-8.2 24.2-14.1H23.5z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M28.4 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3-12h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M39.6 52.7h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M50.9 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M50.9 41.5h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3.1 10.4H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M62.2 41.5H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M62.2 30.2H72V40h-9.8v-9.8zm.8.8h.8v8.1H63V31zm1.5 0h.8v8.1h-.8V31zm1.4 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M73.5 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#D4EEF1\" d=\"M48.8 78.3c1.5 0 2.7 1.2 2.7 2.7 0 1.5-1.2 2.7-2.7 2.7-1.5 0-2.7-1.2-2.7-2.7 0-1.5 1.2-2.7 2.7-2.7\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#3A4D54\" d=\"M48.8 79.1c.2 0 .5 0 .7.1-.2.1-.4.4-.4.7 0 .4.4.8.8.8.3 0 .6-.2.7-.4.1.2.1.5.1.7 0 1.1-.9 1.9-1.9 1.9-1.1 0-1.9-.9-1.9-1.9 0-1 .8-1.9 1.9-1.9M1.1 72.8h125.4c-2.7-.7-8.6-1.6-7.7-5.2-5 5.7-16.9 4-20 1.2-3.4 4.9-23 3-24.3-.8-4.2 5-17.3 5-21.5 0-1.4 3.8-21 5.7-24.3.8-3 2.8-15 4.5-20-1.2 1.1 3.5-4.9 4.5-7.6 5.2\"></path><path fill=\"#BFDBE0\" d=\"M56 97.8c-6.7-3.2-10.3-7.5-12.4-12.2-2.5.7-5.5 1.2-8.9 1.4-1.3.1-2.7.1-4.1.1-1.7 0-3.4 0-5.2-.1 6 6 13.6 10.7 27.5 10.8H56z\"></path><path fill=\"#D4EEF1\" d=\"M46.1 89.9c-.9-1.3-1.8-2.8-2.5-4.3-2.5.7-5.5 1.2-8.9 1.4 2.3 1.2 5.7 2.4 11.4 2.9z\"></path></svg>"
+   },
+   {
+    "name": "Kubernetes",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#326ce5\" d=\"M63.556 1.912a8.51 8.44 0 0 0-3.26.826L15.795 24a8.51 8.44 0 0 0-4.604 5.725L.214 77.485a8.51 8.44 0 0 0 1.155 6.47 8.51 8.44 0 0 0 .484.672l30.8 38.296a8.51 8.44 0 0 0 6.653 3.176l49.394-.012a8.51 8.44 0 0 0 6.653-3.17l30.789-38.301a8.51 8.44 0 0 0 1.645-7.142l-10.996-47.76a8.51 8.44 0 0 0-4.604-5.726L67.682 2.738a8.51 8.44 0 0 0-4.126-.826z\"></path><path fill=\"#fff\" d=\"M63.975 18.143v.01c-1.472.014-2.664 1.336-2.664 2.972 0 .028.005.052.005.074-.002.222-.012.49-.005.684.035.946.24 1.668.365 2.535.17 1.42.215 2.547.224 3.687l.036-.164a40.909 40.909 0 0 0-.118-2.394c.139 1.228.24 2.364.186 3.392-.015-.325-.061-.677-.066-.982l-.036.164c.003.347.096.79.069 1.123-.061.29-.291.495-.467.742l-.025.121c.173-.227.354-.444.46-.699-.134.423-.42.796-.707 1.094.08-.124.146-.262.24-.385l.026-.12c-.145.203-.227.457-.385.61l-.006.006-.064 1.12a34.702 34.702 0 0 0-4.797.736 34.279 34.279 0 0 0-17.398 9.935c-.296-.202-.8-.56-.95-.672l-.005-.005-.01.002c-.478.064-.95.207-1.57-.153-1.187-.8-2.271-1.907-3.584-3.24-.601-.637-1.037-1.246-1.754-1.861-.163-.141-.41-.33-.592-.473a3.193 3.193 0 0 0-1.87-.705c-.825-.028-1.62.294-2.14.947-.925 1.16-.628 2.933.658 3.96l.04.026c.174.143.39.326.552.446.762.561 1.457.849 2.21 1.293 1.594.984 2.91 1.798 3.956 2.779.402.427.474 1.19.53 1.525v.008l.847.754c-4.561 6.874-6.675 15.36-5.432 24.006l-1.103.324-.004.006c-.295.381-.712.972-1.135 1.147-1.366.43-2.908.588-4.77.783-.872.073-1.626.031-2.556.207-.205.04-.49.112-.713.164l-.023.006-.04.011c-1.58.383-2.6 1.837-2.27 3.272.327 1.435 1.873 2.306 3.464 1.963l.039-.006h.002c.02-.005.038-.015.05-.018.22-.048.496-.101.69-.154.913-.245 1.574-.603 2.393-.916 1.76-.632 3.218-1.16 4.637-1.365.582-.046 1.204.362 1.517.537l.008.004 1.152-.197c2.674 8.274 8.266 14.96 15.346 19.162l-.48 1.152.003.01c.174.45.364 1.057.237 1.492-.516 1.336-1.4 2.749-2.408 4.326-.488.728-.99 1.295-1.43 2.131-.107.201-.24.507-.342.717-.69 1.475-.184 3.177 1.143 3.816 1.335.643 2.99-.036 3.707-1.513l.007-.008v-.01c.1-.207.242-.478.329-.674.378-.866.505-1.607.77-2.441h-.003c.706-1.773 1.094-3.627 2.059-4.778.26-.31.688-.432 1.136-.552l.01-.004.6-1.084a34.436 34.436 0 0 0 24.556.062c.172.303.478.865.563 1.01l.004.006.008.004c.458.149.948.223 1.35.816.722 1.237 1.218 2.703 1.822 4.475.265.832.397 1.575.775 2.441.087.2.23.475.33.684.715 1.482 2.375 2.163 3.713 1.52 1.326-.64 1.832-2.34 1.143-3.815-.102-.21-.243-.518-.348-.719-.441-.836-.943-1.397-1.43-2.125-1.01-1.577-1.843-2.885-2.36-4.222-.213-.685.036-1.104.206-1.555l.006-.014-.01-.01a.834.834 0 0 1-.09-.168 6.23 6.23 0 0 1-.12-.29c-.08-.21-.16-.442-.224-.596 7.358-4.35 12.786-11.285 15.34-19.295.347.054.93.155 1.12.193l.01.002.009-.004c.402-.265.76-.606 1.475-.549 1.419.205 2.876.734 4.638 1.366.817.312 1.479.677 2.393.921.194.052.47.101.69.149.012.003.029.012.05.017h.002l.04.004c1.59.341 3.137-.528 3.464-1.963.327-1.435-.691-2.888-2.272-3.269-.227-.052-.551-.141-.775-.184-.93-.176-1.683-.132-2.557-.205-1.86-.195-3.402-.353-4.77-.783-.547-.213-.942-.872-1.138-1.148l-.006-.006-1.066-.31a34.42 34.42 0 0 0-.56-12.425 34.497 34.497 0 0 0-4.983-11.525c.278-.252.785-.701.932-.836l.007-.006v-.01c.044-.48.006-.97.495-1.494 1.045-.98 2.364-1.797 3.957-2.779.754-.444 1.454-.731 2.214-1.293.174-.128.408-.328.588-.473 1.286-1.026 1.584-2.798.658-3.959-.925-1.16-2.718-1.267-4.003-.242-.182.145-.43.332-.594.473-.717.618-1.16 1.226-1.76 1.863-1.313 1.335-2.398 2.446-3.586 3.246-.507.294-1.258.193-1.603.172h-.008l-1.004.719c-5.775-6.048-13.63-9.916-22.09-10.672a63.543 63.543 0 0 1-.064-1.174v-.008l-.006-.006c-.35-.333-.76-.61-.864-1.318v-.002c-.115-1.428.077-2.967.3-4.824.125-.867.332-1.59.366-2.535.009-.216-.005-.527-.005-.758 0-1.645-1.203-2.982-2.688-2.982zm-3.514 13.7a34.663 34.663 0 0 0-3.59.552 34.618 34.618 0 0 1 3.59-.551zm-4.781.823a34.262 34.262 0 0 0-3.711 1.133 34.208 34.208 0 0 1 3.71-1.133zm-4.825 1.564a34.262 34.262 0 0 0-3.496 1.666 34.216 34.216 0 0 1 3.496-1.666zM28.8 35.377c.142.02.28.048.418.086a3.168 3.168 0 0 0-.418-.086zm.943.283c.132.064.259.137.38.219a3.168 3.168 0 0 0-.38-.219zm16.549.848a34.262 34.262 0 0 0-3.176 2.14 34.228 34.228 0 0 1 3.176-2.14zm14.346 2.344-.787 13.93-.057.029-.002.013c-.002.05-.014.095-.02.143a2.348 2.348 0 0 1-.263.857c-.038.07-.076.141-.121.207a2.348 2.348 0 0 1-.69.662c-.07.045-.147.08-.222.118a2.348 2.348 0 0 1-.873.226c-.045.003-.088.014-.133.014-.05 0-.094-.022-.143-.026a2.334 2.334 0 0 1-.943-.304c-.045-.026-.094-.041-.137-.069l-.006.022.004-.022c-.044-.027-.102-.016-.144-.047l-.012-.01-.022.014-11.421-8.097c.093-.091.192-.174.287-.264a27.438 27.438 0 0 1 3.23-2.635c.237-.165.473-.332.715-.49a27.438 27.438 0 0 1 3.816-2.078c.24-.107.487-.204.73-.305a27.438 27.438 0 0 1 4.044-1.312c.12-.03.238-.067.36-.094.576-.13 1.162-.206 1.745-.299l.006-.025a28.076 28.076 0 0 1 .004 0l-.006.025c.355-.056.704-.14 1.06-.183zm6.726.002c.197.024.39.068.586.097a27.668 27.668 0 0 1 3.16.656c.412.111.82.23 1.225.36a27.668 27.668 0 0 1 3.033 1.168c.375.17.745.348 1.112.535a27.668 27.668 0 0 1 2.83 1.662c.344.23.68.47 1.015.717a27.668 27.668 0 0 1 2.496 2.074c.144.134.297.257.438.395l-11.346 8.044-.04-.015-.01.008c-.045.032-.094.045-.14.074a2.35 2.35 0 0 1-.882.334c-.077.012-.153.03-.23.033a2.35 2.35 0 0 1-.99-.176 2.34 2.34 0 0 1-.265-.127 2.35 2.35 0 0 1-.746-.65c-.05-.069-.088-.146-.13-.22a2.35 2.35 0 0 1-.288-.887c-.006-.055-.026-.103-.03-.159v-.011l-.011-.006zm-25.238.576a34.262 34.262 0 0 0-2.81 2.576 34.228 34.228 0 0 1 2.81-2.576zm50.916 8.14a34.483 34.483 0 0 1 1.522 2.594 34.478 34.478 0 0 0-1.522-2.594zm1.994 3.508c.488.993.927 2.01 1.317 3.045a34.478 34.478 0 0 0-1.317-3.045zm-54.576.69 10.43 9.328-.012.056.01.008c.94.817 1.07 2.23.293 3.203-.028.035-.068.057-.098.09a2.348 2.348 0 0 1-.986.65c-.043.015-.078.043-.121.055l-.014.002-.012.047-13.367 3.86c-.02-.185-.02-.37-.037-.555a27.432 27.432 0 0 1-.092-3.344c.013-.387.033-.773.063-1.158a27.432 27.432 0 0 1 .457-3.307c.08-.407.173-.812.273-1.215a27.432 27.432 0 0 1 .99-3.162c.14-.37.29-.734.448-1.097a27.432 27.432 0 0 1 1.51-2.987c.09-.156.17-.32.265-.474zm47.002.007c.097.158.176.324.27.483a27.774 27.774 0 0 1 1.53 3.01c.15.346.298.694.434 1.046a27.774 27.774 0 0 1 1.04 3.288c.045.175.104.346.144.523.69 3.002.86 5.999.578 8.896l-13.434-3.87-.011-.057-.014-.004c-.045-.012-.084-.034-.127-.049a2.35 2.35 0 0 1-.79-.455c-.058-.052-.116-.103-.17-.16a2.35 2.35 0 0 1-.491-.824c-.027-.078-.044-.158-.063-.239a2.35 2.35 0 0 1-.03-.892c.009-.049.01-.096.02-.145.01-.045.038-.084.05-.129a2.329 2.329 0 0 1 .599-.996c.034-.033.054-.076.09-.107l.01-.01-.006-.03 10.37-9.279zm9.228 3.305c.332.965.619 1.945.864 2.938a34.478 34.478 0 0 0-.864-2.938zm-34.824 6.752h4.262l2.65 3.314-.95 4.133-3.83 1.84-3.837-1.848-.953-4.132zm13.727 11.395c.18-.01.357.008.533.04l.014.003.023-.03 13.828 2.338c-.064.18-.147.351-.215.53a27.466 27.466 0 0 1-1.36 3.011c-.19.363-.386.721-.593 1.074a27.466 27.466 0 0 1-1.853 2.768c-.243.32-.492.633-.748.941a27.466 27.466 0 0 1-2.29 2.432c-.29.274-.588.54-.892.8a27.466 27.466 0 0 1-2.64 2.012c-.16.107-.31.225-.471.329l-5.365-12.967.015-.022-.004-.011c-.02-.045-.026-.092-.043-.137a2.351 2.351 0 0 1-.135-.889c.004-.081.006-.162.018-.242a2.351 2.351 0 0 1 .334-.89c.045-.072.098-.137.15-.204a2.351 2.351 0 0 1 .68-.578c.043-.024.079-.055.123-.076.289-.139.59-.218.89-.232zm-23.31.056.013.002c.03 0 .06.008.092.01a2.349 2.349 0 0 1 1.226.445c.07.05.133.101.196.158a2.349 2.349 0 0 1 .689 1.106c.008.03.022.059.03.09.11.479.065.98-.13 1.431l-.005.012.04.05-5.31 12.837c-.155-.1-.3-.212-.451-.315a27.58 27.58 0 0 1-2.64-2.011 27.508 27.508 0 0 1-.891-.803 27.58 27.58 0 0 1-2.272-2.408c-.26-.312-.513-.629-.76-.951a27.58 27.58 0 0 1-1.82-2.704 27.294 27.294 0 0 1-.627-1.123 27.58 27.58 0 0 1-1.346-2.947c-.07-.181-.154-.356-.22-.539l13.707-2.326.023.03.014-.005c.147-.027.294-.04.443-.039zm2.304 1.994a2.326 2.326 0 0 1 .02.344 2.286 2.286 0 0 0-.02-.344zm-.008.703a2.326 2.326 0 0 1-.1.4c.046-.13.077-.264.1-.4zm9.334 2.944c.058-.002.114.013.172.015a2.32 2.32 0 0 1 .752.159c.054.021.112.03.164.056v.002a2.31 2.31 0 0 1 1.043.99l.006.012h.053l6.757 12.213c-.276.092-.557.173-.836.256a28.056 28.056 0 0 1-.996.277c-.283.074-.564.15-.85.215-.124.029-.25.046-.376.072a27.542 27.542 0 0 1-4.18.561c-.28.016-.558.035-.838.043a27.542 27.542 0 0 1-4.32-.223c-.28-.036-.56-.085-.838-.13a27.542 27.542 0 0 1-4.055-.975c-.127-.041-.257-.072-.384-.115l6.742-12.188h.01l.007-.012c.026-.048.065-.085.094-.13a2.351 2.351 0 0 1 .606-.647c.083-.06.168-.115.26-.164a2.351 2.351 0 0 1 .85-.262c.054-.005.103-.023.157-.025zM52.297 98.69a34.413 34.413 0 0 0 3.758 1.137 34.352 34.352 0 0 1-3.758-1.137zm23.385.09c-1.07.381-2.156.709-3.258.983a34.56 34.56 0 0 0 3.258-.983zm-4.575 1.281a34.399 34.399 0 0 1-3.718.563 34.413 34.413 0 0 0 3.718-.563zm-13.937.016a34.413 34.413 0 0 0 3.898.572 34.358 34.358 0 0 1-3.898-.572zm8.91.649a34.36 34.36 0 0 1-3.851.005 34.413 34.413 0 0 0 3.85-.005z\"></path></svg>"
+   },
+   {
+    "name": "Kubeflow",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#4279f4\" d=\"m35.59 43.66 2.836 70.645 51.027-65.121a4.716 4.716 0 0 1 3.164-1.774 4.705 4.705 0 0 1 3.48 1.004l31.829 25.547-10.38-45.395Zm0 0\"></path><path fill=\"#0028aa\" d=\"M40.191 127.262h45.266l-27.793-22.297Zm0 0\"></path><path fill=\"#014bd1\" d=\"M93.902 58.723 63.461 97.566l32.434 26.024 30.77-38.582Zm0 0\"></path><path fill=\"#bedcff\" d=\"m27.055 36.848.004-.008 26.77-33.57L10.66 24.059 0 70.769Zm0 0\"></path><path fill=\"#6ca1ff\" d=\"m.594 85.105 28.672 35.954-2.73-68.485Zm0 0\"></path><path fill=\"#a1c3ff\" d=\"M109.215 20.54 67.937.66l-25.69 32.215Zm0 0\"></path></svg>"
+   },
+   {
+    "name": "Jupyter",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path d=\"M109.766 7.281a7.691 7.691 0 01-1.09 4.282 7.583 7.583 0 01-3.262 2.949 7.49 7.49 0 01-4.34.62 7.525 7.525 0 01-3.953-1.913A7.642 7.642 0 0195.137 5a7.606 7.606 0 012.629-3.531 7.509 7.509 0 014.136-1.461 7.51 7.51 0 015.422 1.996 7.627 7.627 0 012.438 5.273zm0 0\" fill=\"#767677\"></path><path d=\"M65.758 96.79c-20.098 0-37.649-7.364-46.766-18.267a49.95 49.95 0 0018.102 24.254 49.251 49.251 0 0028.676 9.215 49.279 49.279 0 0028.675-9.215 49.917 49.917 0 0018.094-24.254C103.406 89.426 85.855 96.79 65.758 96.79zm0 0M65.75 25.883c20.098 0 37.652 7.367 46.766 18.265a49.95 49.95 0 00-18.102-24.253 49.27 49.27 0 00-28.672-9.22 49.27 49.27 0 00-28.672 9.22A49.909 49.909 0 0018.97 44.148C28.102 33.27 45.652 25.883 65.75 25.883zm0 0\" fill=\"#f37726\"></path><path d=\"M38.164 117.984a9.671 9.671 0 01-1.371 5.399 9.5 9.5 0 01-9.59 4.504 9.405 9.405 0 01-4.98-2.418 9.671 9.671 0 01-2.809-4.797 9.73 9.73 0 01.313-5.567 9.624 9.624 0 013.328-4.453 9.466 9.466 0 0112.043.688 9.63 9.63 0 013.066 6.648zm0 0\" fill=\"#989798\"></path><path d=\"M21.285 23.418a5.53 5.53 0 01-3.14-.816 5.627 5.627 0 01-2.618-5.672 5.612 5.612 0 011.407-2.95 5.593 5.593 0 012.789-1.664 5.46 5.46 0 013.238.184 5.539 5.539 0 012.586 1.969 5.66 5.66 0 01-.399 7.129 5.557 5.557 0 01-3.867 1.82zm0 0\" fill=\"#6f7070\"></path></svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with MLOps Training in Perungudi",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "Production ML Model Deployment",
+    "text": "Take your trained machine learning models and deploy them into the real world by wrapping them in fast, scalable APIs. You will set up continuous monitoring to track model health and system performance, ensuring your ML lifecycle runs smoothly and reliably from day one."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Automated ML CI/CD Pipeline",
+    "text": "Build a fully automated CI/CD pipeline that takes the manual work out of releasing machine learning models. You will connect your version control directly to your ML workflows to automatically test, validate, package, and deploy your models, ensuring fast and error-free updates every time."
+   },
+   {
+    "tag": "Project 3",
+    "title": "Real-Time Model Drift Detection",
+    "text": "Set up a smart monitoring system that watches your live data and instantly catches any drops in model accuracy or data drift. You will configure automated alerts and trigger retraining jobs the moment performance dips, keeping your predictions highly accurate without manual intervention."
+   },
+   {
+    "tag": "Project 4",
+    "title": "MLOps Feature Store",
+    "text": "Create a centralized feature store to organize, version, and reuse your data features across all your machine learning projects. You will track your ML experiments and ensure that the exact same data logic is used consistently in both your training environments and live production systems."
+   },
+   {
+    "tag": "Project 5",
+    "title": "Multi-Model Serving Platform",
+    "text": "Design a powerful, enterprise-ready platform that can host, route, and serve multiple machine learning models at the exact same time. You will manage different model versions, handle heavy traffic, and easily compare performance metrics to ensure you are always running the best possible AI."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your Course Trainers",
+  "title": "Guidance From Trainers With Real-World Experience",
+  "sub": "",
+  "items": [
+   {
+    "photo": "{{uploads}}/2026/10/s-hemalatha-1-300x300.jpg",
+    "name": "Hemalatha S",
+    "role": "Industry Mentor",
+    "bio": "Industry expert and technical trainer specializing in AI, Python, SQL, and Data Analysis, with corporate training experience and a strong focus on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Analysis",
+     "AI/ML",
+     "Data Structures & Algorithms"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/manoj-d-300x300.jpg",
+    "name": "Manoj D",
+    "role": "Data Engineering Mentor",
+    "bio": "Passionate about Data Engineering and AI/ML, with hands‑on experience in Python, SQL, Data Analytics, and modern data technologies. Helps learners understand concepts through practical, industry‑oriented training.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Engineering",
+     "AI/ML",
+     "AWS"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/mentor-new-300x300.jpg",
+    "name": "Faizal Ahmed",
+    "role": "Industry Mentor",
+    "bio": "Ex‑Fidelity industry expert and technical trainer specialising in Python, SQL and Azure data engineering with Data Factory, Databricks and PySpark. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Azure Data Factory",
+     "Azure Databricks",
+     "PySpark"
+    ]
+   }
+  ]
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "MLOps Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "MLOps",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "MLOps Training Placement Assistance",
+  "sub": "MLOps Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "Skills You’ll Gain from MLOps Training in Perungudi",
+  "title": "By the end, you can do this",
+  "items": [
+   "Create CI/CD pipelines to automate model testing, deployment, and updates.",
+   "Gain practical experience with Docker and Kubernetes for running and managing ML applications.",
+   "Understand how to monitor model performance, data quality, model drift, and production issues.",
+   "Build automated ML workflows that make model training, validation, deployment, and retraining more efficient.",
+   "Work with cloud platforms and MLOps tools used to manage machine learning applications in real-world environments.",
+   "Learn model versioning, experiment tracking, and artifact management to create reliable and reproducible ML workflows.",
+   "Work on practical MLOps projects that help you understand how machine learning systems are managed in production.",
+   "Develop the practical skills and project experience needed to start your career in MLOps and related machine learning roles."
+  ]
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "MLOps Engineer",
+    "text": "Build and manage automated ML pipelines, model deployment, monitoring and production workflows."
+   },
+   {
+    "title": "ML Platform Engineer",
+    "text": "Build scalable platforms and infrastructure for training, deploying and managing machine learning models."
+   },
+   {
+    "title": "ML Infrastructure Engineer",
+    "text": "Manage cloud infrastructure, containers, Kubernetes, CI/CD and scalable environments for machine learning workloads."
+   },
+   {
+    "title": "ML Reliability Engineer",
+    "text": "Monitor production ML systems, detect model and data issues, and improve the reliability of machine learning applications."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "MLOps Engineer",
+     "₹5–8 LPA",
+     "₹8–15 LPA",
+     "₹15–25+ LPA"
+    ],
+    [
+     "ML Platform Engineer",
+     "₹6–10 LPA",
+     "₹10–18 LPA",
+     "₹18–30+ LPA"
+    ],
+    [
+     "ML Infrastructure Engineer",
+     "₹5–9 LPA",
+     "₹9–16 LPA",
+     "₹16–28+ LPA"
+    ],
+    [
+     "ML Reliability Engineer",
+     "₹6–10 LPA",
+     "₹10–18 LPA",
+     "₹18–30+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "",
+  "title": "",
+  "sub": ""
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "",
+  "title": "",
+  "sub": "",
+  "items": []
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the MLOps Course in Perungudi",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for MLOps Training in Perungudi?",
+    "a": "<p>We offer hands-on MLOps training right on the OMR tech corridor, bridging the gap between data science and production deployment. You get 1:1 mentorship from industry experts and a 100% written placement guarantee to ensure you land a real-world AI role.</p>"
+   },
+   {
+    "q": "How much does the MLOps course cost?",
+    "a": "<p>The exact fee varies based on your preferred learning mode and includes flexible EMI options to ease your financial planning. You can get the precise, up-to-date pricing and available discounts by booking a free counseling session with our advisors.</p>"
+   },
+   {
+    "q": "Who will train me in MLOps, and how are trainers selected?",
+    "a": "<p>You will be trained by active industry professionals who currently build and deploy machine learning pipelines in top tech companies. We strictly select trainers based on their hands-on corporate experience and their proven ability to simplify complex MLOps concepts.</p>"
+   },
+   {
+    "q": "What are the training modes available for the MLOps course?",
+    "a": "<p>You can choose to attend live classes at our Chennai campus, join interactive online sessions, or opt for a flexible hybrid mix. Every learning mode provides the exact same expert trainers, dedicated LMS access, and comprehensive career placement support.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the MLOps course?",
+    "a": "<p>You will build deployable ML pipelines, automated CI/CD workflows, and model monitoring dashboards that mirror actual corporate challenges. These hands-on projects create a professional GitHub portfolio that practically demonstrates your production-ready skills to employers.</p>"
+   },
+   {
+    "q": "What is the duration of the MLOps course?",
+    "a": "<p>Our program is a comprehensive beginner-to-advanced track featuring flexible morning, evening, and weekend batch timings. The exact completion timeline is customized to your learning pace and confirmed during your initial free counseling call.</p>"
+   },
+   {
+    "q": "What if I miss an MLOps training session?",
+    "a": "<p>You never have to worry about falling behind because every single live training session is immediately recorded for you. You can easily catch up on missed topics by accessing the video and practicing the exercises in our LMS at your own convenience.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance after completing the MLOps course?",
+    "a": "<p>Yes, we provide a 100% written placement guarantee that includes professional resume reviews, mock interviews, and direct company referrals. We continuously support your job hunt with personalized interview preparation until you successfully secure an MLOps role.</p>"
+   },
+   {
+    "q": "Is the MLOps certification worth it?",
+    "a": "<p>Absolutely, as it validates your practical skills in deploying and managing machine learning models at scale in a production environment. This verified credential significantly boosts your professional resume and accelerates your hiring process in the competitive AI job market.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor?",
+    "a": "<p>Please contact our course advisor at <a href=\"tel:+917448848481\">+91 7448848481</a>, or you can share your queries through <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a>. </p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-perungudi",
+   "digital-marketing-training-in-perungudi",
+   "generative-ai-training-in-perungudi"
+  ],
+  "all": "See all 19 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

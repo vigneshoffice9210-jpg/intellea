@@ -1,0 +1,620 @@
+{
+ "slug": "ai-engineering-training-course-in-chennai",
+ "title": "AI Engineering Training in Chennai",
+ "h1": "AI Engineering <em>Training </em>in Chennai",
+ "points": [
+  "Learn Directly From <b>Experienced AI Engineers</b> With Industry Expertise.",
+  "Get Clear Course Details, Flexible Timings, and <b>Placement Support.</b>",
+  "Strengthen Skills With Hands-On, Real-Time Computer Vision Projects.",
+  "Advance Your Career with <b>Resume Support, Interview Prep &amp; Certification.</b>"
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{uploads}}/2026/10/Agentic-AI-Engineer-Brochure-Career-Ready.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "AI Engineering training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "Python",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><linearGradient id=\"python-original-a-t2\" gradientUnits=\"userSpaceOnUse\" x1=\"70.252\" y1=\"1237.476\" x2=\"170.659\" y2=\"1151.089\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#5A9FD4\"></stop><stop offset=\"1\" stop-color=\"#306998\"></stop></linearGradient><linearGradient id=\"python-original-b-t2\" gradientUnits=\"userSpaceOnUse\" x1=\"209.474\" y1=\"1098.811\" x2=\"173.62\" y2=\"1149.537\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#FFD43B\"></stop><stop offset=\"1\" stop-color=\"#FFE873\"></stop></linearGradient><path fill=\"url(#python-original-a-t2)\" d=\"M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z\" transform=\"translate(0 10.26)\"></path><path fill=\"url(#python-original-b-t2)\" d=\"M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z\" transform=\"translate(0 10.26)\"></path><radialGradient id=\"python-original-c-t2\" cx=\"1825.678\" cy=\"444.45\" r=\"26.743\" gradientTransform=\"matrix(0 -.24 -1.055 0 532.979 557.576)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#B8B8B8\" stop-opacity=\".498\"></stop><stop offset=\"1\" stop-color=\"#7F7F7F\" stop-opacity=\"0\"></stop></radialGradient><path opacity=\".444\" fill=\"url(#python-original-c-t2)\" d=\"M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z\"></path></svg>"
+  },
+  {
+   "name": "PyTorch",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#EE4C2C\" d=\"M100.1 38.3l-9.2 9.2c15.1 15.1 15.1 39.4 0 54.3-15.1 15.1-39.4 15.1-54.3 0-15.1-15.1-15.1-39.4 0-54.3l24-24 3.4-3.4V2L27.8 38.2C7.7 58.3 7.7 90.8 27.8 111s52.6 20.1 72.4 0c20.1-20.2 20.1-52.5-.1-72.7z\"></path><circle fill=\"#EE4C2C\" transform=\"rotate(-88.939 82.069 29.398) scale(.99997)\" cx=\"82.1\" cy=\"29.4\" r=\"6.7\"></circle></svg>"
+  },
+  {
+   "name": "TensorFlow",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 128 128\">\n  <path d=\"m61.55 128-21.84-12.68V40.55L6.81 59.56l.08-28.32L61.55 0zM66.46 0v128l21.84-12.68V79.31l16.49 9.53-.1-24.63-16.39-9.36v-14.3l32.89 19.01-.08-28.32z\" fill=\"#ff6f00\"></path>\n</svg>"
+  },
+  {
+   "name": "FastAPI",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path d=\"M56.813 127.586c-1.903-.227-3.899-.52-4.434-.652a48.078 48.078 0 00-2.375-.5 36.042 36.042 0 01-2.703-.633c-4.145-1.188-4.442-1.285-7.567-2.563-2.875-1.172-8.172-3.91-9.984-5.156-.496-.344-.96-.621-1.031-.621-.07 0-1.23-.816-2.578-1.813-8.57-6.343-15.004-14.043-19.653-23.527-.8-1.629-1.453-3.074-1.453-3.21 0-.134-.144-.505-.32-.817-.363-.649-.88-2.047-1.297-3.492a20.047 20.047 0 00-.625-1.813c-.195-.46-.352-1.02-.352-1.246 0-.227-.195-.965-.433-1.645-.238-.675-.43-1.472-.43-1.77 0-.296-.187-1.32-.418-2.276C.598 73.492 0 67.379 0 63.953c0-3.422.598-9.535 1.16-11.894.23-.957.418-2 .418-2.32 0-.321.145-.95.32-1.4.18-.448.41-1.253.516-1.788.11-.535.36-1.457.563-2.055l.59-1.726c.433-1.293.835-2.387 1.027-2.813.11-.238.539-1.21.957-2.16.676-1.535 2.125-4.43 2.972-5.945.309-.555.426-.739 2.098-3.352 2.649-4.148 7.176-9.309 11.39-12.988 1.485-1.297 6.446-5.063 6.669-5.063.062 0 .53-.281 1.043-.625 1.347-.902 2.668-1.668 4.39-2.531a53.06 53.06 0 001.836-.953c.285-.164.82-.41 3.567-1.64.605-.27 1.257-.516 3.136-1.173.414-.144 1.246-.449 1.84-.672.598-.222 1.301-.406 1.563-.406.258 0 .937-.18 1.508-.402.57-.223 1.605-.477 2.304-.563.696-.082 1.621-.277 2.055-.43.43-.148 1.61-.34 2.621-.425a72.572 72.572 0 003.941-.465c2.688-.394 8.532-.394 11.192 0a75.02 75.02 0 003.781.445c.953.079 2.168.278 2.703.442.535.16 1.461.36 2.055.433.594.079 1.594.325 2.222.551.63.23 1.344.414 1.59.414s.754.137 1.125.309c.375.168 1.168.449 1.766.625.594.18 1.613.535 2.27.797.652.261 1.527.605 1.945.761.77.29 6.46 3.137 7.234 3.622 6.281 3.917 9.512 6.476 13.856 10.964 5.238 5.414 8.715 10.57 12.254 18.16.25.536.632 1.329.851 1.758.215.434.395.942.395 1.13 0 .19.18.76.402 1.269.602 1.383 1.117 2.957 1.36 4.16.12.59.343 1.32.495 1.621.153.3.332 1.063.403 1.688.07.624.277 1.648.453 2.269 1.02 3.531 1.527 13.934.91 18.535-.183 1.367-.39 3.02-.46 3.672-.118 1.117-.708 4.004-1.212 5.945l-.52 2.055c-.98 3.957-3.402 9.594-6.359 14.809-1.172 2.07-5.101 7.668-5.843 8.324-.067.058-.399.45-.735.863-.336.418-1.414 1.586-2.39 2.594-4.301 4.441-7.77 7.187-13.86 10.969-.722.449-6.847 3.441-7.992 3.906-.594.238-1.586.64-2.203.89-.613.247-1.297.454-1.512.458-.215.003-.781.195-1.258.425-.476.23-1.082.422-1.351.426-.266.004-1.043.192-1.727.418-.683.23-1.633.477-2.11.55-.476.075-1.495.278-2.269.45-.773.172-3.11.508-5.187.746a59.06 59.06 0 01-13.945-.031zm4.703-12.5c.3-.234.609-.7.691-1.027.18-.723 29.234-58.97 29.781-59.7.461-.617.504-1.605.082-1.953-.222-.187-3.004-.246-10.43-.234-5.57.012-10.253.016-10.406.012-.226-.008-.273-3.73-.25-19.672.016-10.817-.035-19.766-.113-19.89-.078-.126-.383-.227-.68-.227-.418 0-.613.18-.87.808-.485 1.168-1.825 3.82-8.348 16.485a3554.569 3554.569 0 00-4.055 7.89c-1.156 2.262-2.98 5.813-4.047 7.89a8751.248 8751.248 0 00-8.598 16.759c-4.933 9.636-5.53 10.785-5.742 11.039-.41.496-.633 1.64-.402 2.07.21.394.629.41 11.043.394 5.953-.007 10.863.024 10.914.07.137.141.086 37.31-.055 38.196-.093.582-.031.89.235 1.156.46.461.586.457 1.25-.066zm0 0\" fill=\"#049688\"></path></svg>"
+  },
+  {
+   "name": "Docker",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#3A4D54\" d=\"M73.8 50.8h11.3v11.5h5.7c2.6 0 5.3-.5 7.8-1.3 1.2-.4 2.6-1 3.8-1.7-1.6-2.1-2.4-4.7-2.6-7.3-.3-3.5.4-8.1 2.8-10.8l1.2-1.4 1.4 1.1c3.6 2.9 6.5 6.8 7.1 11.4 4.3-1.3 9.3-1 13.1 1.2l1.5.9-.8 1.6c-3.2 6.2-9.9 8.2-16.4 7.8-9.8 24.3-31 35.8-56.8 35.8-13.3 0-25.5-5-32.5-16.8l-.1-.2-1-2.1c-2.4-5.2-3.1-10.9-2.6-16.6l.2-1.7h9.6V50.8h11.3V39.6h22.5V28.3h13.5v22.5z\"></path><path fill=\"#00AADA\" d=\"M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7H18.6c-.6 6.2.5 11.9 3 16.8l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5 1.1-8.3 1.3h-.6c-1.3.1-2.7.1-4.2.1-1.6 0-3.1 0-4.9-.1 6 6.8 15.4 10.8 27.2 10.8 25 0 46.2-11.1 55.5-35.9 6.7.7 13.1-1 16-6.7-4.5-2.7-10.5-1.8-13.9-.1z\"></path><path fill=\"#28B8EB\" d=\"M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7h-68c-.3 9.5 3.2 16.7 9.5 21 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4l-.1-.1c8.5 4.4 20.8 4.3 35-1.1 15.8-6.1 30.6-17.7 40.9-30.9-.2.1-.4.1-.5.2z\"></path><path fill=\"#028BB8\" d=\"M18.7 71.8c.4 3.3 1.4 6.4 2.9 9.3l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4h-.4c-1.3.1-2.7.1-4.1.1-1.6 0-3.2 0-4.9-.1 6 6.8 15.5 10.8 27.3 10.8 21.4 0 40-8.1 50.8-26H18.7v-.1z\"></path><path fill=\"#019BC6\" d=\"M23.5 71.8c1.3 5.8 4.3 10.4 8.8 13.5 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.6 1.4 8.5 4.4 20.8 4.3 34.9-1.1 8.5-3.3 16.8-8.2 24.2-14.1H23.5z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M28.4 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3-12h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M39.6 52.7h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M50.9 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M50.9 41.5h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3.1 10.4H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M62.2 41.5H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M62.2 30.2H72V40h-9.8v-9.8zm.8.8h.8v8.1H63V31zm1.5 0h.8v8.1h-.8V31zm1.4 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M73.5 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#D4EEF1\" d=\"M48.8 78.3c1.5 0 2.7 1.2 2.7 2.7 0 1.5-1.2 2.7-2.7 2.7-1.5 0-2.7-1.2-2.7-2.7 0-1.5 1.2-2.7 2.7-2.7\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#3A4D54\" d=\"M48.8 79.1c.2 0 .5 0 .7.1-.2.1-.4.4-.4.7 0 .4.4.8.8.8.3 0 .6-.2.7-.4.1.2.1.5.1.7 0 1.1-.9 1.9-1.9 1.9-1.1 0-1.9-.9-1.9-1.9 0-1 .8-1.9 1.9-1.9M1.1 72.8h125.4c-2.7-.7-8.6-1.6-7.7-5.2-5 5.7-16.9 4-20 1.2-3.4 4.9-23 3-24.3-.8-4.2 5-17.3 5-21.5 0-1.4 3.8-21 5.7-24.3.8-3 2.8-15 4.5-20-1.2 1.1 3.5-4.9 4.5-7.6 5.2\"></path><path fill=\"#BFDBE0\" d=\"M56 97.8c-6.7-3.2-10.3-7.5-12.4-12.2-2.5.7-5.5 1.2-8.9 1.4-1.3.1-2.7.1-4.1.1-1.7 0-3.4 0-5.2-.1 6 6 13.6 10.7 27.5 10.8H56z\"></path><path fill=\"#D4EEF1\" d=\"M46.1 89.9c-.9-1.3-1.8-2.8-2.5-4.3-2.5.7-5.5 1.2-8.9 1.4 2.3 1.2 5.7 2.4 11.4 2.9z\"></path></svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20AI%20Engineering%20Training%20in%20Chennai%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the AI Engineering Training in Chennai",
+  "sub": "",
+  "paras": [
+   "Our AI Engineering Training in Chennai is designed for beginners, freshers, developers, and working professionals who want to build practical AI skills. You’ll learn step by step how to work with Python, machine learning, LLMs, RAG, AI agents, and modern AI tools. The course focuses more on doing than just theory, with hands-on exercises, real-world projects, and a capstone project. Trainers guide you through the learning process and help clear your doubts along the way. You’ll also get support with resume building, interview preparation, mock interviews, and placement assistance to help you move toward AI Engineering roles."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "AI Engineering training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start from the basics with no prior AI experience required. Learn step by step and build confidence as you go."
+   },
+   {
+    "title": "Level Up as a Developer",
+    "text": "Learn how to add AI to your applications and turn your existing coding skills into practical AI engineering skills."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Build practical AI and engineering skills that can help you move from your current tech role toward AI engineering."
+   },
+   {
+    "title": "Anyone Ready to Learn AI",
+    "text": "Explore through practical projects and build skills you can apply in real-world situations."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "AI Engineering Training in Chennai Curriculum",
+  "sub": "Build job-ready AI Engineering skills in LLMs, RAG, AI agents, MCP, multimodal AI, and model fine-tuning. Learn through hands-on projects and build working applications for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 0 · ON-RAMP",
+    "modules": [
+     {
+      "no": "01",
+      "title": "AI Engineering Setup & Python Foundations",
+      "summary": "Set up your development environment and build the programming foundation required for AI engineering.",
+      "topics": [
+       "VS Code, Python and AI development setup",
+       "Python fundamentals and programming logic",
+       "Functions, modules and object-oriented programming",
+       "Virtual environments and package management",
+       "Git, GitHub and version control",
+       "APIs, JSON and environment variables"
+      ],
+      "level": "Beginner",
+      "build": "AI Developer Starter Python Project."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 1 · DATA & MACHINE LEARNING",
+    "modules": [
+     {
+      "no": "02",
+      "title": "Data Processing & Exploratory Analysis",
+      "summary": "Learn to prepare, analyze and visualize real-world data for AI and machine learning applications.",
+      "topics": [
+       "NumPy and Pandas",
+       "Data cleaning and preprocessing",
+       "Missing values and outlier handling",
+       "Exploratory Data Analysis",
+       "Statistical fundamentals for AI",
+       "Feature engineering",
+       "Data visualization with Matplotlib"
+      ],
+      "level": "Beginner → Intermediate",
+      "build": "Real-World Data Analysis Project."
+     },
+     {
+      "no": "03",
+      "title": "Machine Learning Engineering",
+      "summary": "Build, evaluate and optimize machine learning models for practical business problems.",
+      "topics": [
+       "Supervised and unsupervised learning",
+       "Regression and classification",
+       "Decision Trees, Random Forest and Gradient Boosting",
+       "Clustering and dimensionality reduction",
+       "Feature selection and scaling",
+       "Model evaluation and cross-validation",
+       "Hyperparameter tuning",
+       "Scikit-learn pipelines"
+      ],
+      "level": "Intermediate",
+      "build": "End-to-End ML Prediction System."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 2 · DEEP LEARNING & GENERATIVE AI",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Deep Learning & Neural Networks",
+      "summary": "Learn how neural networks work and build modern deep learning applications.",
+      "topics": [
+       "Neural network architecture",
+       "Forward and backward propagation",
+       "Activation, loss functions and optimizers",
+       "PyTorch and TensorFlow fundamentals",
+       "Convolutional Neural Networks",
+       "Transfer learning",
+       "Model training and optimization"
+      ],
+      "level": "Intermediate → Advanced",
+      "build": "AI Image Classification System."
+     },
+     {
+      "no": "05",
+      "title": "Generative AI & Large Language Models",
+      "summary": "Understand modern LLMs and build practical Generative AI applications using industry-relevant models and APIs.",
+      "topics": [
+       "Generative AI and LLM fundamentals",
+       "Transformer architecture",
+       "Tokens, embeddings and context windows",
+       "Prompt engineering and structured outputs",
+       "LLM APIs and SDKs",
+       "Open-source LLMs and Ollama",
+       "LLM application architecture",
+       "LLM evaluation fundamentals"
+      ],
+      "level": "Advanced",
+      "build": "LLM-Powered AI Application."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 3 · ADVANCED AI SYSTEMS",
+    "modules": [
+     {
+      "no": "06",
+      "title": "RAG & Enterprise Knowledge Systems",
+      "summary": "Build AI applications that can retrieve information from private documents and generate context-aware answers.",
+      "topics": [
+       "RAG architecture and workflows",
+       "Document loading and preprocessing",
+       "Chunking strategies",
+       "Embeddings and semantic search",
+       "Vector databases",
+       "Retrieval optimization and metadata filtering",
+       "RAG evaluation and hallucination reduction"
+      ],
+      "level": "Advanced",
+      "build": "Enterprise RAG Knowledge Assistant."
+     },
+     {
+      "no": "07",
+      "title": "AI Agents, Tool Calling & MCP",
+      "summary": "Build autonomous AI systems that can reason, use tools and execute multi-step workflows.",
+      "topics": [
+       "AI agent architecture and reasoning",
+       "Function calling and tool integration",
+       "Agent memory and context management",
+       "Planning and multi-step workflows",
+       "Single-agent and multi-agent systems",
+       "MCP fundamentals and MCP servers",
+       "External API and tool integration",
+       "Agent evaluation and guardrails"
+      ],
+      "level": "Advanced",
+      "build": "Autonomous AI Research Agent."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 4 · PRODUCTION AI",
+    "modules": [
+     {
+      "no": "08",
+      "title": "Multimodal AI, MLOps & Deployment",
+      "summary": "Learn to build and deploy AI systems that work with multiple data types and operate reliably in production.",
+      "topics": [
+       "Computer vision and OCR fundamentals",
+       "Vision-language and multimodal models",
+       "Multimodal document processing",
+       "FastAPI for AI applications",
+       "Docker and containerization",
+       "Cloud deployment fundamentals",
+       "Monitoring, logging and model versioning",
+       "AI security and responsible deployment"
+      ],
+      "level": "Advanced",
+      "build": "Multimodal AI Application."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 5 · CAPSTONE",
+    "modules": [
+     {
+      "no": "09",
+      "title": "End-to-End AI Engineering Capstone",
+      "summary": "Bring your skills together to design, build, deploy and present a complete production-oriented AI solution.",
+      "topics": [
+       "Business problem identification and solution design",
+       "AI system architecture",
+       "LLM, RAG and agent integration",
+       "API and application development",
+       "AI testing and evaluation",
+       "Security and performance optimization",
+       "Cloud deployment and monitoring",
+       "GitHub portfolio and project presentation"
+      ],
+      "level": "Expert / Capstone",
+      "build": "Enterprise Agentic AI Copilot."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our AI Engineering Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "Python",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><linearGradient id=\"python-original-a-t1\" gradientUnits=\"userSpaceOnUse\" x1=\"70.252\" y1=\"1237.476\" x2=\"170.659\" y2=\"1151.089\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#5A9FD4\"></stop><stop offset=\"1\" stop-color=\"#306998\"></stop></linearGradient><linearGradient id=\"python-original-b-t1\" gradientUnits=\"userSpaceOnUse\" x1=\"209.474\" y1=\"1098.811\" x2=\"173.62\" y2=\"1149.537\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#FFD43B\"></stop><stop offset=\"1\" stop-color=\"#FFE873\"></stop></linearGradient><path fill=\"url(#python-original-a-t1)\" d=\"M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z\" transform=\"translate(0 10.26)\"></path><path fill=\"url(#python-original-b-t1)\" d=\"M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z\" transform=\"translate(0 10.26)\"></path><radialGradient id=\"python-original-c-t1\" cx=\"1825.678\" cy=\"444.45\" r=\"26.743\" gradientTransform=\"matrix(0 -.24 -1.055 0 532.979 557.576)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#B8B8B8\" stop-opacity=\".498\"></stop><stop offset=\"1\" stop-color=\"#7F7F7F\" stop-opacity=\"0\"></stop></radialGradient><path opacity=\".444\" fill=\"url(#python-original-c-t1)\" d=\"M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z\"></path></svg>"
+   },
+   {
+    "name": "PyTorch",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#EE4C2C\" d=\"M100.1 38.3l-9.2 9.2c15.1 15.1 15.1 39.4 0 54.3-15.1 15.1-39.4 15.1-54.3 0-15.1-15.1-15.1-39.4 0-54.3l24-24 3.4-3.4V2L27.8 38.2C7.7 58.3 7.7 90.8 27.8 111s52.6 20.1 72.4 0c20.1-20.2 20.1-52.5-.1-72.7z\"></path><circle fill=\"#EE4C2C\" transform=\"rotate(-88.939 82.069 29.398) scale(.99997)\" cx=\"82.1\" cy=\"29.4\" r=\"6.7\"></circle></svg>"
+   },
+   {
+    "name": "TensorFlow",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 128 128\">\n  <path d=\"m61.55 128-21.84-12.68V40.55L6.81 59.56l.08-28.32L61.55 0zM66.46 0v128l21.84-12.68V79.31l16.49 9.53-.1-24.63-16.39-9.36v-14.3l32.89 19.01-.08-28.32z\" fill=\"#ff6f00\"></path>\n</svg>"
+   },
+   {
+    "name": "FastAPI",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path d=\"M56.813 127.586c-1.903-.227-3.899-.52-4.434-.652a48.078 48.078 0 00-2.375-.5 36.042 36.042 0 01-2.703-.633c-4.145-1.188-4.442-1.285-7.567-2.563-2.875-1.172-8.172-3.91-9.984-5.156-.496-.344-.96-.621-1.031-.621-.07 0-1.23-.816-2.578-1.813-8.57-6.343-15.004-14.043-19.653-23.527-.8-1.629-1.453-3.074-1.453-3.21 0-.134-.144-.505-.32-.817-.363-.649-.88-2.047-1.297-3.492a20.047 20.047 0 00-.625-1.813c-.195-.46-.352-1.02-.352-1.246 0-.227-.195-.965-.433-1.645-.238-.675-.43-1.472-.43-1.77 0-.296-.187-1.32-.418-2.276C.598 73.492 0 67.379 0 63.953c0-3.422.598-9.535 1.16-11.894.23-.957.418-2 .418-2.32 0-.321.145-.95.32-1.4.18-.448.41-1.253.516-1.788.11-.535.36-1.457.563-2.055l.59-1.726c.433-1.293.835-2.387 1.027-2.813.11-.238.539-1.21.957-2.16.676-1.535 2.125-4.43 2.972-5.945.309-.555.426-.739 2.098-3.352 2.649-4.148 7.176-9.309 11.39-12.988 1.485-1.297 6.446-5.063 6.669-5.063.062 0 .53-.281 1.043-.625 1.347-.902 2.668-1.668 4.39-2.531a53.06 53.06 0 001.836-.953c.285-.164.82-.41 3.567-1.64.605-.27 1.257-.516 3.136-1.173.414-.144 1.246-.449 1.84-.672.598-.222 1.301-.406 1.563-.406.258 0 .937-.18 1.508-.402.57-.223 1.605-.477 2.304-.563.696-.082 1.621-.277 2.055-.43.43-.148 1.61-.34 2.621-.425a72.572 72.572 0 003.941-.465c2.688-.394 8.532-.394 11.192 0a75.02 75.02 0 003.781.445c.953.079 2.168.278 2.703.442.535.16 1.461.36 2.055.433.594.079 1.594.325 2.222.551.63.23 1.344.414 1.59.414s.754.137 1.125.309c.375.168 1.168.449 1.766.625.594.18 1.613.535 2.27.797.652.261 1.527.605 1.945.761.77.29 6.46 3.137 7.234 3.622 6.281 3.917 9.512 6.476 13.856 10.964 5.238 5.414 8.715 10.57 12.254 18.16.25.536.632 1.329.851 1.758.215.434.395.942.395 1.13 0 .19.18.76.402 1.269.602 1.383 1.117 2.957 1.36 4.16.12.59.343 1.32.495 1.621.153.3.332 1.063.403 1.688.07.624.277 1.648.453 2.269 1.02 3.531 1.527 13.934.91 18.535-.183 1.367-.39 3.02-.46 3.672-.118 1.117-.708 4.004-1.212 5.945l-.52 2.055c-.98 3.957-3.402 9.594-6.359 14.809-1.172 2.07-5.101 7.668-5.843 8.324-.067.058-.399.45-.735.863-.336.418-1.414 1.586-2.39 2.594-4.301 4.441-7.77 7.187-13.86 10.969-.722.449-6.847 3.441-7.992 3.906-.594.238-1.586.64-2.203.89-.613.247-1.297.454-1.512.458-.215.003-.781.195-1.258.425-.476.23-1.082.422-1.351.426-.266.004-1.043.192-1.727.418-.683.23-1.633.477-2.11.55-.476.075-1.495.278-2.269.45-.773.172-3.11.508-5.187.746a59.06 59.06 0 01-13.945-.031zm4.703-12.5c.3-.234.609-.7.691-1.027.18-.723 29.234-58.97 29.781-59.7.461-.617.504-1.605.082-1.953-.222-.187-3.004-.246-10.43-.234-5.57.012-10.253.016-10.406.012-.226-.008-.273-3.73-.25-19.672.016-10.817-.035-19.766-.113-19.89-.078-.126-.383-.227-.68-.227-.418 0-.613.18-.87.808-.485 1.168-1.825 3.82-8.348 16.485a3554.569 3554.569 0 00-4.055 7.89c-1.156 2.262-2.98 5.813-4.047 7.89a8751.248 8751.248 0 00-8.598 16.759c-4.933 9.636-5.53 10.785-5.742 11.039-.41.496-.633 1.64-.402 2.07.21.394.629.41 11.043.394 5.953-.007 10.863.024 10.914.07.137.141.086 37.31-.055 38.196-.093.582-.031.89.235 1.156.46.461.586.457 1.25-.066zm0 0\" fill=\"#049688\"></path></svg>"
+   },
+   {
+    "name": "Docker",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#3A4D54\" d=\"M73.8 50.8h11.3v11.5h5.7c2.6 0 5.3-.5 7.8-1.3 1.2-.4 2.6-1 3.8-1.7-1.6-2.1-2.4-4.7-2.6-7.3-.3-3.5.4-8.1 2.8-10.8l1.2-1.4 1.4 1.1c3.6 2.9 6.5 6.8 7.1 11.4 4.3-1.3 9.3-1 13.1 1.2l1.5.9-.8 1.6c-3.2 6.2-9.9 8.2-16.4 7.8-9.8 24.3-31 35.8-56.8 35.8-13.3 0-25.5-5-32.5-16.8l-.1-.2-1-2.1c-2.4-5.2-3.1-10.9-2.6-16.6l.2-1.7h9.6V50.8h11.3V39.6h22.5V28.3h13.5v22.5z\"></path><path fill=\"#00AADA\" d=\"M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7H18.6c-.6 6.2.5 11.9 3 16.8l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5 1.1-8.3 1.3h-.6c-1.3.1-2.7.1-4.2.1-1.6 0-3.1 0-4.9-.1 6 6.8 15.4 10.8 27.2 10.8 25 0 46.2-11.1 55.5-35.9 6.7.7 13.1-1 16-6.7-4.5-2.7-10.5-1.8-13.9-.1z\"></path><path fill=\"#28B8EB\" d=\"M110.4 55.1c.8-5.9-3.6-10.5-6.4-12.7-3.1 3.6-3.6 13.2 1.3 17.2-2.8 2.4-8.5 4.7-14.5 4.7h-68c-.3 9.5 3.2 16.7 9.5 21 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4l-.1-.1c8.5 4.4 20.8 4.3 35-1.1 15.8-6.1 30.6-17.7 40.9-30.9-.2.1-.4.1-.5.2z\"></path><path fill=\"#028BB8\" d=\"M18.7 71.8c.4 3.3 1.4 6.4 2.9 9.3l.8 1.5c.5.9 1.1 1.7 1.7 2.6 3 .2 5.7.3 8.2.2 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.5 1.4h-.4c-1.3.1-2.7.1-4.1.1-1.6 0-3.2 0-4.9-.1 6 6.8 15.5 10.8 27.3 10.8 21.4 0 40-8.1 50.8-26H18.7v-.1z\"></path><path fill=\"#019BC6\" d=\"M23.5 71.8c1.3 5.8 4.3 10.4 8.8 13.5 4.9-.1 8.9-.7 12-1.7.5-.2.9.1 1.1.5.2.5-.1.9-.5 1.1-.4.1-.8.3-1.3.4-2.4.7-5.2 1.2-8.6 1.4 8.5 4.4 20.8 4.3 34.9-1.1 8.5-3.3 16.8-8.2 24.2-14.1H23.5z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M28.4 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3-12h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M39.6 52.7h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M50.9 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M50.9 41.5h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm3.1 10.4H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M62.2 41.5H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#23C2EE\" d=\"M62.2 30.2H72V40h-9.8v-9.8zm.8.8h.8v8.1H63V31zm1.5 0h.8v8.1h-.8V31zm1.4 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31zm1.5 0h.8v8.1h-.8V31z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#00ACD3\" d=\"M73.5 52.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1zm1.5 0h.8v8.1h-.8v-8.1z\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#D4EEF1\" d=\"M48.8 78.3c1.5 0 2.7 1.2 2.7 2.7 0 1.5-1.2 2.7-2.7 2.7-1.5 0-2.7-1.2-2.7-2.7 0-1.5 1.2-2.7 2.7-2.7\"></path><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" fill=\"#3A4D54\" d=\"M48.8 79.1c.2 0 .5 0 .7.1-.2.1-.4.4-.4.7 0 .4.4.8.8.8.3 0 .6-.2.7-.4.1.2.1.5.1.7 0 1.1-.9 1.9-1.9 1.9-1.1 0-1.9-.9-1.9-1.9 0-1 .8-1.9 1.9-1.9M1.1 72.8h125.4c-2.7-.7-8.6-1.6-7.7-5.2-5 5.7-16.9 4-20 1.2-3.4 4.9-23 3-24.3-.8-4.2 5-17.3 5-21.5 0-1.4 3.8-21 5.7-24.3.8-3 2.8-15 4.5-20-1.2 1.1 3.5-4.9 4.5-7.6 5.2\"></path><path fill=\"#BFDBE0\" d=\"M56 97.8c-6.7-3.2-10.3-7.5-12.4-12.2-2.5.7-5.5 1.2-8.9 1.4-1.3.1-2.7.1-4.1.1-1.7 0-3.4 0-5.2-.1 6 6 13.6 10.7 27.5 10.8H56z\"></path><path fill=\"#D4EEF1\" d=\"M46.1 89.9c-.9-1.3-1.8-2.8-2.5-4.3-2.5.7-5.5 1.2-8.9 1.4 2.3 1.2 5.7 2.4 11.4 2.9z\"></path></svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with AI Engineering Training in Chennai",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "Enterprise Agentic AI Copilot",
+    "text": "Build an intelligent AI copilot for real-world business workflows by combining LLMs, RAG, memory, and tool calling. Enable the system to reason through tasks, access enterprise data, and interact with external APIs. Design multi-step workflows that automate repetitive business operations."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Autonomous AI Research Agent",
+    "text": "Autonomous AI research agent that can plan tasks, gather information, analyze sources, and generate structured reports. Integrate reasoning, retrieval, web tools, and external APIs to complete multi-step research workflows. Enable the agent to evaluate."
+   },
+   {
+    "tag": "Project 3",
+    "title": "MCP-Powered Business AI Agent",
+    "text": "The AI agent that connects LLMs with business tools, databases, APIs, and external services using MCP. Enable the agent to understand user requests and select appropriate tools to complete tasks. Implement secure tool calling and controlled access to business information."
+   },
+   {
+    "tag": "Project 4",
+    "title": "Multimodal Document Intelligence",
+    "text": "Create an intelligent document system that understands PDFs, scanned files, images, tables, and text using multimodal AI. Combine OCR, vision-language models, document processing, and information extraction techniques. Enable the system to identify important information and answer."
+   },
+   {
+    "tag": "Project 5",
+    "title": "Production RAG Knowledge Assistant",
+    "text": "Enterprise knowledge assistant that retrieves information from private documents before generating relevant answers. Implement document processing, chunking, embeddings, vector search, and retrieval pipelines."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your Course Trainers",
+  "title": "Guidance From Trainers With Real-World Experience",
+  "sub": "",
+  "items": [
+   {
+    "photo": "{{uploads}}/2026/10/s-hemalatha-1-300x300.jpg",
+    "name": "Hemalatha S",
+    "role": "Industry Mentor",
+    "bio": "Industry expert and technical trainer specializing in AI, Python, SQL, and Data Analysis, with corporate training experience and a strong focus on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Analysis",
+     "AI/ML",
+     "Data Structures & Algorithms"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/manoj-d-300x300.jpg",
+    "name": "Manoj D",
+    "role": "Data Engineering Mentor",
+    "bio": "Passionate about Data Engineering and AI/ML, with hands‑on experience in Python, SQL, Data Analytics, and modern data technologies. Helps learners understand concepts through practical, industry‑oriented training.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Engineering",
+     "AI/ML",
+     "AWS"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/mentor-new-300x300.jpg",
+    "name": "Faizal Ahmed",
+    "role": "Industry Mentor",
+    "bio": "Ex‑Fidelity industry expert and technical trainer specialising in Python, SQL and Azure data engineering with Data Factory, Databricks and PySpark. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Azure Data Factory",
+     "Azure Databricks",
+     "PySpark"
+    ]
+   }
+  ]
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "AI Engineering Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "AI Engineering",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "AI Engineering Training Placement Assistance",
+  "sub": "AI Engineering Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "",
+  "title": "",
+  "items": []
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "AI Engineer",
+    "text": "Build and deploy AI-powered applications using machine learning, LLMs, and modern AI frameworks."
+   },
+   {
+    "title": "Machine Learning Engineer",
+    "text": "Develop, train, optimize, and deploy machine learning models for real-world business applications."
+   },
+   {
+    "title": "AI Application Developer",
+    "text": "Create intelligent applications using APIs, LLMs, RAG, AI agents, and generative AI technologies."
+   },
+   {
+    "title": "Generative AI Engineer",
+    "text": "Design and implement LLM-based solutions, RAG systems, AI agents, and production-ready AI applications."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "AI Engineer",
+     "₹4–7 LPA",
+     "₹8–15 LPA",
+     "₹16–25+ LPA"
+    ],
+    [
+     "Machine Learning Engineer",
+     "₹4–7 LPA",
+     "₹8–14 LPA",
+     "₹15–24+ LPA"
+    ],
+    [
+     "AI Application Developer",
+     "₹4–7 LPA",
+     "₹8–15 LPA",
+     "₹16–25+ LPA"
+    ],
+    [
+     "Generative AI Engineer",
+     "₹5–8 LPA",
+     "₹9–16 LPA",
+     "₹18–28+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "",
+  "title": "",
+  "sub": ""
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Bhargavan S",
+    "course": "",
+    "initials": "BS",
+    "text": "AI Engineering course program at Intellea is well designed and structured and industry-focused. Instead of only teaching theory they make sure students work on practical assignments and real-world use cases. The mentors are supportive and always ready to clear doubts. I’m happy with my learning experience and happy to recommend this to everyone"
+   },
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "",
+  "title": "",
+  "sub": "",
+  "items": []
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the AI Engineering Training in Chennai",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for AI Engineering Training in Chennai?",
+    "a": "<p>Intellea delivers a proven, portfolio-first Work &amp; Learn model backed by a 100% placement rate and mentors who actively build AI systems for top tech firms.</p>"
+   },
+   {
+    "q": "How much does the AI Engineering course cost?",
+    "a": "<p>We maintain complete fee transparency with no hidden costs; exact pricing and flexible EMI options are clearly discussed during a free, no-obligation counseling session.</p>"
+   },
+   {
+    "q": "Who will be my AI Engineering trainer, and how are trainers selected?",
+    "a": "<p>Our trainers are vetted industry practitioners with 5+ years of hands-on experience at companies like Amazon, Fidelity, and Microsoft.</p>"
+   },
+   {
+    "q": "What training modes are available for the AI Engineering course?",
+    "a": "<p>We offer flexible, structured learning modes including hybrid classes (offline at our Perungudi, Chennai center and live online) to suit your schedule. You can choose between dedicated weekday morning batches.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the AI Engineering course?",
+    "a": "<p>You will build and deploy five verifiable, industry-grade projects, including a Company RAG Knowledge Helper, an Autonomous AI Research Agent, and an Enterprise Agentic AI Copilot.</p>"
+   },
+   {
+    "q": "What is the duration of the AI Engineering course?",
+    "a": "<p>The curriculum follows a strict, transparent timeline: 10 weeks for intensive weekday batches and 12 weeks for weekend cohorts. This ensures comprehensive coverage from Python foundations to production-level GenAI deployment without rushing the learning process.</p>"
+   },
+   {
+    "q": "What happens if I miss an AI Engineering training session?",
+    "a": "<p>Every live session is professionally recorded and instantly uploaded to our secure, AI-powered Learning Management System (LMS) for 24/7 access. Additionally, our mentors provide dedicated catch-up support to ensure you never fall behind on your learning roadmap.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance after completing the AI Engineering course?",
+    "a": "<p>Yes, we provide placement support that continues until you receive a verified job offer, not just until the course ends. This includes personalized resume restructuring, technical mock interviews, and direct referrals to our network of 120+ hiring partners.</p>"
+   },
+   {
+    "q": "Is an AI Engineering certification worth it?",
+    "a": "<p>Absolutely; our certification includes a unique, verifiable ID that proves to employers you have completed rigorous, industry-aligned training.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor for AI Engineering Training in Chennai?",
+    "a": "<p>For transparent, direct guidance, call or WhatsApp our verified admissions team at <a href=\"tel:+917448848481\">+91 74488 48481</a> or email <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a>.</p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-chennai",
+   "digital-marketing-training-course-in-chennai",
+   "generative-ai-training-course-in-chennai"
+  ],
+  "all": "See all 19 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

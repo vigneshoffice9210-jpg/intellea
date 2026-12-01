@@ -1,0 +1,33 @@
+/* humanstxt.org — the humans behind Intellea */
+
+/* TEAM */
+
+  Built and taught by the Intellea team.
+  Mentors who still ship real cloud, data and AI work for a living —
+  not a content farm, not a lecture-recording factory.
+
+  Where you'll find us: Perungudi, Chennai, Tamil Nadu, India.
+  Say hi: info@intelleatech.com · +91 74488 48481
+  We answer in English, Tamil or Hindi — usually the same day.
+
+/* WHAT WE DO */
+
+  Work & Learn. You build real projects with real teams from day one,
+  keep the portfolio, and we stay in your corner until you're placed.
+  Tracks: Cloud Data Engineering · AI & Machine Learning ·
+          Full-Stack Development · DevOps & Cloud.
+
+/* THANKS */
+
+  To every learner who trusted us with their career switch —
+  Jeevitha, Mahendran, Irfan, Hazara, Shalini and hundreds more.
+  You are the reason this exists.
+
+/* SITE */
+
+  Language: English (en-IN)
+  Built with: React + Vite, hand-written CSS, and a robot mascot
+              we're a little too fond of.
+  Standards: HTML5, semantic markup, schema.org structured data.
+
+              Last updated: July 2026

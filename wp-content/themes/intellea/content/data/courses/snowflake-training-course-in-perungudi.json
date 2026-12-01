@@ -1,0 +1,637 @@
+{
+ "slug": "snowflake-training-course-in-perungudi",
+ "title": "Snowflake Training in Perungudi",
+ "h1": "Snowflake <em>Training</em> in Chennai in Perungudi",
+ "points": [
+  "Get Industry-Recognized Snowflake Certification to <b>Boost Your Skills. </b>",
+  "Manage Your Time Better with Convenient Training Batches.",
+  "<b>Get 100% Placement,</b> Resume Prep, and Technical Interview Guidance.",
+  "Explore <b>Real-World Development Scenarios</b> Through Capstone Projects."
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{uploads}}/2026/10/Snowflake-Automation-Testing-Brochure-Career-Ready.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "Snowflake training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "Snowflake",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" fill=\"#29B5E8\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 3.459c0 .646-.418 1.18-1.141 1.18-.723 0-1.142-.534-1.142-1.18 0-.647.419-1.18 1.142-1.18.723 0 1.141.533 1.141 1.18zm-.228 0c0-.533-.38-.951-.913-.951s-.913.38-.913.95c0 .533.38.952.913.952.57 0 .913-.419.913-.951zm-1.37-.533h.495c.266 0 .456.152.456.38 0 .153-.076.229-.19.305l.19.266v.038h-.266l-.19-.266h-.229v.266h-.266zm.495.228h-.229v.267h.229c.114 0 .152-.038.152-.114.038-.077-.038-.153-.152-.153zM7.602 12.4c.038-.151.076-.304.076-.456 0-.114-.038-.228-.038-.342-.114-.343-.304-.647-.646-.838l-4.87-2.777c-.685-.38-1.56-.152-1.94.533-.381.685-.153 1.56.532 1.94l2.701 1.56-2.701 1.56c-.685.38-.913 1.256-.533 1.94.38.685 1.256.914 1.94.533l4.832-2.777c.343-.267.571-.533.647-.876zm1.332 2.626c-.266-.038-.57.038-.837.19l-4.832 2.777c-.685.38-.913 1.256-.532 1.94.38.686 1.255.914 1.94.533l2.701-1.56v3.12c0 .8.647 1.408 1.446 1.408.799 0 1.407-.647 1.407-1.408v-5.592c0-.761-.57-1.37-1.293-1.408zm4.946-6.088c.266.038.57-.038.837-.19l4.832-2.777c.685-.38.913-1.256.532-1.94-.38-.686-1.255-.914-1.94-.533l-2.701 1.56V1.975c0-.799-.647-1.408-1.446-1.408-.799 0-1.446.609-1.446 1.408V7.53c0 .76.609 1.37 1.332 1.407zM3.265 5.97l4.832 2.777c.266.152.533.19.837.19.723-.038 1.331-.684 1.331-1.407V1.975c0-.799-.646-1.408-1.407-1.408-.799 0-1.446.647-1.446 1.408v3.12l-2.701-1.56c-.685-.38-1.56-.152-1.94.533-.419.646-.19 1.521.494 1.902zm9.093 6.011a.412.412 0 00-.114-.266l-.57-.571a.346.346 0 00-.267-.114.412.412 0 00-.266.114l-.571.57a.411.411 0 00-.114.267c0 .076.038.19.114.267l.57.57a.345.345 0 00.267.114c.076 0 .19-.038.266-.114l.571-.57a.412.412 0 00.114-.267zm1.598.533L11.94 14.53c-.039.038-.153.114-.229.114h-.608a.411.411 0 01-.267-.114L8.82 12.514a.408.408 0 01-.076-.229v-.608c0-.076.038-.19.114-.267l2.016-2.016a.41.41 0 01.267-.114h.608a.41.41 0 01.267.114l2.016 2.016a.347.347 0 01.114.267v.608c-.076.077-.114.19-.19.229zm5.593 5.44l-4.832-2.777c-.266-.152-.57-.19-.837-.152-.723.038-1.332.684-1.332 1.408v5.554c0 .8.647 1.408 1.408 1.408.799 0 1.446-.647 1.446-1.408v-3.12l2.7 1.56c.686.38 1.561.152 1.941-.533.419-.646.19-1.521-.494-1.94zm2.549-7.533l-2.701 1.56 2.7 1.56c.686.38.914 1.256.533 1.94-.38.685-1.255.913-1.94.533l-4.832-2.778a1.644 1.644 0 01-.647-.798c-.037-.153-.076-.305-.076-.457 0-.114.039-.228.039-.342.114-.343.342-.647.646-.837l4.832-2.778c.685-.38 1.56-.152 1.94.533.457.609.19 1.484-.494 1.864\"></path></svg>"
+  },
+  {
+   "name": "Snowpark Python",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><linearGradient id=\"python-original-a-t3\" gradientUnits=\"userSpaceOnUse\" x1=\"70.252\" y1=\"1237.476\" x2=\"170.659\" y2=\"1151.089\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#5A9FD4\"></stop><stop offset=\"1\" stop-color=\"#306998\"></stop></linearGradient><linearGradient id=\"python-original-b-t3\" gradientUnits=\"userSpaceOnUse\" x1=\"209.474\" y1=\"1098.811\" x2=\"173.62\" y2=\"1149.537\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#FFD43B\"></stop><stop offset=\"1\" stop-color=\"#FFE873\"></stop></linearGradient><path fill=\"url(#python-original-a-t3)\" d=\"M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z\" transform=\"translate(0 10.26)\"></path><path fill=\"url(#python-original-b-t3)\" d=\"M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z\" transform=\"translate(0 10.26)\"></path><radialGradient id=\"python-original-c-t3\" cx=\"1825.678\" cy=\"444.45\" r=\"26.743\" gradientTransform=\"matrix(0 -.24 -1.055 0 532.979 557.576)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#B8B8B8\" stop-opacity=\".498\"></stop><stop offset=\"1\" stop-color=\"#7F7F7F\" stop-opacity=\"0\"></stop></radialGradient><path opacity=\".444\" fill=\"url(#python-original-c-t3)\" d=\"M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z\"></path></svg>"
+  },
+  {
+   "name": "Google Cloud Storage",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#ea4535\" d=\"M80.6 40.3h.4l-.2-.2 14-14v-.3c-11.8-10.4-28.1-14-43.2-9.5C36.5 20.8 24.9 32.8 20.7 48c.2-.1.5-.2.8-.2 5.2-3.4 11.4-5.4 17.9-5.4 2.2 0 4.3.2 6.4.6.1-.1.2-.1.3-.1 9-9.9 24.2-11.1 34.6-2.6h-.1z\"></path><path fill=\"#557ebf\" d=\"M108.1 47.8c-2.3-8.5-7.1-16.2-13.8-22.1L80 39.9c6 4.9 9.5 12.3 9.3 20v2.5c16.9 0 16.9 25.2 0 25.2H63.9v20h-.1l.1.2h25.4c14.6.1 27.5-9.3 31.8-23.1 4.3-13.8-1-28.8-13-36.9z\"></path><path fill=\"#36a852\" d=\"M39 107.9h26.3V87.7H39c-1.9 0-3.7-.4-5.4-1.1l-15.2 14.6v.2c6 4.3 13.2 6.6 20.7 6.6z\"></path><path fill=\"#f9bc15\" d=\"M40.2 41.9c-14.9.1-28.1 9.3-32.9 22.8-4.8 13.6 0 28.5 11.8 37.3l15.6-14.9c-8.6-3.7-10.6-14.5-4-20.8 6.6-6.4 17.8-4.4 21.7 3.8L68 55.2C61.4 46.9 51.1 42 40.2 42.1z\"></path></svg>"
+  },
+  {
+   "name": "Azure Data Lake Storage",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"azure-original-a-t4\" x1=\"60.919\" y1=\"9.602\" x2=\"18.667\" y2=\"134.423\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#114A8B\"></stop><stop offset=\"1\" stop-color=\"#0669BC\"></stop></linearGradient><linearGradient id=\"azure-original-b-t4\" x1=\"74.117\" y1=\"67.772\" x2=\"64.344\" y2=\"71.076\" gradientUnits=\"userSpaceOnUse\"><stop stop-opacity=\".3\"></stop><stop offset=\".071\" stop-opacity=\".2\"></stop><stop offset=\".321\" stop-opacity=\".1\"></stop><stop offset=\".623\" stop-opacity=\".05\"></stop><stop offset=\"1\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"azure-original-c-t4\" x1=\"68.742\" y1=\"5.961\" x2=\"115.122\" y2=\"129.525\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#3CCBF4\"></stop><stop offset=\"1\" stop-color=\"#2892DF\"></stop></linearGradient></defs><path d=\"M46.09.002h40.685L44.541 125.137a6.485 6.485 0 01-6.146 4.413H6.733a6.482 6.482 0 01-5.262-2.699 6.474 6.474 0 01-.876-5.848L39.944 4.414A6.488 6.488 0 0146.09 0z\" fill=\"url(#azure-original-a-t4)\" transform=\"translate(.587 4.468) scale(.91904)\"></path><path d=\"M97.28 81.607H37.987a2.743 2.743 0 00-1.874 4.751l38.1 35.562a5.991 5.991 0 004.087 1.61h33.574z\" fill=\"#0078d4\"></path><path d=\"M46.09.002A6.434 6.434 0 0039.93 4.5L.644 120.897a6.469 6.469 0 006.106 8.653h32.48a6.942 6.942 0 005.328-4.531l7.834-23.089 27.985 26.101a6.618 6.618 0 004.165 1.519h36.396l-15.963-45.616-46.533.011L86.922.002z\" fill=\"url(#azure-original-b-t4)\" transform=\"translate(.587 4.468) scale(.91904)\"></path><path d=\"M98.055 4.408A6.476 6.476 0 0091.917.002H46.575a6.478 6.478 0 016.137 4.406l39.35 116.594a6.476 6.476 0 01-6.137 8.55h45.344a6.48 6.48 0 006.136-8.55z\" fill=\"url(#azure-original-c-t4)\" transform=\"translate(.587 4.468) scale(.91904)\"></path></svg>"
+  },
+  {
+   "name": "Apache Airflow",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"m2.5441 127 60.809-62.332a1.124 1.124 0 0 0 0.1359-1.4368c-3.6977-5.1625-10.521-6.0578-13.05-9.5268-7.4903-10.275-9.3909-16.092-12.61-15.731a0.98374 0.98374 0 0 0-0.58464 0.3085l-21.966 22.518c-12.638 12.944-14.454 41.475-14.782 65.367a1.1908 1.1908 0 0 0 2.0473 0.83273z\" fill=\"#017cee\"></path>\n<path d=\"m126.99 125.46-62.332-60.813a1.124 1.124 0 0 0-1.4389-0.1359c-5.1625 3.6998-6.0578 10.521-9.5268 13.05-10.275 7.4903-16.092 9.3909-15.731 12.61a0.98374 0.98374 0 0 0 0.3085 0.58248l22.518 21.966c12.944 12.638 41.475 14.454 65.367 14.782a1.1908 1.1908 0 0 0 0.83489-2.0408z\" fill=\"#00ad46\"></path>\n<path d=\"m60.792 112.72c-7.076-6.9035-10.355-20.559 3.2058-48.719-22.046 9.8525-29.771 22.803-25.972 26.511z\" fill=\"#04d659\"></path>\n<path d=\"m125.45 1.0113-60.807 62.332a1.1218 1.1218 0 0 0-0.1359 1.4368c3.6998 5.1625 10.519 6.0578 13.05 9.5268 7.4903 10.275 9.393 16.092 12.61 15.731a0.97943 0.97943 0 0 0 0.58464-0.3085l21.966-22.518c12.638-12.944 14.454-41.475 14.782-65.367a1.193 1.193 0 0 0-2.0495-0.83273z\" fill=\"#00c7d4\"></path>\n<path d=\"m112.73 67.211c-6.9035 7.076-20.559 10.355-48.721-3.2058 9.8525 22.046 22.803 29.771 26.511 25.972z\" fill=\"#11e1ee\"></path>\n<path d=\"m1.0017 2.5495 62.332 60.807a1.124 1.124 0 0 0 1.4368 0.1359c5.1625-3.6998 6.0578-10.521 9.5268-13.05 10.275-7.4903 16.092-9.3909 15.731-12.61a0.99022 0.99022 0 0 0-0.3085-0.58463l-22.518-21.966c-12.944-12.638-41.475-14.454-65.367-14.782a1.1908 1.1908 0 0 0-0.83273 2.0495z\" fill=\"#e43921\"></path>\n<path d=\"m67.212 15.284c7.076 6.9035 10.355 20.559-3.2058 48.721 22.046-9.8525 29.771-22.805 25.972-26.511z\" fill=\"#ff7557\"></path>\n<path d=\"m15.279 60.8c6.9035-7.076 20.559-10.355 48.721 3.2058-9.8525-22.046-22.803-29.771-26.511-25.972z\" fill=\"#0cb6ff\"></path>\n<circle cx=\"64.009\" cy=\"63.995\" r=\"2.7182\" fill=\"#4a4848\"></circle>\n</svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20Snowflake%20Training%20in%20Perungudi%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the Snowflake Course in Perungudi",
+  "sub": "",
+  "paras": [
+   "Our Snowflake Course in Perungudi is designed for students, freshers, working professionals, and beginners who want to learn cloud data skills step by step. We start with the basics and slowly guide you into Snowflake architecture, SQL, data warehousing, ETL/ELT, and cloud data workflows in simple language. Through live instructor-led classes, you can learn clearly, ask questions, and practice each concept with hands-on exercises and real-world projects. You will also work with practical datasets, assignments, and a capstone project to build confidence. Trainers support you throughout the course and help clear your doubts. Learning materials, project resources, interview preparation, and mock interviews are included. After completing the training, you receive a course completion certificate and placement assistance as per program terms."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "Snowflake training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start with Snowflake fundamentals without needing prior cloud data experience. Learn step by step and build confidence through practical SQL and data warehousing exercises."
+   },
+   {
+    "title": "IT & Data Professionals",
+    "text": "Strengthen your existing technical skills with practical Snowflake knowledge. Learn cloud data warehousing, SQL, ETL/ELT, data pipelines, and Snowflake tools."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Build job-ready Snowflake and cloud data engineering skills to help you transition into data-focused roles. Gain hands-on experience through industry-relevant projects."
+   },
+   {
+    "title": "Anyone Ready to Learn Snowflake",
+    "text": "Explore Snowflake through practical exercises, projects, and real-world data scenarios. Develop skills you can apply across cloud data warehousing, analytics, and data engineering."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "Snowflake Training in Perungudi Curriculum",
+  "sub": "Build job-ready Snowflake skills across cloud data warehousing, data modeling, Snowpipe, Streams, Tasks, and performance optimization. Learn through hands-on projects and build real-world data solutions for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 01 · FOUNDATION & CORE ARCHITECTURE",
+    "modules": [
+     {
+      "no": "01",
+      "title": "Introduction to Snowflake & Cloud Data Warehousing",
+      "summary": "Understand the foundational architecture of Snowflake, its separation of storage and compute.",
+      "topics": [
+       "Cloud Data Warehouse vs. Traditional On-Premise Systems",
+       "Snowflake Architecture: Storage, Compute, and Cloud Services layers",
+       "Snowflake Editions, Pricing, and Cost Optimization Strategies",
+       "Setting up Snowflake Accounts, Roles, and User Management",
+       "Introduction to Snowsight UI and Worksheet Navigation",
+       "Database, Schema, and Table creation (Managed vs. External)"
+      ],
+      "level": "Beginner",
+      "build": "Deploy a fully configured Snowflake environment with custom RBAC roles and a cost-monitoring dashboard."
+     },
+     {
+      "no": "02",
+      "title": "Data Ingestion & Loading Strategies",
+      "summary": "Master the techniques for efficiently loading structured and semi-structured data into Snowflake from various cloud sources.",
+      "topics": [
+       "Internal and External Stages (AWS S3, Azure Blob, GCS)",
+       "File Formats: CSV, JSON, Parquet, and Avro configuration",
+       "Bulk Data Loading using the COPY INTO command",
+       "Continuous Data Ingestion with Snowpipe (Auto-ingest and REST API)",
+       "Handling Data Loading Errors, Rejection, and Validation",
+       "Data Unloading and Exporting to External Cloud Storage"
+      ],
+      "level": "Beginner to Intermediate",
+      "build": "Build an automated, serverless Snowpipe pipeline continuously loading real-time JSON logs from AWS S3."
+     },
+     {
+      "no": "03",
+      "title": "Advanced SQL & Data Transformation",
+      "summary": "Elevate your SQL skills to handle complex data transformations, leveraging Snowflake’s unique time-travel.",
+      "topics": [
+       "Advanced SQL: CTEs, Window Functions, and Pivoting",
+       "Semi-structured Data Querying using FLATTEN and LATERAL joins",
+       "Time Travel: Querying historical data and understanding retention periods",
+       "Zero-Copy Cloning for efficient testing and development environments",
+       "Data Recovery using UNDROP and Time Travel restoration",
+       "Performance Tuning: Query Profile analysis and micro-partition clustering keys"
+      ],
+      "level": "Intermediate",
+      "build": "Develop an analytical query processing nested JSON, utilizing window functions, and implementing a zero-copy clone."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 02 · ADVANCED DATA ENGINEERING & AUTOMATION",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Snowpark & Programmatic Data Processing",
+      "summary": "Transition from SQL to code-based data engineering using Snowpark, enabling Python developers to process data directly inside Snowflake.",
+      "topics": [
+       "Introduction to Snowpark: Architecture and Local Testing",
+       "Snowpark Python DataFrames: Transformations and Actions",
+       "Creating and Deploying User-Defined Functions (UDFs) in Python",
+       "Building Stored Procedures for complex business logic",
+       "Integrating third-party Python libraries (e.g., Pandas, Scikit-learn) via Anaconda",
+       "Optimizing Snowpark workloads for performance and cost"
+      ],
+      "level": "Intermediate to Advanced",
+      "build": "Build a Snowpark Python app performing advanced feature engineering with Pandas and writing to Snowflake."
+     },
+     {
+      "no": "05",
+      "title": "Modern Data Pipelines with Streams & Dynamic Tables",
+      "summary": "Learn to build robust, automated, and declarative data pipelines using Snowflake’s native orchestration tools.",
+      "topics": [
+       "Change Data Capture (CDC) using Snowflake Streams",
+       "Automating workflows with Snowflake Tasks and Cron schedules",
+       "Introduction to Dynamic Tables for declarative data transformations",
+       "Configuring refresh modes and target lag in Dynamic Tables",
+       "Building multi-step ELT pipelines combining Streams, Tasks, and Dynamic Tables",
+       "Monitoring pipeline execution and handling task failures"
+      ],
+      "level": "Intermediate",
+      "build": "Design an automated ELT pipeline using Streams and Dynamic Tables for incremental data refresh."
+     },
+     {
+      "no": "06",
+      "title": "Open Data Lakehouse with Apache Iceberg",
+      "summary": "Bridge the gap between data lakes and data warehouses by leveraging Snowflake’s native support for Apache Iceberg.",
+      "topics": [
+       "Introduction to Apache Iceberg and the Open Table Format",
+       "Creating and managing Iceberg Tables in Snowflake",
+       "Integrating Snowflake with external Iceberg catalogs (e.g., Polaris, AWS Glue)",
+       "Schema evolution and ACID transactions in Iceberg",
+       "Querying externally managed Iceberg tables via Dynamic Tables",
+       "Governance and security for open lakehouse architectures"
+      ],
+      "level": "Advanced",
+      "build": "Construct an open lakehouse where Snowflake seamlessly queries externally managed Apache Iceberg tables."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 03 · AI, ML & MODERN DATA STACK INTEGRATION",
+    "modules": [
+     {
+      "no": "07",
+      "title": "Streamlit in Snowflake (Data Apps)",
+      "summary": "Build and deploy interactive, data-driven web applications directly within Snowflake.",
+      "topics": [
+       "Introduction to Streamlit and its native integration within Snowflake",
+       "Building interactive UI components (charts, sliders, filters)",
+       "Connecting Streamlit apps to Snowflake data securely",
+       "Deploying and sharing Streamlit apps with role-based access control",
+       "Best practices for performance and resource management in Streamlit",
+       "Embedding AI-powered insights into Streamlit dashboards"
+      ],
+      "level": "Intermediate",
+      "build": "Deploy an interactive Sales Analytics Dashboard using Streamlit in Snowflake for real-time data visualization."
+     },
+     {
+      "no": "08",
+      "title": "Snowflake Cortex & AI Engineering",
+      "summary": "Harness the power of generative AI and machine learning directly within Snowflake using Cortex AI functions.",
+      "topics": [
+       "Overview of Snowflake Cortex and Managed Machine Learning",
+       "Using Cortex AI functions (e.g., COMPLETE, TRANSLATE, SUMMARIZE)",
+       "Performing sentiment analysis and entity extraction on text data",
+       "Introduction to Vector Search and Cortex Search for RAG applications",
+       "Integrating Cortex AI functions into Dynamic Tables for incremental refresh",
+       "Security, privacy, and data governance when using AI models"
+      ],
+      "level": "Advanced",
+      "build": "Build an AI-powered customer feedback analyzer using Cortex AI for real-time sentiment analysis."
+     },
+     {
+      "no": "09",
+      "title": "DBT (data build tool) Integration with Snowflake",
+      "summary": "Master the industry-standard tool for analytics engineering, learning how to orchestrate, and test.",
+      "topics": [
+       "Introduction to dbt (Core and Cloud) and the ELT paradigm",
+       "Setting up dbt projects and connecting to Snowflake",
+       "Building modular data models using Jinja templating and macros",
+       "Implementing incremental models and snapshots for historical tracking",
+       "Writing dbt tests (schema and data tests) for data quality assurance",
+       "Generating and publishing dbt documentation and lineage graphs"
+      ],
+      "level": "Intermediate to Advanced",
+      "build": "Migrate a legacy SQL pipeline into a modular, tested, and documented dbt project."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 04 · REAL-WORLD DEPLOYMENT, GOVERNANCE & CAPSTONE",
+    "modules": [
+     {
+      "no": "10",
+      "title": "Data Sharing, Marketplace & Clean Rooms",
+      "summary": "Explore Snowflake’s unique capabilities for secure, real-time data collaboration across organizations without copying.",
+      "topics": [
+       "Fundamentals of Secure Data Sharing (Provider and Consumer roles)",
+       "Creating and managing Data Shares and Reader Accounts",
+       "Discovering and consuming datasets from the Snowflake Data Marketplace",
+       "Introduction to Snowflake Data Clean Rooms for privacy-safe collaboration",
+       "Monetizing data products and building external data applications",
+       "Best practices for cross-cloud and cross-region data sharing"
+      ],
+      "level": "Intermediate",
+      "build": "Set up a secure data sharing environment where a Provider shares live, governed datasets."
+     },
+     {
+      "no": "11",
+      "title": "Security, Governance & CI/CD for Snowflake",
+      "summary": "Implement enterprise-grade security, compliance, and automated deployment practices to manage Snowflake environments at scale.",
+      "topics": [
+       "Role-Based Access Control (RBAC) and the principle of least privilege",
+       "Dynamic Data Masking and Row-Level Security (RLS)",
+       "Network policies, IP allowlisting, and VPC PrivateLink",
+       "Introduction to Infrastructure as Code (IaC) for Snowflake using Terraform",
+       "Setting up CI/CD pipelines for Snowflake using GitHub Actions",
+       "Using SnowCD for network troubleshooting"
+      ],
+      "level": "Advanced",
+      "build": "Automate Snowflake environment deployment using Terraform integrated into a GitHub Actions CI/CD pipeline."
+     },
+     {
+      "no": "12",
+      "title": "Capstone Project & Career Readiness",
+      "summary": "Synthesize all learned skills into a comprehensive, end-to-end industry project while preparing for the job market.",
+      "topics": [
+       "Capstone Project Planning: Architecture design and requirement gathering",
+       "End-to-end implementation: Ingestion, Snowpark transformation, dbt modeling, and Streamlit visualization",
+       "Code review, performance optimization, and best practices enforcement",
+       "Resume building: Highlighting Snowflake projects and keywords for ATS systems",
+       "Mock technical interviews: SQL, Snowpark, and architecture scenarios",
+       "Portfolio presentation: Publishing the project on GitHub and writing a technical blog post"
+      ],
+      "level": "Advanced",
+      "build": "Deliver a production-ready End-to-End AI Data Platform featuring Snowpark, dbt, Cortex AI, and Streamlit."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our Snowflake Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "Snowflake",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" fill=\"#29B5E8\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 3.459c0 .646-.418 1.18-1.141 1.18-.723 0-1.142-.534-1.142-1.18 0-.647.419-1.18 1.142-1.18.723 0 1.141.533 1.141 1.18zm-.228 0c0-.533-.38-.951-.913-.951s-.913.38-.913.95c0 .533.38.952.913.952.57 0 .913-.419.913-.951zm-1.37-.533h.495c.266 0 .456.152.456.38 0 .153-.076.229-.19.305l.19.266v.038h-.266l-.19-.266h-.229v.266h-.266zm.495.228h-.229v.267h.229c.114 0 .152-.038.152-.114.038-.077-.038-.153-.152-.153zM7.602 12.4c.038-.151.076-.304.076-.456 0-.114-.038-.228-.038-.342-.114-.343-.304-.647-.646-.838l-4.87-2.777c-.685-.38-1.56-.152-1.94.533-.381.685-.153 1.56.532 1.94l2.701 1.56-2.701 1.56c-.685.38-.913 1.256-.533 1.94.38.685 1.256.914 1.94.533l4.832-2.777c.343-.267.571-.533.647-.876zm1.332 2.626c-.266-.038-.57.038-.837.19l-4.832 2.777c-.685.38-.913 1.256-.532 1.94.38.686 1.255.914 1.94.533l2.701-1.56v3.12c0 .8.647 1.408 1.446 1.408.799 0 1.407-.647 1.407-1.408v-5.592c0-.761-.57-1.37-1.293-1.408zm4.946-6.088c.266.038.57-.038.837-.19l4.832-2.777c.685-.38.913-1.256.532-1.94-.38-.686-1.255-.914-1.94-.533l-2.701 1.56V1.975c0-.799-.647-1.408-1.446-1.408-.799 0-1.446.609-1.446 1.408V7.53c0 .76.609 1.37 1.332 1.407zM3.265 5.97l4.832 2.777c.266.152.533.19.837.19.723-.038 1.331-.684 1.331-1.407V1.975c0-.799-.646-1.408-1.407-1.408-.799 0-1.446.647-1.446 1.408v3.12l-2.701-1.56c-.685-.38-1.56-.152-1.94.533-.419.646-.19 1.521.494 1.902zm9.093 6.011a.412.412 0 00-.114-.266l-.57-.571a.346.346 0 00-.267-.114.412.412 0 00-.266.114l-.571.57a.411.411 0 00-.114.267c0 .076.038.19.114.267l.57.57a.345.345 0 00.267.114c.076 0 .19-.038.266-.114l.571-.57a.412.412 0 00.114-.267zm1.598.533L11.94 14.53c-.039.038-.153.114-.229.114h-.608a.411.411 0 01-.267-.114L8.82 12.514a.408.408 0 01-.076-.229v-.608c0-.076.038-.19.114-.267l2.016-2.016a.41.41 0 01.267-.114h.608a.41.41 0 01.267.114l2.016 2.016a.347.347 0 01.114.267v.608c-.076.077-.114.19-.19.229zm5.593 5.44l-4.832-2.777c-.266-.152-.57-.19-.837-.152-.723.038-1.332.684-1.332 1.408v5.554c0 .8.647 1.408 1.408 1.408.799 0 1.446-.647 1.446-1.408v-3.12l2.7 1.56c.686.38 1.561.152 1.941-.533.419-.646.19-1.521-.494-1.94zm2.549-7.533l-2.701 1.56 2.7 1.56c.686.38.914 1.256.533 1.94-.38.685-1.255.913-1.94.533l-4.832-2.778a1.644 1.644 0 01-.647-.798c-.037-.153-.076-.305-.076-.457 0-.114.039-.228.039-.342.114-.343.342-.647.646-.837l4.832-2.778c.685-.38 1.56-.152 1.94.533.457.609.19 1.484-.494 1.864\"></path></svg>"
+   },
+   {
+    "name": "Snowpark Python",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><linearGradient id=\"python-original-a-t1\" gradientUnits=\"userSpaceOnUse\" x1=\"70.252\" y1=\"1237.476\" x2=\"170.659\" y2=\"1151.089\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#5A9FD4\"></stop><stop offset=\"1\" stop-color=\"#306998\"></stop></linearGradient><linearGradient id=\"python-original-b-t1\" gradientUnits=\"userSpaceOnUse\" x1=\"209.474\" y1=\"1098.811\" x2=\"173.62\" y2=\"1149.537\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#FFD43B\"></stop><stop offset=\"1\" stop-color=\"#FFE873\"></stop></linearGradient><path fill=\"url(#python-original-a-t1)\" d=\"M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z\" transform=\"translate(0 10.26)\"></path><path fill=\"url(#python-original-b-t1)\" d=\"M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z\" transform=\"translate(0 10.26)\"></path><radialGradient id=\"python-original-c-t1\" cx=\"1825.678\" cy=\"444.45\" r=\"26.743\" gradientTransform=\"matrix(0 -.24 -1.055 0 532.979 557.576)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#B8B8B8\" stop-opacity=\".498\"></stop><stop offset=\"1\" stop-color=\"#7F7F7F\" stop-opacity=\"0\"></stop></radialGradient><path opacity=\".444\" fill=\"url(#python-original-c-t1)\" d=\"M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z\"></path></svg>"
+   },
+   {
+    "name": "Google Cloud Storage",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#ea4535\" d=\"M80.6 40.3h.4l-.2-.2 14-14v-.3c-11.8-10.4-28.1-14-43.2-9.5C36.5 20.8 24.9 32.8 20.7 48c.2-.1.5-.2.8-.2 5.2-3.4 11.4-5.4 17.9-5.4 2.2 0 4.3.2 6.4.6.1-.1.2-.1.3-.1 9-9.9 24.2-11.1 34.6-2.6h-.1z\"></path><path fill=\"#557ebf\" d=\"M108.1 47.8c-2.3-8.5-7.1-16.2-13.8-22.1L80 39.9c6 4.9 9.5 12.3 9.3 20v2.5c16.9 0 16.9 25.2 0 25.2H63.9v20h-.1l.1.2h25.4c14.6.1 27.5-9.3 31.8-23.1 4.3-13.8-1-28.8-13-36.9z\"></path><path fill=\"#36a852\" d=\"M39 107.9h26.3V87.7H39c-1.9 0-3.7-.4-5.4-1.1l-15.2 14.6v.2c6 4.3 13.2 6.6 20.7 6.6z\"></path><path fill=\"#f9bc15\" d=\"M40.2 41.9c-14.9.1-28.1 9.3-32.9 22.8-4.8 13.6 0 28.5 11.8 37.3l15.6-14.9c-8.6-3.7-10.6-14.5-4-20.8 6.6-6.4 17.8-4.4 21.7 3.8L68 55.2C61.4 46.9 51.1 42 40.2 42.1z\"></path></svg>"
+   },
+   {
+    "name": "Azure Data Lake Storage",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"azure-original-a-t2\" x1=\"60.919\" y1=\"9.602\" x2=\"18.667\" y2=\"134.423\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#114A8B\"></stop><stop offset=\"1\" stop-color=\"#0669BC\"></stop></linearGradient><linearGradient id=\"azure-original-b-t2\" x1=\"74.117\" y1=\"67.772\" x2=\"64.344\" y2=\"71.076\" gradientUnits=\"userSpaceOnUse\"><stop stop-opacity=\".3\"></stop><stop offset=\".071\" stop-opacity=\".2\"></stop><stop offset=\".321\" stop-opacity=\".1\"></stop><stop offset=\".623\" stop-opacity=\".05\"></stop><stop offset=\"1\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"azure-original-c-t2\" x1=\"68.742\" y1=\"5.961\" x2=\"115.122\" y2=\"129.525\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#3CCBF4\"></stop><stop offset=\"1\" stop-color=\"#2892DF\"></stop></linearGradient></defs><path d=\"M46.09.002h40.685L44.541 125.137a6.485 6.485 0 01-6.146 4.413H6.733a6.482 6.482 0 01-5.262-2.699 6.474 6.474 0 01-.876-5.848L39.944 4.414A6.488 6.488 0 0146.09 0z\" fill=\"url(#azure-original-a-t2)\" transform=\"translate(.587 4.468) scale(.91904)\"></path><path d=\"M97.28 81.607H37.987a2.743 2.743 0 00-1.874 4.751l38.1 35.562a5.991 5.991 0 004.087 1.61h33.574z\" fill=\"#0078d4\"></path><path d=\"M46.09.002A6.434 6.434 0 0039.93 4.5L.644 120.897a6.469 6.469 0 006.106 8.653h32.48a6.942 6.942 0 005.328-4.531l7.834-23.089 27.985 26.101a6.618 6.618 0 004.165 1.519h36.396l-15.963-45.616-46.533.011L86.922.002z\" fill=\"url(#azure-original-b-t2)\" transform=\"translate(.587 4.468) scale(.91904)\"></path><path d=\"M98.055 4.408A6.476 6.476 0 0091.917.002H46.575a6.478 6.478 0 016.137 4.406l39.35 116.594a6.476 6.476 0 01-6.137 8.55h45.344a6.48 6.48 0 006.136-8.55z\" fill=\"url(#azure-original-c-t2)\" transform=\"translate(.587 4.468) scale(.91904)\"></path></svg>"
+   },
+   {
+    "name": "Apache Airflow",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"m2.5441 127 60.809-62.332a1.124 1.124 0 0 0 0.1359-1.4368c-3.6977-5.1625-10.521-6.0578-13.05-9.5268-7.4903-10.275-9.3909-16.092-12.61-15.731a0.98374 0.98374 0 0 0-0.58464 0.3085l-21.966 22.518c-12.638 12.944-14.454 41.475-14.782 65.367a1.1908 1.1908 0 0 0 2.0473 0.83273z\" fill=\"#017cee\"></path>\n<path d=\"m126.99 125.46-62.332-60.813a1.124 1.124 0 0 0-1.4389-0.1359c-5.1625 3.6998-6.0578 10.521-9.5268 13.05-10.275 7.4903-16.092 9.3909-15.731 12.61a0.98374 0.98374 0 0 0 0.3085 0.58248l22.518 21.966c12.944 12.638 41.475 14.454 65.367 14.782a1.1908 1.1908 0 0 0 0.83489-2.0408z\" fill=\"#00ad46\"></path>\n<path d=\"m60.792 112.72c-7.076-6.9035-10.355-20.559 3.2058-48.719-22.046 9.8525-29.771 22.803-25.972 26.511z\" fill=\"#04d659\"></path>\n<path d=\"m125.45 1.0113-60.807 62.332a1.1218 1.1218 0 0 0-0.1359 1.4368c3.6998 5.1625 10.519 6.0578 13.05 9.5268 7.4903 10.275 9.393 16.092 12.61 15.731a0.97943 0.97943 0 0 0 0.58464-0.3085l21.966-22.518c12.638-12.944 14.454-41.475 14.782-65.367a1.193 1.193 0 0 0-2.0495-0.83273z\" fill=\"#00c7d4\"></path>\n<path d=\"m112.73 67.211c-6.9035 7.076-20.559 10.355-48.721-3.2058 9.8525 22.046 22.803 29.771 26.511 25.972z\" fill=\"#11e1ee\"></path>\n<path d=\"m1.0017 2.5495 62.332 60.807a1.124 1.124 0 0 0 1.4368 0.1359c5.1625-3.6998 6.0578-10.521 9.5268-13.05 10.275-7.4903 16.092-9.3909 15.731-12.61a0.99022 0.99022 0 0 0-0.3085-0.58463l-22.518-21.966c-12.944-12.638-41.475-14.454-65.367-14.782a1.1908 1.1908 0 0 0-0.83273 2.0495z\" fill=\"#e43921\"></path>\n<path d=\"m67.212 15.284c7.076 6.9035 10.355 20.559-3.2058 48.721 22.046-9.8525 29.771-22.805 25.972-26.511z\" fill=\"#ff7557\"></path>\n<path d=\"m15.279 60.8c6.9035-7.076 20.559-10.355 48.721 3.2058-9.8525-22.046-22.803-29.771-26.511-25.972z\" fill=\"#0cb6ff\"></path>\n<circle cx=\"64.009\" cy=\"63.995\" r=\"2.7182\" fill=\"#4a4848\"></circle>\n</svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with Snowflake Training in Perungudi",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "Banking Transaction Processing",
+    "text": "In banking, speed and security are non-negotiable. You built an automated pipeline that only processes new or changed transactions, rather than reloading massive tables every day. To keep things secure, You set up data masking so the analytics team can spot trends without ever seeing raw credit card numbers. This approach kept us strictly PCI-compliant while speeding up daily processing by 40%."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Real-Time Retail Warehouse",
+    "text": "Retail data is chaotic sales pour in from websites, apps, and physical stores all at once. You reorganized the data architecture so complex queries run in seconds, not minutes. Beyond just making it fast, You wrote the SQL logic to calculate Customer Lifetime Value (CLV) and track inventory turnover, giving the business a clear view of who their best shoppers are and what products are actually moving."
+   },
+   {
+    "tag": "Project 3",
+    "title": "Healthcare Analytics & Reporting",
+    "text": "Handling patient data means privacy isn't just a feature; it's the law. You designed a system where doctors only see the specific patient records they need, while IT and analysts are completely locked out of sensitive details. On the analytics side, You built automated tracking for 30-day readmission rates, helping hospitals identify where patient care can be improved while staying strictly HIPAA-compliant."
+   },
+   {
+    "tag": "Project 4",
+    "title": "Logistics & Supply Chain Analytics",
+    "text": "Supply chains generate incredibly messy dataGPS pings, vendor updates, and ERP logs all coming in as nested JSON. You wrote the code to flatten and unify this messy data into clean, readable tables. You also utilized 'Time Travel' to look back at historical shipping records to calculate our On-Time delivery rates, giving the logistics team a clear view of exactly where bottlenecks were happening."
+   },
+   {
+    "tag": "Project 5",
+    "title": "Financial Data Warehouse",
+    "text": "Month-end financial closes are notoriously stressful because data rarely matches up. You built a single, centralized source of truth that unifies the general ledger with revenue streams. More importantly, You added automated quality checks that flag discrepancies before the finance team even looks at the data, turning a chaotic, manual audit process into a smooth, automated one."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "",
+  "title": "",
+  "sub": "",
+  "items": []
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "Snowflake Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "Snowflake",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "Snowflake Training Placement Assistance",
+  "sub": "Snowflake Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "Skills You’ll Gain from Snowflake Training in Perungudi",
+  "title": "By the end, you can do this",
+  "items": [
+   "Build strong expertise in Snowflake architecture, features, and cloud data warehousing.",
+   "Master SQL for data transformation, analysis, and data management in Snowflake.",
+   "Design scalable and high-performance cloud data warehouse solutions.",
+   "Build practical ETL/ELT pipelines for loading and transforming data.",
+   "Work with Snowflake tables, views, stages, streams, tasks, and other key features.",
+   "Integrate Snowflake with cloud storage and other enterprise data sources.",
+   "Optimize queries, warehouse performance, and data processing efficiency.",
+   "Implement data security using roles, permissions, and access controls.",
+   "Build real-world Snowflake projects based on practical data engineering scenarios.",
+   "Develop job-ready skills for Snowflake Developer, Data Engineer, and Cloud Data Engineer roles."
+  ]
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "Snowflake Developer",
+    "text": "Develop data warehouse solutions, SQL transformations, ETL/ELT workflows, and Snowflake-based applications for business data needs."
+   },
+   {
+    "title": "Cloud Data Engineer",
+    "text": "Design and maintain cloud-based data pipelines, integrate data sources, and build scalable analytics platforms using Snowflake and cloud services."
+   },
+   {
+    "title": "Analytics Engineer",
+    "text": "Transform raw data into clean, reliable datasets using Snowflake, SQL, dbt, and modern data modeling practices for analytics teams."
+   },
+   {
+    "title": "Senior Data Engineer",
+    "text": "Design enterprise data platforms, optimize Snowflake workloads, manage complex pipelines, and guide data engineering solutions."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "Snowflake Developer",
+     "₹5–8 LPA",
+     "₹8–15 LPA",
+     "₹15–25+ LPA"
+    ],
+    [
+     "Cloud Data Engineer",
+     "₹5–9 LPA",
+     "₹9–18 LPA",
+     "₹18–30+ LPA"
+    ],
+    [
+     "Analytics Engineer",
+     "₹6–10 LPA",
+     "₹10–20 LPA",
+     "₹20–32+ LPA"
+    ],
+    [
+     "Senior Data Engineer",
+     "₹10–16 LPA",
+     "₹16–28 LPA",
+     "₹28–40+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "",
+  "title": "",
+  "sub": ""
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "",
+  "title": "",
+  "sub": "",
+  "items": []
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the Snowflake Course in Perungudi",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for Snowflake Training in Perungudi?",
+    "a": "<p>Intellea offers practical, industry-focused Snowflake training with hands-on learning and real-world projects right here in Perungudi. You will build job-ready cloud data engineering skills with our dedicated placement support to ensure your career success.</p>"
+   },
+   {
+    "q": "How much does the Snowflake course cost?",
+    "a": "<p>The Snowflake course fee depends on your selected training mode, batch, and program structure. Please contact our course advisor directly for the latest fee details, transparent pricing, and any available early-bird offers.</p>"
+   },
+   {
+    "q": "Who will train me in Snowflake, and how are the trainers selected?",
+    "a": "<p>Our Snowflake trainers are carefully selected based on their deep technical expertise, real-world industry experience, and proven teaching ability. They focus on explaining complex concepts clearly while providing practical, hands-on guidance throughout your learning journey.</p>"
+   },
+   {
+    "q": "What are the training modes available for the Snowflake Training course?",
+    "a": "<p>Intellea offers flexible training options to suit your schedule, including interactive live online classes and offline classroom sessions at our Perungudi, Chennai center. You can contact our course advisor to check the currently available batch schedules.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the Snowflake Training course?",
+    "a": "<p>The course includes practical, industry-grade projects like Banking Transaction Processing, Real-Time Retail Warehousing, Healthcare Analytics, and Financial Data Warehousing. These hands-on projects help you develop real-world skills and strengthen your professional GitHub portfolio.</p>"
+   },
+   {
+    "q": "What is the duration of the Snowflake Training course?",
+    "a": "<p>The Snowflake course duration depends on your selected batch schedule and training format (weekday or weekend). Contact our course advisor for the current course duration and upcoming batch start dates tailored to your availability.</p>"
+   },
+   {
+    "q": "What if I miss a Snowflake training session?",
+    "a": "<p>If you miss a training session, don't worry. You can easily catch up using available learning support like high-quality session recordings and detailed course materials. You can also contact our training team for personalized guidance on any missed topics.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance after completing the Snowflake course?",
+    "a": "<p>Yes, Intellea provides dedicated placement assistance to eligible learners as per the program terms. This comprehensive support includes professional resume preparation, interview guidance, technical mock interviews, and direct job placement assistance.</p>"
+   },
+   {
+    "q": "Is the Snowflake certification worth it?",
+    "a": "<p>Yes, the Intellea course completion certificate is highly valuable as it validates your practical knowledge of the Snowflake platform. When combined with your hands-on project experience, it significantly strengthens your professional profile and accelerates your career growth.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor for Snowflake course?",
+    "a": "<p>You can easily contact our Intellea course advisor by calling or WhatsApping <a href=\"tel:+917448848481\">+91 7448848481</a> for course details, fees, and enrollment guidance. You can also share your queries directly via email at <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a> for a prompt response.</p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-perungudi",
+   "digital-marketing-training-in-perungudi",
+   "generative-ai-training-in-perungudi"
+  ],
+  "all": "See all 19 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

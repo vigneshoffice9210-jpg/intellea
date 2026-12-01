@@ -1,0 +1,637 @@
+{
+ "slug": "servicenow-training-course-in-perungudi",
+ "title": "ServiceNow Training in Perungudi",
+ "h1": "ServiceNow <em>Training</em> in Perungudi",
+ "points": [
+  "Leading Servicenow Training Institute <b>Delivering Industry-Ready Skills.</b>",
+  "Curriculum Covering Admin, Developer, and Advanced Modules.",
+  "<b>Placement Assistance</b> Including Recruiter Tie‑Ups and Job Support.",
+  "Projects Based on <b>Real Enterprise Challenges in ITSM</b> And Automation."
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{theme}}/assets/intellea-work-learn-brochure.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "ServiceNow training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "ServiceNow",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" enable-background=\"new 0 0 132.5 20\" version=\"1.1\" viewBox=\"0 0 130.3 19.25\" xml:space=\"preserve\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><desc>A cloud computing and enterprise software provider based in Santa Clara, California, United States</desc><g clip-rule=\"evenodd\" fill-rule=\"evenodd\"><g fill=\"#293e40\">\n<path d=\"m31.7 5.862c-1.4 0-2.6 0.5-3.6 1.3v-1.1h-3.4v12.9h3.5v-8.2c0.5-0.7 1.7-1.6 3.2-1.6 0.5 0 1 0.1 1.4 0.2v-3.3c-0.4-0.1-0.8-0.2-1.1-0.2\"></path>\n<path d=\"m1.6 14.96c0.9 0.8 2.3 1.3 3.5 1.3 0.9 0 1.7-0.5 1.7-1.1 0-2-6.3-1.3-6.3-5.4 0-2.5 2.4-4 4.9-4 1.7 0 3.5 0.6 4.4 1.3l-1.6 2.5c-0.7-0.4-1.5-0.9-2.5-0.9s-1.7 0.4-1.7 1.1c0 1.7 6.3 1 6.3 5.5 0 2.5-2.4 4-5.1 4-1.8 0-3.7-0.6-5.2-1.7z\"></path>\n<path d=\"m23.2 12.36c0-3.6-2.5-6.6-6.1-6.6-3.8 0-6.3 3.2-6.3 6.7 0 4.1 2.9 6.7 6.7 6.7 2 0 4-0.8 5.3-2.3l-2-2c-0.6 0.7-1.8 1.5-3.2 1.5-1.8 0-3.3-1.3-3.5-3.1h8.9c0.2-0.2 0.2-0.5 0.2-0.9zm-8.8-1.5c0.2-1.2 1.4-2.3 2.8-2.3s2.4 1.1 2.6 2.3z\"></path>\n<polygon transform=\"translate(-.3 -.5379)\" points=\"48.3 6.6 42.4 19.5 40 19.5 34.1 6.6 37.6 6.6 41.2 14.5 44.7 6.6\"></polygon>\n<path d=\"m50.9-0.03788c1.3 0 2.3 1 2.3 2.2 0 1.3-1 2.2-2.3 2.2s-2.2-1-2.2-2.2c0-1.3 0.9-2.2 2.2-2.2\"></path>\n<rect x=\"49.2\" y=\"6.062\" width=\"3.5\" height=\"12.9\"></rect>\n<path d=\"m66.9 16.26c-1.5 2-3.4 2.9-5.8 2.9-4 0-6.9-3-6.9-6.7 0-3.8 3-6.7 6.9-6.7 2.3 0 4.2 1.1 5.4 2.6l-2.3 2.1c-0.7-0.9-1.7-1.5-2.9-1.5-2 0-3.5 1.6-3.5 3.5 0 2 1.4 3.5 3.5 3.5 1.4 0 2.5-0.8 3.1-1.7z\"></path>\n<path d=\"m79.4 16.86c-1.3 1.5-3.3 2.3-5.3 2.3-3.8 0-6.7-2.6-6.7-6.7 0-3.6 2.4-6.7 6.3-6.7 3.5 0 6.1 3 6.1 6.6 0 0.4 0 0.7-0.1 1h-9c0.2 1.8 1.7 3.1 3.5 3.1 1.4 0 2.6-0.8 3.2-1.5zm-3.2-6c-0.1-1.1-1.1-2.3-2.6-2.3-1.4 0-2.6 1.1-2.8 2.3z\"></path>\n<path d=\"m81.1 18.96v-12.9h3.3v1.1c1-0.8 2.2-1.3 3.6-1.3 1.8 0 3.4 0.8 4.5 2.1 0.8 1 1.4 2.3 1.4 4.5v6.6h-3.5v-6.9c0-1.3-0.3-2-0.8-2.4-0.5-0.5-1.1-0.8-2-0.8-1.4 0-2.6 0.9-3.2 1.6v8.4h-3.3z\"></path>\n</g><path d=\"m102.8 5.762c-4.2 0-7.5 3.3-7.5 7.5 0 2.2 0.9 4.2 2.3 5.6 0.5 0.5 1.4 0.5 2 0.1 0.8-0.7 2-1.1 3.2-1.1 1.3 0 2.3 0.4 3.2 1.1 0.6 0.5 1.4 0.4 2-0.2 1.4-1.4 2.3-3.3 2.3-5.5-0.1-4.1-3.4-7.5-7.5-7.5m-0.1 11.4c-2.3 0-3.8-1.7-3.8-3.8s1.5-3.8 3.8-3.8 3.8 1.7 3.8 3.8-1.5 3.8-3.8 3.8\" fill=\"#81b5a1\"></path>\n<polygon transform=\"translate(-.3 -.5379)\" points=\"109.7 6.6 113.1 6.6 115.9 14 118.7 6.6 121.6 6.6 124.3 14 127.1 6.6 130.6 6.6 125.5 19.5 122.9 19.5 120.1 12.2 117.4 19.5 114.8 19.5\" fill=\"#293e40\"></polygon>\n</g></svg>"
+  },
+  {
+   "name": "JavaScript",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#F0DB4F\" d=\"M1.408 1.408h125.184v125.185H1.408z\"></path><path fill=\"#323330\" d=\"M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z\"></path></svg>"
+  },
+  {
+   "name": "Postman",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#f37036\" d=\"M113.117 26.066C92.168-1.062 53.191-6.07 26.062 14.883c-27.125 20.953-32.128 59.93-11.175 87.055 20.957 27.124 59.937 32.124 87.058 11.167 27.114-20.953 32.118-59.918 11.172-87.039Zm0 0\"></path>\n    <path fill=\"#fff\" d=\"M91.078 24.164a10.038 10.038 0 0 0-5.781 2.426 10.028 10.028 0 0 0-1.54 13.465 10.028 10.028 0 0 0 13.276 2.715h.002v.001l.156.155a10.63 10.63 0 0 0 1.965-1.45A10.341 10.341 0 0 0 99 27.107v-.002l-8.844 8.789-.156-.155 8.844-8.793a10.038 10.038 0 0 0-7.766-2.78zM79.434 38.551c-4.24-.007-11.163 4.799-28.067 21.703l.084.086c-.092-.032-.185-.035-.185-.035l-6.364 6.308a1.035 1.035 0 0 0 .93 1.762l10.914-2.328a.307.307 0 0 0 .092-.17l.242.25-3.72 3.69h-.18l-22.086 22.26 7.086 6.824a1.254 1.254 0 0 0 1.476.149 1.327 1.327 0 0 0 .645-1.356l-1.035-4.5a.534.534 0 0 1 0-.62 117.285 117.285 0 0 0 26.738-17.583l-4.535-4.537.086-.014-2.69-2.689.172-.174.182.186-.094.091 7.137 7.293v-.003c13.68-12.954 23.39-23.367 20.865-30.375a3.83 3.83 0 0 0-1.107-2.208v.004a3.778 3.778 0 0 0-.483-.306c-.083-.088-.156-.178-.244-.264l-.066.066a3.778 3.778 0 0 0-.582-.29l.289-.292c-1.796-1.6-3.28-2.924-5.5-2.93zM30.94 92.21l-5.171 5.172v.004a1.03 1.03 0 0 0-.457 1.125 1.035 1.035 0 0 0 .921.789l12.672.875-7.965-7.965z\"></path>\n    <path fill=\"#f37036\" d=\"M91.95 23.31a11.047 11.047 0 0 0-7.759 3.17 10.988 10.988 0 0 0-2.39 11.641c-4.741-2.03-11.155 1.51-31.106 21.457a.932.932 0 0 0-.037.094 1.242 1.242 0 0 0-.119.062l-6.309 6.364a1.97 1.97 0 0 0-.363 2.324 2.012 2.012 0 0 0 1.707.984l.313-.203 8.424-1.797-4.03 4.067a.873.873 0 0 0-.054.166l-19.75 19.799a.798.798 0 0 0-.192.238l-5.086 5.09a1.967 1.967 0 0 0-.414 2.043 1.995 1.995 0 0 0 1.656 1.265l12.618.88a1.01 1.01 0 0 0 .52-.415.886.886 0 0 0 0-1.035l-.026-.025a2.243 2.243 0 0 0 .705-.58 2.237 2.237 0 0 0 .406-1.876l-.984-4.187a126.725 126.725 0 0 0 26.334-16.861 1.091 1.091 0 0 0 .248.103c.254-.019.492-.128.672-.308 13.55-12.83 21.515-21.622 21.515-28.602a8.03 8.03 0 0 0-.431-2.85 10.957 10.957 0 0 0 3.845.83l-.015.004a11.219 11.219 0 0 0 5.183-1.45.775.775 0 0 0 .004.001.835.835 0 0 0 .617-.055 9.398 9.398 0 0 0 2.07-1.652 10.873 10.873 0 0 0 3.258-7.758 10.873 10.873 0 0 0-3.257-7.758.93.93 0 0 0-.118-.091 11.045 11.045 0 0 0-7.656-3.078zm-.087 1.772a9.27 9.27 0 0 1 5.586 1.914l-8.068 8.117a.84.84 0 0 0-.076.098.83.83 0 0 0-.239.55.832.832 0 0 0 .313.65h.002l6.1 6.1a9.044 9.044 0 0 1-10.028-1.913c-2.586-2.6-3.336-6.504-1.953-9.891 1.383-3.39 4.68-5.605 8.363-5.625zm7.12 3.432a8.87 8.87 0 0 1 2.033 5.674 9.15 9.15 0 0 1-2.688 6.464 9.989 9.989 0 0 1-1.098.895L92.307 36.7l-.963-.963.265-.265 7.373-6.96zm-.366 4.193a.777.777 0 0 0-.55.031.731.731 0 0 0-.36.426.73.73 0 0 0 .05.559 2.226 2.226 0 0 1-.257 2.328.64.64 0 0 0-.195.488c.004.184.07.36.195.492a.58.58 0 0 0 .414 0 .68.68 0 0 0 .672-.207 3.573 3.573 0 0 0 .465-3.777v.004a.777.777 0 0 0-.434-.344zM79.34 39.43a5.584 5.584 0 0 1 3.31 1.226 4.756 4.756 0 0 0-2.681 1.34L57.162 64.701l-4.476-4.476c11.828-11.772 19.06-17.921 23.556-19.936a5.584 5.584 0 0 1 3.098-.86zm3.965 2.96a2.895 2.895 0 0 1 2.043.844 2.786 2.786 0 0 1 .879 2.121 2.869 2.869 0 0 1-.985 2.07l-24.25 21.106-2.617-2.617 22.887-22.68a2.895 2.895 0 0 1 2.043-.843zm2.994 6.698c-1.69 6.702-10.647 15.783-19.987 24.607l-3.777-3.773L86.3 49.088zM51.367 61.547l.274.27 3.513 3.513-9.63 2.06 5.843-5.843zm5.793 5.84.004.004 1.168 1.195a1.086 1.086 0 0 0 .018.084l.078.012.248.254.82.84-5.385.66 3.05-3.05zm3.867 4.076 3.578 3.576A126.992 126.992 0 0 1 38.75 91.695a1.44 1.44 0 0 0-.777 1.653l1.035 4.5a.31.31 0 0 1 0 .363.31.31 0 0 1-.414 0l-6.102-6.152L51.3 72.975l9.728-1.512zm-29.933 21.94.869.814 4.492 4.492-10.016-.648 4.655-4.659z\"></path>\n</svg>"
+  },
+  {
+   "name": "GitHub",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#F34F29\" d=\"M124.737 58.378L69.621 3.264c-3.172-3.174-8.32-3.174-11.497 0L46.68 14.71l14.518 14.518c3.375-1.139 7.243-.375 9.932 2.314 2.703 2.706 3.461 6.607 2.294 9.993l13.992 13.993c3.385-1.167 7.292-.413 9.994 2.295 3.78 3.777 3.78 9.9 0 13.679a9.673 9.673 0 01-13.683 0 9.677 9.677 0 01-2.105-10.521L68.574 47.933l-.002 34.341a9.708 9.708 0 012.559 1.828c3.778 3.777 3.778 9.898 0 13.683-3.779 3.777-9.904 3.777-13.679 0-3.778-3.784-3.778-9.905 0-13.683a9.65 9.65 0 013.167-2.11V47.333a9.581 9.581 0 01-3.167-2.111c-2.862-2.86-3.551-7.06-2.083-10.576L41.056 20.333 3.264 58.123a8.133 8.133 0 000 11.5l55.117 55.114c3.174 3.174 8.32 3.174 11.499 0l54.858-54.858a8.135 8.135 0 00-.001-11.501z\"></path></svg>"
+  },
+  {
+   "name": "Vs Code",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><mask id=\"a-t2\" width=\"128\" height=\"128\" x=\"0\" y=\"0\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:alpha\"><path fill=\"#fff\" fill-rule=\"evenodd\" d=\"M90.767 127.126a7.968 7.968 0 0 0 6.35-.244l26.353-12.681a8 8 0 0 0 4.53-7.209V21.009a8 8 0 0 0-4.53-7.21L97.117 1.12a7.97 7.97 0 0 0-9.093 1.548l-50.45 46.026L15.6 32.013a5.328 5.328 0 0 0-6.807.302l-7.048 6.411a5.335 5.335 0 0 0-.006 7.888L20.796 64 1.74 81.387a5.336 5.336 0 0 0 .006 7.887l7.048 6.411a5.327 5.327 0 0 0 6.807.303l21.974-16.68 50.45 46.025a7.96 7.96 0 0 0 2.743 1.793Zm5.252-92.183L57.74 64l38.28 29.058V34.943Z\" clip-rule=\"evenodd\"></path></mask><g mask=\"url(#a-t2)\"><path fill=\"#0065A9\" d=\"M123.471 13.82 97.097 1.12A7.973 7.973 0 0 0 88 2.668L1.662 81.387a5.333 5.333 0 0 0 .006 7.887l7.052 6.411a5.333 5.333 0 0 0 6.811.303l103.971-78.875c3.488-2.646 8.498-.158 8.498 4.22v-.306a8.001 8.001 0 0 0-4.529-7.208Z\"></path><g filter=\"url(#b-t2)\"><path fill=\"#007ACC\" d=\"m123.471 114.181-26.374 12.698A7.973 7.973 0 0 1 88 125.333L1.662 46.613a5.333 5.333 0 0 1 .006-7.887l7.052-6.411a5.333 5.333 0 0 1 6.811-.303l103.971 78.874c3.488 2.647 8.498.159 8.498-4.219v.306a8.001 8.001 0 0 1-4.529 7.208Z\"></path></g><g filter=\"url(#c-t2)\"><path fill=\"#1F9CF0\" d=\"M97.098 126.882A7.977 7.977 0 0 1 88 125.333c2.952 2.952 8 .861 8-3.314V5.98c0-4.175-5.048-6.266-8-3.313a7.977 7.977 0 0 1 9.098-1.549L123.467 13.8A8 8 0 0 1 128 21.01v85.982a8 8 0 0 1-4.533 7.21l-26.369 12.681Z\"></path></g><path fill=\"url(#d-t2)\" fill-rule=\"evenodd\" d=\"M90.69 127.126a7.968 7.968 0 0 0 6.349-.244l26.353-12.681a8 8 0 0 0 4.53-7.21V21.009a8 8 0 0 0-4.53-7.21L97.039 1.12a7.97 7.97 0 0 0-9.093 1.548l-50.45 46.026-21.974-16.68a5.328 5.328 0 0 0-6.807.302l-7.048 6.411a5.336 5.336 0 0 0-.006 7.888L20.718 64 1.662 81.386a5.335 5.335 0 0 0 .006 7.888l7.048 6.411a5.328 5.328 0 0 0 6.807.303l21.975-16.681 50.45 46.026a7.959 7.959 0 0 0 2.742 1.793Zm5.252-92.184L57.662 64l38.28 29.057V34.943Z\" clip-rule=\"evenodd\" opacity=\"0.25\" style=\"mix-blend-mode:overlay\"></path></g><defs><filter id=\"b-t2\" width=\"144.744\" height=\"113.408\" x=\"-8.41115\" y=\"22.5944\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"></feFlood><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"></feColorMatrix><feOffset></feOffset><feGaussianBlur stdDeviation=\"4.16667\"></feGaussianBlur><feColorMatrix values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0\"></feColorMatrix><feBlend in2=\"BackgroundImageFix\" mode=\"overlay\" result=\"effect1_dropShadow_1_36\"></feBlend><feBlend in=\"SourceGraphic\" in2=\"effect1_dropShadow_1_36\" result=\"shape\"></feBlend></filter><filter id=\"c-t2\" width=\"56.6667\" height=\"144.007\" x=\"79.6667\" y=\"-8.0035\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"></feFlood><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"></feColorMatrix><feOffset></feOffset><feGaussianBlur stdDeviation=\"4.16667\"></feGaussianBlur><feColorMatrix values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0\"></feColorMatrix><feBlend in2=\"BackgroundImageFix\" mode=\"overlay\" result=\"effect1_dropShadow_1_36\"></feBlend><feBlend in=\"SourceGraphic\" in2=\"effect1_dropShadow_1_36\" result=\"shape\"></feBlend></filter><linearGradient id=\"d-t2\" x1=\"63.9222\" x2=\"63.9222\" y1=\"0.329902\" y2=\"127.67\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient></defs></svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20ServiceNow%20Training%20in%20Perungudi%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the ServiceNow Course in Perungudi",
+  "sub": "",
+  "paras": [
+   "Our ServiceNow Course in Perungudi designed for students, freshers, working professionals, and beginners who want to build practical ServiceNow skills. Starting with the basics, you’ll learn IT service management, incident handling, workflow automation, service catalogs, and application development. Through hands-on exercises and real-world projects, you’ll gain experience with platform configuration, CMDB, integrations, and reporting. Trainers provide guidance and doubt-clearing support throughout the course. You’ll also work on practical assignments and projects to strengthen your skills. Career preparation includes resume building and interview practice, helping you prepare for ServiceNow-related job opportunities."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "ServiceNow training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start with the basics of ServiceNow and learn how the platform works, from IT service management to workflow automation, step by step."
+   },
+   {
+    "title": "Level Up as a Developer",
+    "text": "Build on your existing technical skills by learning ServiceNow scripting, application development, integrations, and automated workflows."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Develop practical ServiceNow skills that can help you move from software, IT support, or other technology roles into ServiceNow administration and development."
+   },
+   {
+    "title": "Anyone Ready to Learn ServiceNow",
+    "text": "Work on hands-on projects and learn how to configure applications, manage IT services, automate business processes, and build solutions for real-world environments."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "ServiceNow Training in Perungudi Curriculum",
+  "sub": "Build job-ready ServiceNow skills across ITSM, platform admin, application development, workflow automation, CMDB, and AI-powered workflows. Learn through hands-on projects and build working applications for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 01 · FOUNDATION & ITSM CORE",
+    "modules": [
+     {
+      "no": "01",
+      "title": "ServiceNow Platform Fundamentals & Navigation",
+      "summary": "Master the core architecture, user interface, and basic configurations of the Now Platform.",
+      "topics": [
+       "Understanding the Now Platform architecture and cloud infrastructure",
+       "Navigating the user interface, lists, forms, and basic UI policies",
+       "Managing users, groups, roles, and basic access control rules",
+       "Configuring system properties, email notifications, and scheduled jobs",
+       "Working with the Configuration Management Database (CMDB) basics",
+       "Importing and exporting data using transform maps and import sets"
+      ],
+      "level": "Beginner",
+      "build": "Build a custom user onboarding dashboard tracking new employee setup tasks and configurations."
+     },
+     {
+      "no": "02",
+      "title": "IT Service Management (ITSM) Core Processes",
+      "summary": "Configure and manage essential ITIL processes including incidents, problems, changes, and service requests.",
+      "topics": [
+       "Configuring Incident Management and automated ticket routing",
+       "Setting up Problem Management for root cause analysis and known errors",
+       "Managing Change Management workflows and risk assessment",
+       "Handling Service Requests using catalog items and record producers",
+       "Configuring SLAs, BRAs, and operational level agreements (OLAs)",
+       "Utilizing Knowledge Management for article creation and lifecycle"
+      ],
+      "level": "Beginner",
+      "build": "Automate an end-to-end IT hardware request process with approval flows and incident creation."
+     },
+     {
+      "no": "03",
+      "title": "Employee Experience & Service Portal Design",
+      "summary": "Create intuitive, user-friendly interfaces for employees and customers using modern portal design techniques.",
+      "topics": [
+       "Understanding Service Portal architecture, widgets, and pages",
+       "Configuring the Employee Center for unified HR and IT requests",
+       "Designing responsive widgets using HTML, CSS, and AngularJS",
+       "Implementing virtual agents and chatbots for basic support",
+       "Configuring knowledge base search and contextual article suggestions",
+       "Managing portal themes, branding, and user access profiles"
+      ],
+      "level": "Intermediate",
+      "build": "Design a unified Employee Service Center portal with role-based IT and HR widgets."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 02 · AUTOMATION, INTEGRATION & APP DEVELOPMENT",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Process Automation with Flow Designer",
+      "summary": "Automate complex business processes without heavy code by mastering Flow Designer workflows.",
+      "topics": [
+       "Creating basic and advanced flows, actions, and subflows",
+       "Configuring triggers, conditions, and parallel processing logic",
+       "Using data pills and scripting within flow actions",
+       "Managing flow execution logs and troubleshooting errors",
+       "Implementing approval processes and task generation",
+       "Migrating legacy business rules and script includes to flows"
+      ],
+      "level": "Intermediate",
+      "build": "Build an automated employee offboarding flow revoking access, collecting assets, and notifying managers."
+     },
+     {
+      "no": "05",
+      "title": "Enterprise Integrations using Integration Hub",
+      "summary": "Connect ServiceNow with third-party enterprise applications using secure, scalable, and reusable integrations.",
+      "topics": [
+       "Understanding Integration Hub spokes and custom spoke creation",
+       "Configuring REST, SOAP, and GraphQL integration patterns",
+       "Managing connection aliases, credentials, and MID servers",
+       "Handling pagination, error handling, and retry mechanisms",
+       "Using Flow Designer to trigger and manage integration flows",
+       "Monitoring integration performance and troubleshooting failures"
+      ],
+      "level": "Advanced",
+      "build": "Build a custom spoke syncing employee data bi-directionally between ServiceNow and external HRIS."
+     },
+     {
+      "no": "06",
+      "title": "Custom App Development with App Engine Studio",
+      "summary": "Build custom, low-code/no-code applications that solve unique departmental challenges efficiently.",
+      "topics": [
+       "Navigating App Engine Studio and understanding app workspaces",
+       "Designing data models, tables, and relationships for custom apps",
+       "Building mobile and web experiences using UI Builder",
+       "Configuring role-based access and app navigation menus",
+       "Using AI-powered app templates and guided app creation",
+       "Managing app versioning, publishing, and deployment"
+      ],
+      "level": "Advanced",
+      "build": "Develop a custom Fleet Management application tracking vehicles, maintenance, and driver assignments."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 03 · ADVANCED WORKFLOWS & AI INNOVATION",
+    "modules": [
+     {
+      "no": "07",
+      "title": "IT Operations Management (ITOM) & Discovery",
+      "summary": "Automatically discover IT assets, map dependencies, and ensure infrastructure health and visibility.",
+      "topics": [
+       "Configuring Discovery schedules, credentials, and patterns",
+       "Managing the CMDB and ensuring data health and reconciliation",
+       "Setting up Service Mapping for business service topologies",
+       "Configuring Event Management and alert correlation rules",
+       "Implementing Health Scan and operational dashboards",
+       "Integrating ITOM with cloud providers (AWS, Azure, GCP)"
+      ],
+      "level": "Advanced",
+      "build": "Map a critical business service, discovering its underlying servers, databases, and network components."
+     },
+     {
+      "no": "08",
+      "title": "HR & Customer Service Delivery (HRSD/CSM)",
+      "summary": "Handle confidential data and manage external customer lifecycles with specialized HR and CSM workflows.",
+      "topics": [
+       "Configuring HR Centers, cases, and confidential data policies",
+       "Managing employee lifecycle events and onboarding/offboarding",
+       "Setting up Customer Service Management (CSM) workspaces",
+       "Configuring B2C and B2B service portals for external customers",
+       "Implementing predictive intelligence for case routing",
+       "Using Playbooks to guide agents through complex resolution steps"
+      ],
+      "level": "Intermediate",
+      "build": "Build an automated, secure employee relations case workflow with restricted access and approvals."
+     },
+     {
+      "no": "09",
+      "title": "Generative AI & Now Assist Implementation",
+      "summary": "Configure and deploy Now Assist to enhance productivity for agents and developers using Generative AI.",
+      "topics": [
+       "Understanding Now Assist capabilities and use cases",
+       "Configuring Now Assist for ITSM and HRSD workspaces",
+       "Setting up generative AI controllers and data privacy controls",
+       "Using AI to summarize records, generate resolution notes, and create knowledge",
+       "Implementing predictive intelligence and machine learning solutions",
+       "Managing AI adoption, user feedback, and continuous improvement"
+      ],
+      "level": "Advanced",
+      "build": "Deploy Now Assist for IT Service Desk to auto-summarize incidents and suggest knowledge."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 04 · ANALYTICS, GOVERNANCE & REAL-WORLD DEPLOYMENT",
+    "modules": [
+     {
+      "no": "10",
+      "title": "Performance Analytics & Reporting",
+      "summary": "Extract actionable insights from platform data by building interactive dashboards and performance analytics.",
+      "topics": [
+       "Creating basic reports, list views, and interactive dashboards",
+       "Understanding Performance Analytics (PA) indicators and data collections",
+       "Configuring breakdowns, scores, and time series analysis",
+       "Building executive dashboards with automated data snapshots",
+       "Setting up data exclusions and aggregate data security",
+       "Scheduling reports and distributing them via email"
+      ],
+      "level": "Intermediate",
+      "build": "Build an executive IT health and SLA dashboard showing breaches, workload, and trends."
+     },
+     {
+      "no": "11",
+      "title": "Security, Instance Release & Governance",
+      "summary": "Keep the instance secure, stable, and up-to-date through advanced governance and upgrade processes.",
+      "topics": [
+       "Implementing advanced Access Control Lists (ACLs) and data policies",
+       "Configuring Multi-Factor Authentication (MFA) and SSO",
+       "Managing instance scans, technical debt, and upgrade readiness",
+       "Executing platform upgrades and applying skipped records",
+       "Setting up update sets, CI/CD pipelines, and source control",
+       "Implementing domain separation for managed service providers"
+      ],
+      "level": "Advanced",
+      "build": "Secure an instance, fix technical debt, and configure an automated CI/CD upgrade pipeline."
+     },
+     {
+      "no": "12",
+      "title": "Real-World Capstone Project & Deployment",
+      "summary": "Act as a lead developer to deliver a complete, enterprise-grade solution to a mock corporate client.",
+      "topics": [
+       "Gathering business requirements and designing the solution architecture",
+       "Developing custom applications, flows, and integrations",
+       "Configuring user interfaces, portals, and AI features",
+       "Conducting system testing, user acceptance testing (UAT), and bug fixing",
+       "Creating technical documentation and user training materials",
+       "Deploying the solution and presenting it to stakeholders"
+      ],
+      "level": "Advanced",
+      "build": "Deliver a complete Smart Workplace enterprise solution integrating IT requests, facilities, and AI."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our ServiceNow Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "ServiceNow",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" enable-background=\"new 0 0 132.5 20\" version=\"1.1\" viewBox=\"0 0 130.3 19.25\" xml:space=\"preserve\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:cc=\"http://creativecommons.org/ns#\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\"><desc>A cloud computing and enterprise software provider based in Santa Clara, California, United States</desc><g clip-rule=\"evenodd\" fill-rule=\"evenodd\"><g fill=\"#293e40\">\n<path d=\"m31.7 5.862c-1.4 0-2.6 0.5-3.6 1.3v-1.1h-3.4v12.9h3.5v-8.2c0.5-0.7 1.7-1.6 3.2-1.6 0.5 0 1 0.1 1.4 0.2v-3.3c-0.4-0.1-0.8-0.2-1.1-0.2\"></path>\n<path d=\"m1.6 14.96c0.9 0.8 2.3 1.3 3.5 1.3 0.9 0 1.7-0.5 1.7-1.1 0-2-6.3-1.3-6.3-5.4 0-2.5 2.4-4 4.9-4 1.7 0 3.5 0.6 4.4 1.3l-1.6 2.5c-0.7-0.4-1.5-0.9-2.5-0.9s-1.7 0.4-1.7 1.1c0 1.7 6.3 1 6.3 5.5 0 2.5-2.4 4-5.1 4-1.8 0-3.7-0.6-5.2-1.7z\"></path>\n<path d=\"m23.2 12.36c0-3.6-2.5-6.6-6.1-6.6-3.8 0-6.3 3.2-6.3 6.7 0 4.1 2.9 6.7 6.7 6.7 2 0 4-0.8 5.3-2.3l-2-2c-0.6 0.7-1.8 1.5-3.2 1.5-1.8 0-3.3-1.3-3.5-3.1h8.9c0.2-0.2 0.2-0.5 0.2-0.9zm-8.8-1.5c0.2-1.2 1.4-2.3 2.8-2.3s2.4 1.1 2.6 2.3z\"></path>\n<polygon transform=\"translate(-.3 -.5379)\" points=\"48.3 6.6 42.4 19.5 40 19.5 34.1 6.6 37.6 6.6 41.2 14.5 44.7 6.6\"></polygon>\n<path d=\"m50.9-0.03788c1.3 0 2.3 1 2.3 2.2 0 1.3-1 2.2-2.3 2.2s-2.2-1-2.2-2.2c0-1.3 0.9-2.2 2.2-2.2\"></path>\n<rect x=\"49.2\" y=\"6.062\" width=\"3.5\" height=\"12.9\"></rect>\n<path d=\"m66.9 16.26c-1.5 2-3.4 2.9-5.8 2.9-4 0-6.9-3-6.9-6.7 0-3.8 3-6.7 6.9-6.7 2.3 0 4.2 1.1 5.4 2.6l-2.3 2.1c-0.7-0.9-1.7-1.5-2.9-1.5-2 0-3.5 1.6-3.5 3.5 0 2 1.4 3.5 3.5 3.5 1.4 0 2.5-0.8 3.1-1.7z\"></path>\n<path d=\"m79.4 16.86c-1.3 1.5-3.3 2.3-5.3 2.3-3.8 0-6.7-2.6-6.7-6.7 0-3.6 2.4-6.7 6.3-6.7 3.5 0 6.1 3 6.1 6.6 0 0.4 0 0.7-0.1 1h-9c0.2 1.8 1.7 3.1 3.5 3.1 1.4 0 2.6-0.8 3.2-1.5zm-3.2-6c-0.1-1.1-1.1-2.3-2.6-2.3-1.4 0-2.6 1.1-2.8 2.3z\"></path>\n<path d=\"m81.1 18.96v-12.9h3.3v1.1c1-0.8 2.2-1.3 3.6-1.3 1.8 0 3.4 0.8 4.5 2.1 0.8 1 1.4 2.3 1.4 4.5v6.6h-3.5v-6.9c0-1.3-0.3-2-0.8-2.4-0.5-0.5-1.1-0.8-2-0.8-1.4 0-2.6 0.9-3.2 1.6v8.4h-3.3z\"></path>\n</g><path d=\"m102.8 5.762c-4.2 0-7.5 3.3-7.5 7.5 0 2.2 0.9 4.2 2.3 5.6 0.5 0.5 1.4 0.5 2 0.1 0.8-0.7 2-1.1 3.2-1.1 1.3 0 2.3 0.4 3.2 1.1 0.6 0.5 1.4 0.4 2-0.2 1.4-1.4 2.3-3.3 2.3-5.5-0.1-4.1-3.4-7.5-7.5-7.5m-0.1 11.4c-2.3 0-3.8-1.7-3.8-3.8s1.5-3.8 3.8-3.8 3.8 1.7 3.8 3.8-1.5 3.8-3.8 3.8\" fill=\"#81b5a1\"></path>\n<polygon transform=\"translate(-.3 -.5379)\" points=\"109.7 6.6 113.1 6.6 115.9 14 118.7 6.6 121.6 6.6 124.3 14 127.1 6.6 130.6 6.6 125.5 19.5 122.9 19.5 120.1 12.2 117.4 19.5 114.8 19.5\" fill=\"#293e40\"></polygon>\n</g></svg>"
+   },
+   {
+    "name": "JavaScript",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#F0DB4F\" d=\"M1.408 1.408h125.184v125.185H1.408z\"></path><path fill=\"#323330\" d=\"M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z\"></path></svg>"
+   },
+   {
+    "name": "Postman",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 128 128\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#f37036\" d=\"M113.117 26.066C92.168-1.062 53.191-6.07 26.062 14.883c-27.125 20.953-32.128 59.93-11.175 87.055 20.957 27.124 59.937 32.124 87.058 11.167 27.114-20.953 32.118-59.918 11.172-87.039Zm0 0\"></path>\n    <path fill=\"#fff\" d=\"M91.078 24.164a10.038 10.038 0 0 0-5.781 2.426 10.028 10.028 0 0 0-1.54 13.465 10.028 10.028 0 0 0 13.276 2.715h.002v.001l.156.155a10.63 10.63 0 0 0 1.965-1.45A10.341 10.341 0 0 0 99 27.107v-.002l-8.844 8.789-.156-.155 8.844-8.793a10.038 10.038 0 0 0-7.766-2.78zM79.434 38.551c-4.24-.007-11.163 4.799-28.067 21.703l.084.086c-.092-.032-.185-.035-.185-.035l-6.364 6.308a1.035 1.035 0 0 0 .93 1.762l10.914-2.328a.307.307 0 0 0 .092-.17l.242.25-3.72 3.69h-.18l-22.086 22.26 7.086 6.824a1.254 1.254 0 0 0 1.476.149 1.327 1.327 0 0 0 .645-1.356l-1.035-4.5a.534.534 0 0 1 0-.62 117.285 117.285 0 0 0 26.738-17.583l-4.535-4.537.086-.014-2.69-2.689.172-.174.182.186-.094.091 7.137 7.293v-.003c13.68-12.954 23.39-23.367 20.865-30.375a3.83 3.83 0 0 0-1.107-2.208v.004a3.778 3.778 0 0 0-.483-.306c-.083-.088-.156-.178-.244-.264l-.066.066a3.778 3.778 0 0 0-.582-.29l.289-.292c-1.796-1.6-3.28-2.924-5.5-2.93zM30.94 92.21l-5.171 5.172v.004a1.03 1.03 0 0 0-.457 1.125 1.035 1.035 0 0 0 .921.789l12.672.875-7.965-7.965z\"></path>\n    <path fill=\"#f37036\" d=\"M91.95 23.31a11.047 11.047 0 0 0-7.759 3.17 10.988 10.988 0 0 0-2.39 11.641c-4.741-2.03-11.155 1.51-31.106 21.457a.932.932 0 0 0-.037.094 1.242 1.242 0 0 0-.119.062l-6.309 6.364a1.97 1.97 0 0 0-.363 2.324 2.012 2.012 0 0 0 1.707.984l.313-.203 8.424-1.797-4.03 4.067a.873.873 0 0 0-.054.166l-19.75 19.799a.798.798 0 0 0-.192.238l-5.086 5.09a1.967 1.967 0 0 0-.414 2.043 1.995 1.995 0 0 0 1.656 1.265l12.618.88a1.01 1.01 0 0 0 .52-.415.886.886 0 0 0 0-1.035l-.026-.025a2.243 2.243 0 0 0 .705-.58 2.237 2.237 0 0 0 .406-1.876l-.984-4.187a126.725 126.725 0 0 0 26.334-16.861 1.091 1.091 0 0 0 .248.103c.254-.019.492-.128.672-.308 13.55-12.83 21.515-21.622 21.515-28.602a8.03 8.03 0 0 0-.431-2.85 10.957 10.957 0 0 0 3.845.83l-.015.004a11.219 11.219 0 0 0 5.183-1.45.775.775 0 0 0 .004.001.835.835 0 0 0 .617-.055 9.398 9.398 0 0 0 2.07-1.652 10.873 10.873 0 0 0 3.258-7.758 10.873 10.873 0 0 0-3.257-7.758.93.93 0 0 0-.118-.091 11.045 11.045 0 0 0-7.656-3.078zm-.087 1.772a9.27 9.27 0 0 1 5.586 1.914l-8.068 8.117a.84.84 0 0 0-.076.098.83.83 0 0 0-.239.55.832.832 0 0 0 .313.65h.002l6.1 6.1a9.044 9.044 0 0 1-10.028-1.913c-2.586-2.6-3.336-6.504-1.953-9.891 1.383-3.39 4.68-5.605 8.363-5.625zm7.12 3.432a8.87 8.87 0 0 1 2.033 5.674 9.15 9.15 0 0 1-2.688 6.464 9.989 9.989 0 0 1-1.098.895L92.307 36.7l-.963-.963.265-.265 7.373-6.96zm-.366 4.193a.777.777 0 0 0-.55.031.731.731 0 0 0-.36.426.73.73 0 0 0 .05.559 2.226 2.226 0 0 1-.257 2.328.64.64 0 0 0-.195.488c.004.184.07.36.195.492a.58.58 0 0 0 .414 0 .68.68 0 0 0 .672-.207 3.573 3.573 0 0 0 .465-3.777v.004a.777.777 0 0 0-.434-.344zM79.34 39.43a5.584 5.584 0 0 1 3.31 1.226 4.756 4.756 0 0 0-2.681 1.34L57.162 64.701l-4.476-4.476c11.828-11.772 19.06-17.921 23.556-19.936a5.584 5.584 0 0 1 3.098-.86zm3.965 2.96a2.895 2.895 0 0 1 2.043.844 2.786 2.786 0 0 1 .879 2.121 2.869 2.869 0 0 1-.985 2.07l-24.25 21.106-2.617-2.617 22.887-22.68a2.895 2.895 0 0 1 2.043-.843zm2.994 6.698c-1.69 6.702-10.647 15.783-19.987 24.607l-3.777-3.773L86.3 49.088zM51.367 61.547l.274.27 3.513 3.513-9.63 2.06 5.843-5.843zm5.793 5.84.004.004 1.168 1.195a1.086 1.086 0 0 0 .018.084l.078.012.248.254.82.84-5.385.66 3.05-3.05zm3.867 4.076 3.578 3.576A126.992 126.992 0 0 1 38.75 91.695a1.44 1.44 0 0 0-.777 1.653l1.035 4.5a.31.31 0 0 1 0 .363.31.31 0 0 1-.414 0l-6.102-6.152L51.3 72.975l9.728-1.512zm-29.933 21.94.869.814 4.492 4.492-10.016-.648 4.655-4.659z\"></path>\n</svg>"
+   },
+   {
+    "name": "GitHub",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#F34F29\" d=\"M124.737 58.378L69.621 3.264c-3.172-3.174-8.32-3.174-11.497 0L46.68 14.71l14.518 14.518c3.375-1.139 7.243-.375 9.932 2.314 2.703 2.706 3.461 6.607 2.294 9.993l13.992 13.993c3.385-1.167 7.292-.413 9.994 2.295 3.78 3.777 3.78 9.9 0 13.679a9.673 9.673 0 01-13.683 0 9.677 9.677 0 01-2.105-10.521L68.574 47.933l-.002 34.341a9.708 9.708 0 012.559 1.828c3.778 3.777 3.778 9.898 0 13.683-3.779 3.777-9.904 3.777-13.679 0-3.778-3.784-3.778-9.905 0-13.683a9.65 9.65 0 013.167-2.11V47.333a9.581 9.581 0 01-3.167-2.111c-2.862-2.86-3.551-7.06-2.083-10.576L41.056 20.333 3.264 58.123a8.133 8.133 0 000 11.5l55.117 55.114c3.174 3.174 8.32 3.174 11.499 0l54.858-54.858a8.135 8.135 0 00-.001-11.501z\"></path></svg>"
+   },
+   {
+    "name": "Vs Code",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><mask id=\"a-t1\" width=\"128\" height=\"128\" x=\"0\" y=\"0\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:alpha\"><path fill=\"#fff\" fill-rule=\"evenodd\" d=\"M90.767 127.126a7.968 7.968 0 0 0 6.35-.244l26.353-12.681a8 8 0 0 0 4.53-7.209V21.009a8 8 0 0 0-4.53-7.21L97.117 1.12a7.97 7.97 0 0 0-9.093 1.548l-50.45 46.026L15.6 32.013a5.328 5.328 0 0 0-6.807.302l-7.048 6.411a5.335 5.335 0 0 0-.006 7.888L20.796 64 1.74 81.387a5.336 5.336 0 0 0 .006 7.887l7.048 6.411a5.327 5.327 0 0 0 6.807.303l21.974-16.68 50.45 46.025a7.96 7.96 0 0 0 2.743 1.793Zm5.252-92.183L57.74 64l38.28 29.058V34.943Z\" clip-rule=\"evenodd\"></path></mask><g mask=\"url(#a-t1)\"><path fill=\"#0065A9\" d=\"M123.471 13.82 97.097 1.12A7.973 7.973 0 0 0 88 2.668L1.662 81.387a5.333 5.333 0 0 0 .006 7.887l7.052 6.411a5.333 5.333 0 0 0 6.811.303l103.971-78.875c3.488-2.646 8.498-.158 8.498 4.22v-.306a8.001 8.001 0 0 0-4.529-7.208Z\"></path><g filter=\"url(#b-t1)\"><path fill=\"#007ACC\" d=\"m123.471 114.181-26.374 12.698A7.973 7.973 0 0 1 88 125.333L1.662 46.613a5.333 5.333 0 0 1 .006-7.887l7.052-6.411a5.333 5.333 0 0 1 6.811-.303l103.971 78.874c3.488 2.647 8.498.159 8.498-4.219v.306a8.001 8.001 0 0 1-4.529 7.208Z\"></path></g><g filter=\"url(#c-t1)\"><path fill=\"#1F9CF0\" d=\"M97.098 126.882A7.977 7.977 0 0 1 88 125.333c2.952 2.952 8 .861 8-3.314V5.98c0-4.175-5.048-6.266-8-3.313a7.977 7.977 0 0 1 9.098-1.549L123.467 13.8A8 8 0 0 1 128 21.01v85.982a8 8 0 0 1-4.533 7.21l-26.369 12.681Z\"></path></g><path fill=\"url(#d-t1)\" fill-rule=\"evenodd\" d=\"M90.69 127.126a7.968 7.968 0 0 0 6.349-.244l26.353-12.681a8 8 0 0 0 4.53-7.21V21.009a8 8 0 0 0-4.53-7.21L97.039 1.12a7.97 7.97 0 0 0-9.093 1.548l-50.45 46.026-21.974-16.68a5.328 5.328 0 0 0-6.807.302l-7.048 6.411a5.336 5.336 0 0 0-.006 7.888L20.718 64 1.662 81.386a5.335 5.335 0 0 0 .006 7.888l7.048 6.411a5.328 5.328 0 0 0 6.807.303l21.975-16.681 50.45 46.026a7.959 7.959 0 0 0 2.742 1.793Zm5.252-92.184L57.662 64l38.28 29.057V34.943Z\" clip-rule=\"evenodd\" opacity=\"0.25\" style=\"mix-blend-mode:overlay\"></path></g><defs><filter id=\"b-t1\" width=\"144.744\" height=\"113.408\" x=\"-8.41115\" y=\"22.5944\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"></feFlood><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"></feColorMatrix><feOffset></feOffset><feGaussianBlur stdDeviation=\"4.16667\"></feGaussianBlur><feColorMatrix values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0\"></feColorMatrix><feBlend in2=\"BackgroundImageFix\" mode=\"overlay\" result=\"effect1_dropShadow_1_36\"></feBlend><feBlend in=\"SourceGraphic\" in2=\"effect1_dropShadow_1_36\" result=\"shape\"></feBlend></filter><filter id=\"c-t1\" width=\"56.6667\" height=\"144.007\" x=\"79.6667\" y=\"-8.0035\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"></feFlood><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"></feColorMatrix><feOffset></feOffset><feGaussianBlur stdDeviation=\"4.16667\"></feGaussianBlur><feColorMatrix values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0\"></feColorMatrix><feBlend in2=\"BackgroundImageFix\" mode=\"overlay\" result=\"effect1_dropShadow_1_36\"></feBlend><feBlend in=\"SourceGraphic\" in2=\"effect1_dropShadow_1_36\" result=\"shape\"></feBlend></filter><linearGradient id=\"d-t1\" x1=\"63.9222\" x2=\"63.9222\" y1=\"0.329902\" y2=\"127.67\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient></defs></svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with ServiceNow Training in Perungudi",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "AI-Powered IT Incident Management System",
+    "text": "Build a smart ticketing system that automatically categorizes, prioritizes, and assigns IT incidents using AI-driven classification. Integrate intelligent recommendations to instantly suggest optimal resolutions to support agents, accelerating issue resolution."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Employee Self-Service Portal",
+    "text": "Design a user-friendly portal where employees can seamlessly request software, IT services, and hardware. Build automated ServiceNow workflows to handle manager approvals, send real-time notifications, and fulfill requests end-to-end without manual intervention, streamlining the entire service request lifecycle."
+   },
+   {
+    "tag": "Project 3",
+    "title": "IT Operations Monitoring & Alert Management",
+    "text": "Create a centralized monitoring solution to track infrastructure alerts and overall IT service health across the enterprise. Configure event management and service impact analysis to instantly identify the root cause of outages, enabling faster incident resolution and improved service reliability."
+   },
+   {
+    "tag": "Project 4",
+    "title": "CMDB & IT Asset Lifecycle Management",
+    "text": "Build a comprehensive Configuration Management Database (CMDB) to map all IT assets, configuration items, and their interdependencies. Track the complete lifecycle of every asset, manage ownership details, and generate actionable reports that provide the business with full IT visibility."
+   },
+   {
+    "tag": "Project 5",
+    "title": "AI-Driven IT Service Desk Virtual Agent",
+    "text": "Develop an intelligent chatbot that answers employee IT queries, resolves common issues, and logs new service requests autonomously. Connect it to the enterprise knowledge base and build conversational workflows to deliver instant, 24/7 automated IT support, reducing ticket volume."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "",
+  "title": "",
+  "sub": "",
+  "items": []
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "ServiceNow Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "ServiceNow",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "ServiceNow Training Placement Assistance",
+  "sub": "ServiceNow Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "Skills You’ll Gain from ServiceNow Training in Perungudi",
+  "title": "By the end, you can do this",
+  "items": [
+   "Understand the platform architecture, navigation, applications, and core service management concepts.",
+   "Manage IT service operations by handling incident, problem, change, and request management.",
+   "Automate business workflows by designing approval processes, notifications, and task assignments.",
+   "Configure service catalogs by creating catalog items, record producers, and employee request forms.",
+   "Develop custom applications using tables, forms, lists, business rules, and client scripts.",
+   "Manage CMDB and IT assets by maintaining configuration items, asset records, relationships, and lifecycle information.",
+   "Build reports and dashboards using interactive visualizations and performance indicators for data-driven decisions.",
+   "Implement integrations by connecting ServiceNow with external applications using REST APIs.",
+   "Explore AI and virtual agents to understand intelligent workflows, conversational support.",
+   "Build job-ready project skills by applying ServiceNow concepts to practical projects relevant to ITSM."
+  ]
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "ServiceNow Admin",
+    "text": "Configure and manage ServiceNow platforms, user access, ITSM processes, and service request based on organizational requirements workflows."
+   },
+   {
+    "title": "ServiceNow Developer",
+    "text": "Build custom applications, business rules, client scripts, automated workflows, and platform integrations using ServiceNow."
+   },
+   {
+    "title": "ServiceNow ITSM Consultant",
+    "text": "Implement incident, problem, change, and request management solutions to improve IT service delivery and business operations."
+   },
+   {
+    "title": "ServiceNow Implementation Specialist",
+    "text": "Configure ServiceNow modules, integrate enterprise systems, automate business processes, and deliver platform solutions based on requirements."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "ServiceNow Admin",
+     "₹3–6 LPA",
+     "₹6–10 LPA",
+     "₹10–18+ LPA"
+    ],
+    [
+     "ServiceNow Developer",
+     "₹4–8 LPA",
+     "₹8–15 LPA",
+     "₹15–25+ LPA"
+    ],
+    [
+     "ServiceNow ITSM Consultant",
+     "₹5–9 LPA",
+     "₹9–16 LPA",
+     "₹16–28+ LPA"
+    ],
+    [
+     "ServiceNow Implementation Specialist",
+     "₹5–10 LPA",
+     "₹10–18 LPA",
+     "₹18–30+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "",
+  "title": "",
+  "sub": ""
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "",
+  "title": "",
+  "sub": "",
+  "items": []
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the ServiceNow Course in Perungudi",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for ServiceNow Training in Perungudi?",
+    "a": "<p>We are provides industry-focused ServiceNow training with hands-on projects and expert mentorship. You will receive 100% placement support while learning directly from professionals who build real enterprise systems.</p>"
+   },
+   {
+    "q": "How much does the ServiceNow course cost?",
+    "a": "<p>The exact fee varies based on the specific course structure and available EMI payment options. You can get precise, updated pricing by booking a free counseling session with our course advisors.</p>"
+   },
+   {
+    "q": "Who will train me in ServiceNow, and how are trainers selected?",
+    "a": "<p>You will be trained by industry professionals who have real-world experience building and managing enterprise software systems. Our trainers are carefully selected based on their practical expertise and their proven ability to simplify complex concepts.</p>"
+   },
+   {
+    "q": "What are the training modes available for the ServiceNow course?",
+    "a": "<p>We offers flexible learning modes, including live online classes, in-person classroom training at our Perungudi center, and hybrid options. All modes provide the same expert trainers, LMS access, and comprehensive placement support.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the ServiceNow course?",
+    "a": "<p>Our course includes deployable projects modeled on actual enterprise workflow challenges that companies face daily. You will build a practical portfolio that clearly demonstrates your ability to configure, customize, and manage ServiceNow platforms.</p>"
+   },
+   {
+    "q": "What is the duration of the ServiceNow course?",
+    "a": "<p>Our program is designed as a comprehensive beginner-to-advanced track with flexible batch timings. Exact duration details are customized based on your learning pace and confirmed during your free counseling call.</p>"
+   },
+   {
+    "q": "What if I miss a ServiceNow training session?",
+    "a": "<p>If you miss a live class, you do not need to worry about falling behind in your coursework. Every session is recorded and uploaded to the Intellea LMS, allowing you to catch up and review the material at your own convenience.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance after completing the ServiceNow course?",
+    "a": "<p>Yes, Intellea provides 100% placement and internship support until you are successfully hired. This includes professional resume building, mock interviews, and direct referrals to our network of hiring partner companies.</p>"
+   },
+   {
+    "q": "Is the ServiceNow certification worth it?",
+    "a": "<p>Yes, the certification is highly valuable as it validates your practical, job-ready skills to potential employers. It also prepares you for global ServiceNow certifications, giving your resume a verified, competitive edge in the job market.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor?",
+    "a": "<p>Please contact our course advisor at <a href=\"tel:+917448848481\">+91 7448848481</a>, or you can share your queries through <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a>.</p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-perungudi",
+   "digital-marketing-training-in-perungudi",
+   "generative-ai-training-in-perungudi"
+  ],
+  "all": "See all 19 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

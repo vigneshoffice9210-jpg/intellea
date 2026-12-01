@@ -1,0 +1,807 @@
+{
+ "alumniRows": [
+  [
+   {
+    "src": "{{theme}}/assets/company-logos/google-cloud.svg",
+    "name": "Google Cloud"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/microsoft.svg",
+    "name": "Microsoft"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/logo-amazon.svg",
+    "name": "Amazon"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/ibm.svg",
+    "name": "IBM"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/oracle.svg",
+    "name": "Oracle"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/salesforce.svg",
+    "name": "Salesforce"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/infosys-technologies-logo.svg",
+    "name": "Infosys"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/wipro.svg",
+    "name": "Wipro"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/hcltech.svg",
+    "name": "HCLTech"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/cognizant.svg",
+    "name": "Cognizant"
+   }
+  ],
+  [
+   {
+    "src": "{{theme}}/assets/company-logos/capgemini.svg",
+    "name": "Capgemini"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/thoughtworks.svg",
+    "name": "Thoughtworks"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/hexaware-technologies.svg",
+    "name": "Hexaware"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/atos.svg",
+    "name": "Atos"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/fidelity%20investments.svg",
+    "name": "Fidelity"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/wells%20fargo.svg",
+    "name": "Wells Fargo"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/american%20express.svg",
+    "name": "American Express"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/binance.svg",
+    "name": "Binance"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/zoho.svg",
+    "name": "Zoho"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/google.svg",
+    "name": "Google"
+   }
+  ]
+ ],
+ "reviews": [
+  {
+   "name": "Bhargavan S",
+   "course": "",
+   "initials": "BS",
+   "text": "AI Engineering course program at Intellea is well designed and structured and industry-focused. Instead of only teaching theory they make sure students work on practical assignments and real-world use cases. The mentors are supportive and always ready to clear doubts. I’m happy with my learning experience and happy to recommend this to everyone"
+  },
+  {
+   "name": "Harish",
+   "course": "",
+   "initials": "H",
+   "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+  },
+  {
+   "name": "Oviiyaa Chandrasekar",
+   "course": "",
+   "initials": "OC",
+   "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+  },
+  {
+   "name": "Kanagapriya",
+   "course": "",
+   "initials": "K",
+   "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+  },
+  {
+   "name": "Harikrishnan K",
+   "course": "",
+   "initials": "HK",
+   "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+  },
+  {
+   "name": "Mehshan Khan",
+   "course": "",
+   "initials": "MK",
+   "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+  },
+  {
+   "name": "Lamia Luqman",
+   "course": "",
+   "initials": "LL",
+   "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+  },
+  {
+   "name": "Raeesa Thabassum",
+   "course": "",
+   "initials": "RT",
+   "text": "The AWS DevOps training at Intellea is highly practical. Every topic is explained with live demonstrations and hands-on exercises. The mentors have strong industry knowledge and share useful tips for interviews as well. I would definitely recommend this institute."
+  },
+  {
+   "name": "Abu Baker",
+   "course": "",
+   "initials": "AB",
+   "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+  }
+ ],
+ "videos": [
+  {
+   "yt": "X_uzk_T7PgE",
+   "name": "Intellea learner",
+   "line": "Why I chose Intellea for Data Engineering"
+  },
+  {
+   "yt": "ldqxx10pS4Q",
+   "name": "Sudesh Kumar",
+   "line": "From B.Tech IT graduate to Data Engineering"
+  },
+  {
+   "yt": "xBke4qbz1N0",
+   "name": "Hari",
+   "line": "From a career gap to practical learning"
+  },
+  {
+   "yt": "nPObV6MFeTI",
+   "name": "Rahim Basha",
+   "line": "From AI/ML student to internship"
+  },
+  {
+   "yt": "eaTXil6wDMw",
+   "name": "Muruga Vignesh",
+   "line": "From zero coding to an IT internship"
+  },
+  {
+   "yt": "7cey4aHE2W4",
+   "name": "Uma",
+   "line": "From BCA graduate to a Data Science & AI career"
+  },
+  {
+   "yt": "DFVLyD8c8uY",
+   "name": "Yasin Raj",
+   "line": "From AI learner to AI builder"
+  },
+  {
+   "yt": "vlA9z9nVNxg",
+   "name": "Johnson",
+   "line": "From aspiring IT professional to intern"
+  },
+  {
+   "yt": "V_sNJqTqUGU",
+   "name": "Fiona & Riona",
+   "line": "Twin sisters who chose Intellea for AI"
+  },
+  {
+   "yt": "37WkwMJpUqc",
+   "name": "Vijay",
+   "line": "From confused fresher to a 9 LPA placement"
+  },
+  {
+   "yt": "TDD65QczBCo",
+   "name": "Swetha",
+   "line": "From engineering graduate to IT professional"
+  },
+  {
+   "yt": "KCkaV2tKwmc",
+   "name": "Gunalesh",
+   "line": "From ECE graduate to IT professional"
+  },
+  {
+   "yt": "39pYo3k_UMU",
+   "name": "Mirthul",
+   "line": "Placed after the Data Analytics course"
+  },
+  {
+   "yt": "yjp-zeptgvQ",
+   "name": "Mahesh",
+   "line": "Placed at ₹5.5 LPA in Digital Marketing"
+  }
+ ],
+ "placed": [
+  {
+   "src": "{{theme}}/assets/home/placed-1.webp",
+   "alt": "Arjun Prakash, Software Engineer, placed at Cognizant (7 LPA)",
+   "name": "Arjun Prakash",
+   "role": "Software Engineer",
+   "company": "Cognizant",
+   "package": "7 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-2.webp",
+   "alt": "Vignesh Kumar S, Software Engineer, placed at Caterpillar (8.5 LPA)",
+   "name": "Vignesh Kumar S",
+   "role": "Software Engineer",
+   "company": "Caterpillar",
+   "package": "8.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-3.webp",
+   "alt": "Divya Bharathi, Data Scientist, placed at Zoho (9 LPA)",
+   "name": "Divya Bharathi",
+   "role": "Data Scientist",
+   "company": "Zoho",
+   "package": "9 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-5.webp",
+   "alt": "Arjun Nair, Software Engineer, placed at Caterpillar (8.5 LPA)",
+   "name": "Arjun Nair",
+   "role": "Software Engineer",
+   "company": "Caterpillar",
+   "package": "8.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-6.webp",
+   "alt": "Ayesha Fathima, ETL Tester, placed at Amazon (14 LPA)",
+   "name": "Ayesha Fathima",
+   "role": "ETL Tester",
+   "company": "Amazon",
+   "package": "14 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-7.webp",
+   "alt": "Rohit S, ETL Testing, placed at Tata Elxsi (26 LPA)",
+   "name": "Rohit S",
+   "role": "ETL Testing",
+   "company": "Tata Elxsi",
+   "package": "26 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-8.webp",
+   "alt": "Kavin Raj S, Software Engineer, placed at Caterpillar (8.5 LPA)",
+   "name": "Kavin Raj S",
+   "role": "Software Engineer",
+   "company": "Caterpillar",
+   "package": "8.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-9.webp",
+   "alt": "Harish Kumar R, ETL Testing, placed at Zoho (7.2 LPA)",
+   "name": "Harish Kumar R",
+   "role": "ETL Testing",
+   "company": "Zoho",
+   "package": "7.2 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-10.webp",
+   "alt": "Arjun Kumar, Data Scientist, placed at Altimetrik (24 LPA)",
+   "name": "Arjun Kumar",
+   "role": "Data Scientist",
+   "company": "Altimetrik",
+   "package": "24 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-11.webp",
+   "alt": "Arjun Karthik, Python Developer, placed at Zoho (6 LPA)",
+   "name": "Arjun Karthik",
+   "role": "Python Developer",
+   "company": "Zoho",
+   "package": "6 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-12.webp",
+   "alt": "Srinidhi R, Data Analyst, placed at TCS (36 LPA)",
+   "name": "Srinidhi R",
+   "role": "Data Analyst",
+   "company": "TCS",
+   "package": "36 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-13.webp",
+   "alt": "Vignesh S, Gen AI Engineer, placed at TCS (9 LPA)",
+   "name": "Vignesh S",
+   "role": "Gen AI Engineer",
+   "company": "TCS",
+   "package": "9 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-14.webp",
+   "alt": "Divya S, Software Engineer, placed at Tech Mahindra (10 LPA)",
+   "name": "Divya S",
+   "role": "Software Engineer",
+   "company": "Tech Mahindra",
+   "package": "10 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-15.webp",
+   "alt": "Rohith Kumar, Data Engineer, placed at Tech Mahindra (10 LPA)",
+   "name": "Rohith Kumar",
+   "role": "Data Engineer",
+   "company": "Tech Mahindra",
+   "package": "10 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-16.webp",
+   "alt": "Hari Prasath S, Software Engineer, placed at Zoho (7.0 LPA)",
+   "name": "Hari Prasath S",
+   "role": "Software Engineer",
+   "company": "Zoho",
+   "package": "7.0 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-17.webp",
+   "alt": "Arun Prakash R, Gen AI Engineer, placed at Siemens (12 LPA)",
+   "name": "Arun Prakash R",
+   "role": "Gen AI Engineer",
+   "company": "Siemens",
+   "package": "12 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-18.webp",
+   "alt": "Sanjay Venkatesh, Software Engineer, placed at HCLTech (6 LPA)",
+   "name": "Sanjay Venkatesh",
+   "role": "Software Engineer",
+   "company": "HCLTech",
+   "package": "6 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-19.webp",
+   "alt": "Nivetha Suresh, Software Engineer, placed at Wipro (6.5 LPA)",
+   "name": "Nivetha Suresh",
+   "role": "Software Engineer",
+   "company": "Wipro",
+   "package": "6.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-20.webp",
+   "alt": "Aravind Kumar, Software Engineer, placed at Chargebee (8 LPA)",
+   "name": "Aravind Kumar",
+   "role": "Software Engineer",
+   "company": "Chargebee",
+   "package": "8 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-21.webp",
+   "alt": "Rohan S, Gen AI Engineer, placed at Microsoft (22 LPA)",
+   "name": "Rohan S",
+   "role": "Gen AI Engineer",
+   "company": "Microsoft",
+   "package": "22 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-22.webp",
+   "alt": "Anuradha, Data Scientist, placed at Tech Mahindra (10 LPA)",
+   "name": "Anuradha",
+   "role": "Data Scientist",
+   "company": "Tech Mahindra",
+   "package": "10 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-23.webp",
+   "alt": "Arun Kumar, Digital Marketer, placed at Zoho (6 LPA)",
+   "name": "Arun Kumar",
+   "role": "Digital Marketer",
+   "company": "Zoho",
+   "package": "6 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-24.webp",
+   "alt": "Divya S, Digital Marketer, placed at Accenture (7 LPA)",
+   "name": "Divya S",
+   "role": "Digital Marketer",
+   "company": "Accenture",
+   "package": "7 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-25.webp",
+   "alt": "Harini M, Digital Marketer, placed at Siemens (9 LPA)",
+   "name": "Harini M",
+   "role": "Digital Marketer",
+   "company": "Siemens",
+   "package": "9 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-26.webp",
+   "alt": "Karthik Raj, Digital Marketer, placed at Oracle (8 LPA)",
+   "name": "Karthik Raj",
+   "role": "Digital Marketer",
+   "company": "Oracle",
+   "package": "8 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-27.webp",
+   "alt": "Nithya R, Digital Marketer, placed at Tech Mahindra (5.5 LPA)",
+   "name": "Nithya R",
+   "role": "Digital Marketer",
+   "company": "Tech Mahindra",
+   "package": "5.5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-28.webp",
+   "alt": "Priya Sharma, Digital Marketing Executive, placed at Infosys (5 LPA)",
+   "name": "Priya Sharma",
+   "role": "Digital Marketing Executive",
+   "company": "Infosys",
+   "package": "5 LPA"
+  },
+  {
+   "src": "{{theme}}/assets/home/placed-29.webp",
+   "alt": "Sanjay Kumar, Digital Marketer, placed at Caterpillar (6.5 LPA)",
+   "name": "Sanjay Kumar",
+   "role": "Digital Marketer",
+   "company": "Caterpillar",
+   "package": "6.5 LPA"
+  }
+ ],
+ "offers": [
+  {
+   "src": "{{theme}}/assets/home/offer-1.webp",
+   "title": "Offer letter in hand",
+   "place": "Intellea, Chennai"
+  },
+  {
+   "src": "{{theme}}/assets/home/offer-2.webp",
+   "title": "Offer letter in hand",
+   "place": "Intellea, Chennai"
+  },
+  {
+   "src": "{{theme}}/assets/home/offer-3.webp",
+   "title": "Offer letter in hand",
+   "place": "Intellea, Chennai"
+  },
+  {
+   "src": "{{theme}}/assets/home/offer-4.webp",
+   "title": "Offer letter in hand",
+   "place": "Intellea, Chennai"
+  },
+  {
+   "src": "{{theme}}/assets/home/offer-5.webp",
+   "title": "Offer letter in hand",
+   "place": "Intellea, Chennai"
+  },
+  {
+   "src": "{{theme}}/assets/home/offer-6.webp",
+   "title": "Certificate in hand",
+   "place": "Intellea, Chennai"
+  }
+ ],
+ "mentors": [
+  {
+   "photo": "{{uploads}}/2026/10/s-hemalatha-1-300x300.jpg",
+   "name": "Hemalatha S",
+   "role": "Industry Mentor",
+   "bio": "Industry expert and technical trainer specializing in AI, Python, SQL, and Data Analysis, with corporate training experience and a strong focus on practical, industry‑oriented learning through real‑time examples and projects.",
+   "tags": [
+    "Python",
+    "SQL",
+    "Data Analysis",
+    "AI/ML"
+   ]
+  },
+  {
+   "photo": "{{uploads}}/2026/10/manoj-d-300x300.jpg",
+   "name": "Manoj D",
+   "role": "Data Engineering Mentor",
+   "bio": "Passionate about Data Engineering and AI/ML, with hands‑on experience in Python, SQL, Data Analytics, and modern data technologies. Helps learners understand concepts through practical, industry‑oriented training.",
+   "tags": [
+    "Python",
+    "SQL",
+    "Data Engineering",
+    "AI/ML"
+   ]
+  },
+  {
+   "photo": "{{uploads}}/2026/10/mentor-new-300x300.jpg",
+   "name": "Faizal Ahmed",
+   "role": "Industry Mentor",
+   "bio": "Ex‑Fidelity industry expert and technical trainer specialising in Python, SQL and Azure data engineering with Data Factory, Databricks and PySpark. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+   "tags": [
+    "Python",
+    "SQL",
+    "Azure Data Factory",
+    "Azure Databricks"
+   ]
+  },
+  {
+   "photo": "{{uploads}}/2026/11/wmremove-transformed-300x280.webp",
+   "name": "Pooja",
+   "role": "Digital Marketing Mentor",
+   "bio": "Pooja is an industry expert and digital marketing mentor specializing in social media strategy, content marketing, and brand storytelling with Meta Business Suite, Canva, and HubSpot. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+   "tags": [
+    "Social Media",
+    "Content Marketing",
+    "Content Creation",
+    "SEO"
+   ]
+  },
+  {
+   "photo": "{{uploads}}/2026/06/dnaxiby3zy9eiabmqd5v-300x278.jpg",
+   "name": "Afreen",
+   "role": "Digital Marketing Mentor",
+   "bio": "Meet Afreen, a digital marketing expert specializing in SEO, Google Ads, and performance marketing. With deep proficiency in GA4, GSC, GTM, and Keyword Planner, she guides you through hands‑on, real‑world campaigns to build practical skills that actually work.",
+   "tags": [
+    "SEO",
+    "SMO",
+    "Social Media Marketing",
+    "Google & Meta Ads"
+   ]
+  }
+ ],
+ "dmLogos": [],
+ "placementLogoRows": [
+  [
+   {
+    "src": "{{theme}}/assets/company-logos/google-cloud.svg",
+    "name": "Google Cloud"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/microsoft.svg",
+    "name": "Microsoft"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/logo-amazon.svg",
+    "name": "Amazon"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/ibm.svg",
+    "name": "IBM"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/oracle.svg",
+    "name": "Oracle"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/salesforce.svg",
+    "name": "Salesforce"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/infosys-technologies-logo.svg",
+    "name": "Infosys"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/wipro.svg",
+    "name": "Wipro"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/hcltech.svg",
+    "name": "HCLTech"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/cognizant.svg",
+    "name": "Cognizant"
+   }
+  ],
+  [
+   {
+    "src": "{{theme}}/assets/company-logos/capgemini.svg",
+    "name": "Capgemini"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/thoughtworks.svg",
+    "name": "Thoughtworks"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/hexaware-technologies.svg",
+    "name": "Hexaware"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/atos.svg",
+    "name": "Atos"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/fidelity%20investments.svg",
+    "name": "Fidelity"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/wells%20fargo.svg",
+    "name": "Wells Fargo"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/american%20express.svg",
+    "name": "American Express"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/binance.svg",
+    "name": "Binance"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/zoho.svg",
+    "name": "Zoho"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/google.svg",
+    "name": "Google"
+   }
+  ],
+  [
+   {
+    "src": "{{theme}}/assets/company-logos/dm/zomato.svg",
+    "name": "Zomato"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/swiggy.svg",
+    "name": "Swiggy"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/meesho.png",
+    "name": "Meesho"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/nykaa.svg",
+    "name": "Nykaa"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/boat.svg",
+    "name": "boAt"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/policybazaar.svg",
+    "name": "Policybazaar"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/makemytrip.svg",
+    "name": "MakeMyTrip"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/yatra.svg",
+    "name": "Yatra"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/physics-wallah.svg",
+    "name": "Physics Wallah"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/unacademy.svg",
+    "name": "Unacademy"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/upgrad.png",
+    "name": "upGrad"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/simplilearn.png",
+    "name": "Simplilearn"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/great-learning.svg",
+    "name": "Great Learning"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/vedantu.png",
+    "name": "Vedantu"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/apna.svg",
+    "name": "apna"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/urban-company.svg",
+    "name": "Urban Company"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/nobroker.png",
+    "name": "NoBroker"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/livspace.svg",
+    "name": "Livspace"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/lenskart.svg",
+    "name": "Lenskart"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/firstcry.svg",
+    "name": "FirstCry"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/pepperfry.svg",
+    "name": "Pepperfry"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/country-delight.png",
+    "name": "Country Delight"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/zepto.svg",
+    "name": "Zepto"
+   }
+  ],
+  [
+   {
+    "src": "{{theme}}/assets/company-logos/dm/blinkit.svg",
+    "name": "Blinkit"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/bigbasket.svg",
+    "name": "bigbasket"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/tata-1mg.svg",
+    "name": "Tata 1mg"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/pharmeasy.png",
+    "name": "PharmEasy"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/ather.svg",
+    "name": "Ather"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/cars24.svg",
+    "name": "Cars24"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/cardekho.svg",
+    "name": "CarDekho"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/kreditbee.svg",
+    "name": "KreditBee"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/navi.svg",
+    "name": "Navi"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/razorpay.svg",
+    "name": "Razorpay"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/cashfree.svg",
+    "name": "Cashfree"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/freshworks.svg",
+    "name": "Freshworks"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/zoho.svg",
+    "name": "Zoho"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/cloudnine.svg",
+    "name": "Cloudnine"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/apollo.svg",
+    "name": "Apollo"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/dr-lal-pathlabs.svg",
+    "name": "Dr Lal PathLabs"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/orange-health.png",
+    "name": "Orange Health"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/tanishq.svg",
+    "name": "Tanishq"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/kalyan-jewellers.svg",
+    "name": "Kalyan Jewellers"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/duroflex.png",
+    "name": "Duroflex"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/the-souled-store.png",
+    "name": "The Souled Store"
+   },
+   {
+    "src": "{{theme}}/assets/company-logos/dm/bewakoof.svg",
+    "name": "Bewakoof"
+   }
+  ]
+ ]
+}

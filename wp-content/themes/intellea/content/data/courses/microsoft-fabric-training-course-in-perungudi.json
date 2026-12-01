@@ -1,0 +1,639 @@
+{
+ "slug": "microsoft-fabric-training-course-in-perungudi",
+ "title": "Microsoft Fabric Training in Perungudi",
+ "h1": "Microsoft Fabric <em>Training</em> in Perungudi",
+ "points": [
+  "Take the Next Step Towards a <b>Successful Microsoft Fabric Career.</b>",
+  "<b>Get Expert Guidance</b> Led Your Microsoft Fabric Learning Journey.",
+  "Learn at Your Convenience with Flexible Training Course Schedules.",
+  "<b>Strengthen Your Resume</b> with Hands-On Data Engineering and Projects."
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{theme}}/assets/intellea-work-learn-brochure.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "Microsoft Fabric training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "Microsoft Fabric",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\"><path fill=\"url(#i7fa1c1-a-t3)\" fill-rule=\"evenodd\" d=\"m5.64 31.6-.586 2.144c-.218.685-.524 1.693-.689 2.59a5.63 5.63 0 0 0 4.638 7.588c.792.114 1.688.108 2.692-.04l4.613-.636a2.92 2.92 0 0 0 2.421-2.127l3.175-11.662L5.64 31.599Z\" clip-rule=\"evenodd\"></path><path fill=\"url(#i7fa1c1-b-t3)\" d=\"M10.14 32.152c-4.863.753-5.861 4.423-5.861 4.423l4.656-17.11 24.333-3.292-3.318 12.052a1.71 1.71 0 0 1-1.388 1.244l-.136.022-18.423 2.684z\"></path><path fill=\"url(#i7fa1c1-c-t3)\" fill-opacity=\".8\" d=\"M10.14 32.152c-4.863.753-5.861 4.423-5.861 4.423l4.656-17.11 24.333-3.292-3.318 12.052a1.71 1.71 0 0 1-1.388 1.244l-.136.022-18.423 2.684z\"></path><path fill=\"url(#i7fa1c1-d-t3)\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-e-t3)\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-f-t3)\" fill-opacity=\".4\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-g-t3)\" d=\"M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z\"></path><path fill=\"url(#i7fa1c1-h-t3)\" fill-opacity=\".2\" d=\"M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z\"></path><path fill=\"url(#i7fa1c1-i-t3)\" fill-rule=\"evenodd\" d=\"M10.075 32.167c-4.06.657-5.392 3.345-5.71 4.164a5.63 5.63 0 0 0 4.638 7.59c.792.114 1.688.108 2.692-.039l4.613-.637a2.92 2.92 0 0 0 2.421-2.127l2.894-10.633-11.547 1.683z\" clip-rule=\"evenodd\"></path><defs><linearGradient id=\"i7fa1c1-a-t3\" x1=\"12.953\" x2=\"12.953\" y1=\"44.001\" y2=\"29.457\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".056\" stop-color=\"#2AAC94\"></stop><stop offset=\".155\" stop-color=\"#239C87\"></stop><stop offset=\".372\" stop-color=\"#177E71\"></stop><stop offset=\".588\" stop-color=\"#0E6961\"></stop><stop offset=\".799\" stop-color=\"#095D57\"></stop><stop offset=\"1\" stop-color=\"#085954\"></stop></linearGradient><linearGradient id=\"i7fa1c1-b-t3\" x1=\"31.331\" x2=\"17.286\" y1=\"33.448\" y2=\"18.173\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".042\" stop-color=\"#ABE88E\"></stop><stop offset=\".549\" stop-color=\"#2AAA92\"></stop><stop offset=\".906\" stop-color=\"#117865\"></stop></linearGradient><linearGradient id=\"i7fa1c1-c-t3\" x1=\"-3.182\" x2=\"10.183\" y1=\"32.706\" y2=\"28.148\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#6AD6F9\"></stop><stop offset=\"1\" stop-color=\"#6AD6F9\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-d-t3\" x1=\"7.013\" x2=\"42.589\" y1=\"15.219\" y2=\"15.219\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".043\" stop-color=\"#25FFD4\"></stop><stop offset=\".874\" stop-color=\"#55DDB9\"></stop></linearGradient><linearGradient id=\"i7fa1c1-e-t3\" x1=\"7.013\" x2=\"39.06\" y1=\"10.247\" y2=\"25.128\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#6AD6F9\"></stop><stop offset=\".23\" stop-color=\"#60E9D0\"></stop><stop offset=\".651\" stop-color=\"#6DE9BB\"></stop><stop offset=\".994\" stop-color=\"#ABE88E\"></stop></linearGradient><linearGradient id=\"i7fa1c1-f-t3\" x1=\"9.978\" x2=\"27.404\" y1=\"13.031\" y2=\"16.885\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\".459\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-g-t3\" x1=\"15.756\" x2=\"16.168\" y1=\"27.96\" y2=\"15.74\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".205\" stop-color=\"#063D3B\" stop-opacity=\"0\"></stop><stop offset=\".586\" stop-color=\"#063D3B\" stop-opacity=\".237\"></stop><stop offset=\".872\" stop-color=\"#063D3B\" stop-opacity=\".75\"></stop></linearGradient><linearGradient id=\"i7fa1c1-h-t3\" x1=\"2.81\" x2=\"17.701\" y1=\"26.744\" y2=\"29.545\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\".459\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-i-t3\" x1=\"13.567\" x2=\"10.662\" y1=\"39.97\" y2=\"25.764\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".064\" stop-color=\"#063D3B\" stop-opacity=\"0\"></stop><stop offset=\".17\" stop-color=\"#063D3B\" stop-opacity=\".135\"></stop><stop offset=\".562\" stop-color=\"#063D3B\" stop-opacity=\".599\"></stop><stop offset=\".85\" stop-color=\"#063D3B\" stop-opacity=\".9\"></stop><stop offset=\"1\" stop-color=\"#063D3B\"></stop></linearGradient></defs></svg>"
+  },
+  {
+   "name": "Power BI",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 630 630\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n    <desc>Created with Sketch.</desc>\n    <defs>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-1-t4\">\n            <stop stop-color=\"#EBBB14\" offset=\"0%\"></stop>\n            <stop stop-color=\"#B25400\" offset=\"100%\"></stop>\n        </linearGradient>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-2-t4\">\n            <stop stop-color=\"#F9E583\" offset=\"0%\"></stop>\n            <stop stop-color=\"#DE9800\" offset=\"100%\"></stop>\n        </linearGradient>\n        <path d=\"M346,604 L346,630 L320,630 L153,630 C138.640597,630 127,618.359403 127,604 L127,183 C127,168.640597 138.640597,157 153,157 L320,157 C334.359403,157 346,168.640597 346,183 L346,604 Z\" id=\"path-3-t4\"></path>\n        <filter x=\"-9.1%\" y=\"-6.3%\" width=\"136.5%\" height=\"116.9%\" filterUnits=\"objectBoundingBox\" id=\"filter-4-t4\">\n            <feOffset dx=\"20\" dy=\"10\" in=\"SourceAlpha\" result=\"shadowOffsetOuter1\"></feOffset>\n            <feGaussianBlur stdDeviation=\"10\" in=\"shadowOffsetOuter1\" result=\"shadowBlurOuter1\"></feGaussianBlur>\n            <feColorMatrix values=\"0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.0530211976 0\" type=\"matrix\" in=\"shadowBlurOuter1\"></feColorMatrix>\n        </filter>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-5-t4\">\n            <stop stop-color=\"#F9E68B\" offset=\"0%\"></stop>\n            <stop stop-color=\"#F3CD32\" offset=\"100%\"></stop>\n        </linearGradient>\n    </defs>\n    <g stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\">\n        <g transform=\"translate(77.500000, 0.000000)\">\n            <rect fill=\"url(#linearGradient-1-t4)\" x=\"256\" y=\"0\" width=\"219\" height=\"630\" rx=\"26\"></rect>\n            <g>\n                <use fill=\"black\" fill-opacity=\"1\" filter=\"url(#filter-4-t4)\" xlink:href=\"#path-3-t4\"></use>\n                <use fill=\"url(#linearGradient-2-t4)\" fill-rule=\"evenodd\" xlink:href=\"#path-3-t4\"></use>\n            </g>\n            <path d=\"M219,604 L219,630 L193,630 L26,630 C11.6405965,630 1.75851975e-15,618.359403 0,604 L0,341 C-1.75851975e-15,326.640597 11.6405965,315 26,315 L193,315 C207.359403,315 219,326.640597 219,341 L219,604 Z\" fill=\"url(#linearGradient-5-t4)\"></path>\n        </g>\n    </g>\n</svg>"
+  },
+  {
+   "name": "PySpark",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#e15919\" d=\"M57.646.004c-2.269.064-4.51 1.143-6.384 3.223-1.03 1.146-1.905 2.51-2.63 3.855-1.89 3.54-2.262 7.547-2.962 11.43l-3.852 21.81c-.148.856-.532 1.21-1.3 1.455l-28.268 8.98c-2.06.673-4.125 1.543-5.947 2.7-5.558 3.53-6.38 9.338-2.207 14.438 1.842 2.256 4.216 3.843 6.85 4.996l17.603 7.843c.147.08.304.132.463.162l3.717 2.682s-3.7 40.948 3.246 43.781c-.061-.01-.41-.082-.41-.082s.704.761 2.603.537c1.454.27 1.262.226.074-.01 2.583-.334 7.337-2.497 15.578-10.784a47.396 47.396 0 0 0 1.776-1.676l17.8-19.217 4.163 1.465c.15.207.367.34.714.443l19.823 6.031c2.709.836 5.389 1.448 8.277 1.026 5.156-.755 8.951-5 8.9-10.192-.02-2.28-.82-4.339-1.87-6.324l-13.128-24.898c-.418-.787-.405-1.296.196-2l22.054-25.922c1.428-1.703 2.717-3.529 3.465-5.645 1.643-4.67-.482-8.382-5.33-9.289-2.229-.398-4.427-.188-6.6.385l-31.597 8.395c-.93.25-1.39.075-1.895-.772l-12.9-21.434c-.975-1.615-2.14-3.194-3.477-4.527C62.212.89 59.915-.059 57.646.004zm.944 19.736c.51.358.768.727 1.01 1.125l13.88 23.13c.382.628.725.85 1.485.648l24.443-6.497 5.885-1.54c-.087.493-.302.79-.537 1.068l-20.16 23.672c-.57.688-.623 1.17-.194 1.976l12.743 24.16.585 1.237-.015.02-22.727-6.264-.006-.018-4.298-1.205-25.493 28.256 4.663-37.15-4.184-1.82.008-.007-23.674-9.4c.454-.413.86-.585 1.285-.717l28.777-9.096c.676-.21 1.061-.47 1.125-1.242l.403-2.355 3.875-21.807 1.12-6.174z\"></path></svg>"
+  },
+  {
+   "name": "Numpy",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#4DABCF\" d=\"m55.012 26.006-21.38-10.789L10.154 26.93l21.969 11.027Zm9.808 4.951L87.241 42.28 63.982 53.955l-22-11.043Zm29.948-15.581 23.037 11.552L97.2 37.272 74.735 25.938ZM84.853 10.4 64.113 0 43.598 10.24 64.97 21.014ZM68.64 99.702V128l25.122-12.537-.023-28.31ZM93.727 77.27l-.028-28.012-25.06 12.458V89.74Zm30.158-5.246v28.41l-21.43 10.69-.017-28.279zm0-9.935V34.25l-21.47 10.673.016 28.068z\"></path><path fill=\"#4c75cf\" d=\"m59.77 61.716-16.918-8.512V89.97s-20.7-44.033-22.612-47.99c-.246-.513-1.263-1.07-1.522-1.209-3.731-1.947-14.603-7.45-14.603-7.45v64.977l15.04 8.063V72.382s20.478 39.346 20.689 39.78c.214.429 2.257 4.57 4.459 6.028 2.92 1.939 15.458 9.477 15.458 9.477z\"></path></svg>"
+  },
+  {
+   "name": "Delta Lake",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96.8 93.83\"><g><g><path style=\"fill:#00add4;\" d=\"M95.89,77.27L51.45,1.28c-.99-1.7-3.45-1.7-4.44,0L9.23,65.85c-.66,1.14,.53,2.45,1.73,1.89,.49-.23,1.05-.46,1.67-.69v.03s1.02-.4,2.76-.95c1.92-.59,4.03-1.15,5.93-1.62,5.33-1.23,12.33-2.23,18.63-1.19,5.8,.96,9.84,2.52,12.78,4.05,1.35,.7,2.62-1.06,1.53-2.12-4.22-4.1-10.71-9.05-20.58-11.12-.43-.09-.65-.58-.43-.96l14.87-25.42c.49-.84,1.7-.84,2.18,0l28.4,48.56c.6,1.02,.1,2.33-1.03,2.7-2.23,.74-4.88,1.3-7.86,1.3-1.89,0-3.8-.22-5.71-.67,0,0-5.5-.87-12.86-5.26s-21.54-9.99-37.45-.92c-6.78,4.36-11.3,10.32-13.68,14.06-.37,.59,.27,1.28,.88,.96,5.47-2.92,20.21-9.82,33.5-7.34,7.9,1.47,16.92,7.43,26.3,10.85h0c15.52,5.75,30.73-3.88,30.76-3.9,1.61-1.06,2.55-1.87,2.71-2.01l.19-.17c2.48-2.16,3.07-5.79,1.41-8.62h0l.03-.02Z\"></path></g></g></svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20Microsoft%20Fabric%20Training%20in%20Perungudi%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the Microsoft Fabric Course in Perungudi",
+  "sub": "",
+  "paras": [
+   "Our Microsoft Fabric Course in Perungudi is designed for students, freshers, working professionals, and beginners who want to develop practical data analytics and engineering skills. Starting with the fundamentals, you’ll learn OneLake, data pipelines, lakehouses, data warehouses, Apache Spark, and Power BI through live instructor-led classes. Hands-on exercises, industry-based projects, and a capstone project help you apply your knowledge in real-world scenarios. You’ll also receive mentor support, learning materials, and session recordings for revision. Throughout the training, we help you improve your resume, LinkedIn profile, and interview skills. Complete the course, earn a course completion certificate, and receive placement assistance as per program terms to support your career growth."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "Microsoft Fabric training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start with the fundamentals of Microsoft Fabric without needing prior data engineering experience. Learn step by step and build confidence through practical data analytics exercises."
+   },
+   {
+    "title": "IT Professionals",
+    "text": "Strengthen your existing IT skills with Microsoft Fabric knowledge. Learn data pipelines, OneLake, Lakehouse, Apache Spark, data warehousing, and Power BI integration."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Build job-ready Microsoft Fabric skills that can help you transition into data-focused roles. Gain hands-on experience with industry-relevant tools and real-world data engineering projects."
+   },
+   {
+    "title": "Anyone Ready to Learn Microsoft Fabric",
+    "text": "Explore Microsoft Fabric through practical labs, projects, and real-world data scenarios. Develop skills in data integration, transformation, analytics, and business intelligence."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "Microsoft Fabric Training in Perungudi Curriculum",
+  "sub": "Build job-ready Microsoft Fabric skills across data engineering, OneLake, Lakehouse, Data Factory, Apache Spark, and Power BI. Learn through hands-on projects and build working applications for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 01 · FOUNDATIONS OF MICROSOFT FABRIC & DATA INGESTION",
+    "modules": [
+     {
+      "no": "01",
+      "title": "Introduction to Microsoft Fabric & OneLake Architecture",
+      "summary": "Explore the Microsoft Fabric ecosystem, its core workloads, and OneLake’s unified data storage capabilities.",
+      "topics": [
+       "Microsoft Fabric overview, licensing, and capacity management",
+       "Understanding OneLake: The \"OneDrive for Data\" concept",
+       "Navigating Workspaces, Items, and the Fabric Portal UI",
+       "Using OneLake Shortcuts to virtualize data without copying it",
+       "Introduction to the Medallion Architecture (Bronze, Silver, Gold)"
+      ],
+      "level": "Beginner",
+      "build": "Build: Set up a Fabric Workspace, create a Lakehouse, and connect external data via OneLake Shortcuts."
+     },
+     {
+      "no": "02",
+      "title": "Data Ingestion with Data Factory in Fabric",
+      "summary": "Build robust, automated data pipelines to seamlessly ingest data from on-premises.",
+      "topics": [
+       "Overview of Fabric Data Factory (Pipelines vs. Dataflows Gen2)",
+       "Building copy activities and mapping data flows",
+       "Configuring triggers, schedules, and pipeline parameters",
+       "Connecting to diverse sources (SQL Server, APIs, Excel, SharePoint)",
+       "Monitoring pipeline runs and handling basic error management"
+      ],
+      "level": "Beginner",
+      "build": "Build: Create an automated Data Factory pipeline ingesting daily CSV and API data into a Lakehouse."
+     },
+     {
+      "no": "03",
+      "title": "Data Engineering Fundamentals with Apache Spark",
+      "summary": "Master the basics of big data processing using Fabric’s built-in, serverless Apache Spark engine and Notebooks.",
+      "topics": [
+       "Introduction to Fabric Notebooks and Spark environments",
+       "PySpark basics: DataFrames, transformations, and actions",
+       "Reading from and writing to Delta Parquet files in OneLake",
+       "Basic data cleaning: handling nulls, duplicates, and type casting",
+       "Optimizing Spark jobs and understanding Fabric Spark pricing"
+      ],
+      "level": "Beginner to Intermediate",
+      "build": "Build: Write a PySpark Notebook to clean, filter, and transform raw data into a Delta table."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 02 · DATA TRANSFORMATION & WAREHOUSING",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Advanced Data Engineering & Medallion Architecture",
+      "summary": "Level up your engineering skills by implementing a production-grade Medallion Architecture to ensure data quality.",
+      "topics": [
+       "Designing Bronze (Raw), Silver (Cleansed), and Gold (Aggregated) layers",
+       "Advanced PySpark: Joins, aggregations, and window functions",
+       "Delta Lake features: Time Travel, Vacuum, and Optimize commands",
+       "Understanding and enabling V-Order for Power BI optimization",
+       "Orchestrating multiple Notebooks using Fabric Pipelines"
+      ],
+      "level": "Intermediate",
+      "build": "Build: Build an end-to-end Medallion pipeline transforming raw JSON logs into an optimized Gold Delta table."
+     },
+     {
+      "no": "05",
+      "title": "Synapse Data Warehouse & T-SQL Mastery",
+      "summary": "Leverage the power of a fully relational, SaaS data warehouse directly on top of your OneLake data using standard T-SQL.",
+      "topics": [
+       "Fabric Warehouse vs. Lakehouse: When to use which",
+       "Writing advanced T-SQL queries, CTEs, and Stored Procedures",
+       "Creating Views, Materialized Views, and Star Schema models",
+       "Cross-database querying using the SQL Analytics Endpoint",
+       "Performance tuning and distributing tables in Fabric Warehouse"
+      ],
+      "level": "Intermediate",
+      "build": "Build: Design a Star Schema Data Warehouse with T-SQL stored procedures and analytical business views."
+     },
+     {
+      "no": "06",
+      "title": "Real-Time Analytics with Eventstreams & KQL",
+      "summary": "Capture and analyze high-velocity, streaming data in real-time to enable instant business decision-making.",
+      "topics": [
+       "Introduction to Fabric Real-Time Intelligence",
+       "Configuring Eventstreams to ingest live data (e.g., IoT, Kafka, Event Hubs)",
+       "Querying streaming data using Kusto Query Language (KQL)",
+       "Creating Real-Time Dashboards and KQL Database shortcuts",
+       "Bridging real-time data with historical batch data"
+      ],
+      "level": "Intermediate to Advanced",
+      "build": "Build: Build an Eventstream ingesting live IoT sensor data into a KQL Database for real-time dashboards."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 03 · ADVANCED ANALYTICS, AI & BUSINESS INTELLIGENCE",
+    "modules": [
+     {
+      "no": "07",
+      "title": "Synapse Data Science & Machine Learning in Fabric",
+      "summary": "Integrate machine learning directly into your data workflows without leaving the Fabric ecosystem.",
+      "topics": [
+       "Setting up the Fabric Data Science environment",
+       "Exploratory Data Analysis (EDA) using Fabric Notebooks",
+       "Building, training, and evaluating models with AutoML",
+       "Tracking experiments and managing models using MLflow in Fabric",
+       "Operationalizing models: Batch scoring and writing predictions back to OneLake"
+      ],
+      "level": "Advanced",
+      "build": "Build: Train and register a Customer Churn Prediction model using Fabric AutoML and score new data."
+     },
+     {
+      "no": "08",
+      "title": "Power BI Integration & Direct Lake Mode",
+      "summary": "Master the ultimate visualization layer, focusing on the revolutionary Direct Lake mode for unparalleled performance.",
+      "topics": [
+       "Connecting Power BI to Fabric Lakehouse and Warehouse",
+       "Deep dive into Direct Lake mode: Benefits and limitations",
+       "Building and optimizing Semantic Models in Fabric",
+       "Writing essential DAX measures for business logic",
+       "Designing interactive, publication-ready Power BI reports"
+      ],
+      "level": "Advanced",
+      "build": "Build: Develop a high-performance Power BI report using Direct Lake mode and interactive DAX measures."
+     },
+     {
+      "no": "09",
+      "title": "Generative AI & Copilot in Microsoft Fabric",
+      "summary": "Stay ahead of the curve by learning how to use AI assistants to accelerate development and democratize data insights.",
+      "topics": [
+       "Introduction to Copilot in Microsoft Fabric",
+       "Using Copilot to generate PySpark code and SQL queries",
+       "Leveraging Copilot in Power BI to auto-generate DAX and report summaries",
+       "Prompt engineering best practices for data tasks",
+       "Ethical AI, data privacy, and Copilot governance"
+      ],
+      "level": "Advanced",
+      "build": "Build: Use Fabric Copilot to auto-generate a data transformation pipeline and natural-language Q&A summaries."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 04 · GOVERNANCE, DEPLOYMENT & REAL-WORLD CAPSTONE",
+    "modules": [
+     {
+      "no": "10",
+      "title": "Security, Governance, and Compliance",
+      "summary": "Learn how to protect sensitive data and maintain compliance using Microsoft’s enterprise governance tools.",
+      "topics": [
+       "Fabric Workspace roles and access management (RBAC)",
+       "Implementing Row-Level Security (RLS) and Object-Level Security (OLS)",
+       "Integrating Microsoft Purview for data lineage and cataloging",
+       "Applying Sensitivity Labels and encryption in OneLake",
+       "Auditing user activity and monitoring compliance"
+      ],
+      "level": "Expert",
+      "build": "Build: Secure a financial dataset implementing RLS, Purview sensitivity labels, and data lineage mapping."
+     },
+     {
+      "no": "11",
+      "title": "DevOps, CI/CD, and Capacity Management",
+      "summary": "Transition from development to production by mastering deployment pipelines and resource optimization.",
+      "topics": [
+       "Connecting Fabric workspaces to Azure DevOps / GitHub (Git integration)",
+       "Setting up Deployment Pipelines (Dev → Test → Prod)",
+       "Managing parameters and rules for CI/CD in Fabric",
+       "Monitoring and optimizing Fabric Capacity using the Metrics App",
+       "Best practices for cost management and pausing/resuming capacities"
+      ],
+      "level": "Expert",
+      "build": "Build: Configure Git integration and execute a CI/CD deployment pipeline from Dev to Prod."
+     },
+     {
+      "no": "12",
+      "title": "End-to-End Capstone Project & Real-World Deployment",
+      "summary": "Bring everything together in a comprehensive, industry-simulated project that you can proudly showcase to employers.",
+      "topics": [
+       "Requirement gathering and architectural design planning",
+       "End-to-end implementation: Ingestion → Transformation → Modeling → Visualization",
+       "Applying security, governance, and CI/CD best practices",
+       "Performance tuning and optimization of the final solution",
+       "Project presentation, documentation, and portfolio building"
+      ],
+      "level": "Expert",
+      "build": "Build: Deliver a complete Retail Analytics Capstone featuring Medallion architecture, AutoML, and Direct Lake dashboards."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our Microsoft Fabric Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "Microsoft Fabric",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"currentColor\"><path fill=\"url(#i7fa1c1-a-t1)\" fill-rule=\"evenodd\" d=\"m5.64 31.6-.586 2.144c-.218.685-.524 1.693-.689 2.59a5.63 5.63 0 0 0 4.638 7.588c.792.114 1.688.108 2.692-.04l4.613-.636a2.92 2.92 0 0 0 2.421-2.127l3.175-11.662L5.64 31.599Z\" clip-rule=\"evenodd\"></path><path fill=\"url(#i7fa1c1-b-t1)\" d=\"M10.14 32.152c-4.863.753-5.861 4.423-5.861 4.423l4.656-17.11 24.333-3.292-3.318 12.052a1.71 1.71 0 0 1-1.388 1.244l-.136.022-18.423 2.684z\"></path><path fill=\"url(#i7fa1c1-c-t1)\" fill-opacity=\".8\" d=\"M10.14 32.152c-4.863.753-5.861 4.423-5.861 4.423l4.656-17.11 24.333-3.292-3.318 12.052a1.71 1.71 0 0 1-1.388 1.244l-.136.022-18.423 2.684z\"></path><path fill=\"url(#i7fa1c1-d-t1)\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-e-t1)\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-f-t1)\" fill-opacity=\".4\" d=\"m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06a1.595 1.595 0 0 0-1.74-2.012L16.498 7.81a7.19 7.19 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203\"></path><path fill=\"url(#i7fa1c1-g-t1)\" d=\"M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z\"></path><path fill=\"url(#i7fa1c1-h-t1)\" fill-opacity=\".2\" d=\"M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z\"></path><path fill=\"url(#i7fa1c1-i-t1)\" fill-rule=\"evenodd\" d=\"M10.075 32.167c-4.06.657-5.392 3.345-5.71 4.164a5.63 5.63 0 0 0 4.638 7.59c.792.114 1.688.108 2.692-.039l4.613-.637a2.92 2.92 0 0 0 2.421-2.127l2.894-10.633-11.547 1.683z\" clip-rule=\"evenodd\"></path><defs><linearGradient id=\"i7fa1c1-a-t1\" x1=\"12.953\" x2=\"12.953\" y1=\"44.001\" y2=\"29.457\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".056\" stop-color=\"#2AAC94\"></stop><stop offset=\".155\" stop-color=\"#239C87\"></stop><stop offset=\".372\" stop-color=\"#177E71\"></stop><stop offset=\".588\" stop-color=\"#0E6961\"></stop><stop offset=\".799\" stop-color=\"#095D57\"></stop><stop offset=\"1\" stop-color=\"#085954\"></stop></linearGradient><linearGradient id=\"i7fa1c1-b-t1\" x1=\"31.331\" x2=\"17.286\" y1=\"33.448\" y2=\"18.173\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".042\" stop-color=\"#ABE88E\"></stop><stop offset=\".549\" stop-color=\"#2AAA92\"></stop><stop offset=\".906\" stop-color=\"#117865\"></stop></linearGradient><linearGradient id=\"i7fa1c1-c-t1\" x1=\"-3.182\" x2=\"10.183\" y1=\"32.706\" y2=\"28.148\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#6AD6F9\"></stop><stop offset=\"1\" stop-color=\"#6AD6F9\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-d-t1\" x1=\"7.013\" x2=\"42.589\" y1=\"15.219\" y2=\"15.219\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".043\" stop-color=\"#25FFD4\"></stop><stop offset=\".874\" stop-color=\"#55DDB9\"></stop></linearGradient><linearGradient id=\"i7fa1c1-e-t1\" x1=\"7.013\" x2=\"39.06\" y1=\"10.247\" y2=\"25.128\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#6AD6F9\"></stop><stop offset=\".23\" stop-color=\"#60E9D0\"></stop><stop offset=\".651\" stop-color=\"#6DE9BB\"></stop><stop offset=\".994\" stop-color=\"#ABE88E\"></stop></linearGradient><linearGradient id=\"i7fa1c1-f-t1\" x1=\"9.978\" x2=\"27.404\" y1=\"13.031\" y2=\"16.885\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\".459\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-g-t1\" x1=\"15.756\" x2=\"16.168\" y1=\"27.96\" y2=\"15.74\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".205\" stop-color=\"#063D3B\" stop-opacity=\"0\"></stop><stop offset=\".586\" stop-color=\"#063D3B\" stop-opacity=\".237\"></stop><stop offset=\".872\" stop-color=\"#063D3B\" stop-opacity=\".75\"></stop></linearGradient><linearGradient id=\"i7fa1c1-h-t1\" x1=\"2.81\" x2=\"17.701\" y1=\"26.744\" y2=\"29.545\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\".459\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"i7fa1c1-i-t1\" x1=\"13.567\" x2=\"10.662\" y1=\"39.97\" y2=\"25.764\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".064\" stop-color=\"#063D3B\" stop-opacity=\"0\"></stop><stop offset=\".17\" stop-color=\"#063D3B\" stop-opacity=\".135\"></stop><stop offset=\".562\" stop-color=\"#063D3B\" stop-opacity=\".599\"></stop><stop offset=\".85\" stop-color=\"#063D3B\" stop-opacity=\".9\"></stop><stop offset=\"1\" stop-color=\"#063D3B\"></stop></linearGradient></defs></svg>"
+   },
+   {
+    "name": "Power BI",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 630 630\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n    <desc>Created with Sketch.</desc>\n    <defs>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-1-t2\">\n            <stop stop-color=\"#EBBB14\" offset=\"0%\"></stop>\n            <stop stop-color=\"#B25400\" offset=\"100%\"></stop>\n        </linearGradient>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-2-t2\">\n            <stop stop-color=\"#F9E583\" offset=\"0%\"></stop>\n            <stop stop-color=\"#DE9800\" offset=\"100%\"></stop>\n        </linearGradient>\n        <path d=\"M346,604 L346,630 L320,630 L153,630 C138.640597,630 127,618.359403 127,604 L127,183 C127,168.640597 138.640597,157 153,157 L320,157 C334.359403,157 346,168.640597 346,183 L346,604 Z\" id=\"path-3-t2\"></path>\n        <filter x=\"-9.1%\" y=\"-6.3%\" width=\"136.5%\" height=\"116.9%\" filterUnits=\"objectBoundingBox\" id=\"filter-4-t2\">\n            <feOffset dx=\"20\" dy=\"10\" in=\"SourceAlpha\" result=\"shadowOffsetOuter1\"></feOffset>\n            <feGaussianBlur stdDeviation=\"10\" in=\"shadowOffsetOuter1\" result=\"shadowBlurOuter1\"></feGaussianBlur>\n            <feColorMatrix values=\"0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.0530211976 0\" type=\"matrix\" in=\"shadowBlurOuter1\"></feColorMatrix>\n        </filter>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-5-t2\">\n            <stop stop-color=\"#F9E68B\" offset=\"0%\"></stop>\n            <stop stop-color=\"#F3CD32\" offset=\"100%\"></stop>\n        </linearGradient>\n    </defs>\n    <g stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\">\n        <g transform=\"translate(77.500000, 0.000000)\">\n            <rect fill=\"url(#linearGradient-1-t2)\" x=\"256\" y=\"0\" width=\"219\" height=\"630\" rx=\"26\"></rect>\n            <g>\n                <use fill=\"black\" fill-opacity=\"1\" filter=\"url(#filter-4-t2)\" xlink:href=\"#path-3-t2\"></use>\n                <use fill=\"url(#linearGradient-2-t2)\" fill-rule=\"evenodd\" xlink:href=\"#path-3-t2\"></use>\n            </g>\n            <path d=\"M219,604 L219,630 L193,630 L26,630 C11.6405965,630 1.75851975e-15,618.359403 0,604 L0,341 C-1.75851975e-15,326.640597 11.6405965,315 26,315 L193,315 C207.359403,315 219,326.640597 219,341 L219,604 Z\" fill=\"url(#linearGradient-5-t2)\"></path>\n        </g>\n    </g>\n</svg>"
+   },
+   {
+    "name": "PySpark",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#e15919\" d=\"M57.646.004c-2.269.064-4.51 1.143-6.384 3.223-1.03 1.146-1.905 2.51-2.63 3.855-1.89 3.54-2.262 7.547-2.962 11.43l-3.852 21.81c-.148.856-.532 1.21-1.3 1.455l-28.268 8.98c-2.06.673-4.125 1.543-5.947 2.7-5.558 3.53-6.38 9.338-2.207 14.438 1.842 2.256 4.216 3.843 6.85 4.996l17.603 7.843c.147.08.304.132.463.162l3.717 2.682s-3.7 40.948 3.246 43.781c-.061-.01-.41-.082-.41-.082s.704.761 2.603.537c1.454.27 1.262.226.074-.01 2.583-.334 7.337-2.497 15.578-10.784a47.396 47.396 0 0 0 1.776-1.676l17.8-19.217 4.163 1.465c.15.207.367.34.714.443l19.823 6.031c2.709.836 5.389 1.448 8.277 1.026 5.156-.755 8.951-5 8.9-10.192-.02-2.28-.82-4.339-1.87-6.324l-13.128-24.898c-.418-.787-.405-1.296.196-2l22.054-25.922c1.428-1.703 2.717-3.529 3.465-5.645 1.643-4.67-.482-8.382-5.33-9.289-2.229-.398-4.427-.188-6.6.385l-31.597 8.395c-.93.25-1.39.075-1.895-.772l-12.9-21.434c-.975-1.615-2.14-3.194-3.477-4.527C62.212.89 59.915-.059 57.646.004zm.944 19.736c.51.358.768.727 1.01 1.125l13.88 23.13c.382.628.725.85 1.485.648l24.443-6.497 5.885-1.54c-.087.493-.302.79-.537 1.068l-20.16 23.672c-.57.688-.623 1.17-.194 1.976l12.743 24.16.585 1.237-.015.02-22.727-6.264-.006-.018-4.298-1.205-25.493 28.256 4.663-37.15-4.184-1.82.008-.007-23.674-9.4c.454-.413.86-.585 1.285-.717l28.777-9.096c.676-.21 1.061-.47 1.125-1.242l.403-2.355 3.875-21.807 1.12-6.174z\"></path></svg>"
+   },
+   {
+    "name": "Numpy",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#4DABCF\" d=\"m55.012 26.006-21.38-10.789L10.154 26.93l21.969 11.027Zm9.808 4.951L87.241 42.28 63.982 53.955l-22-11.043Zm29.948-15.581 23.037 11.552L97.2 37.272 74.735 25.938ZM84.853 10.4 64.113 0 43.598 10.24 64.97 21.014ZM68.64 99.702V128l25.122-12.537-.023-28.31ZM93.727 77.27l-.028-28.012-25.06 12.458V89.74Zm30.158-5.246v28.41l-21.43 10.69-.017-28.279zm0-9.935V34.25l-21.47 10.673.016 28.068z\"></path><path fill=\"#4c75cf\" d=\"m59.77 61.716-16.918-8.512V89.97s-20.7-44.033-22.612-47.99c-.246-.513-1.263-1.07-1.522-1.209-3.731-1.947-14.603-7.45-14.603-7.45v64.977l15.04 8.063V72.382s20.478 39.346 20.689 39.78c.214.429 2.257 4.57 4.459 6.028 2.92 1.939 15.458 9.477 15.458 9.477z\"></path></svg>"
+   },
+   {
+    "name": "Delta Lake",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 96.8 93.83\"><g><g><path style=\"fill:#00add4;\" d=\"M95.89,77.27L51.45,1.28c-.99-1.7-3.45-1.7-4.44,0L9.23,65.85c-.66,1.14,.53,2.45,1.73,1.89,.49-.23,1.05-.46,1.67-.69v.03s1.02-.4,2.76-.95c1.92-.59,4.03-1.15,5.93-1.62,5.33-1.23,12.33-2.23,18.63-1.19,5.8,.96,9.84,2.52,12.78,4.05,1.35,.7,2.62-1.06,1.53-2.12-4.22-4.1-10.71-9.05-20.58-11.12-.43-.09-.65-.58-.43-.96l14.87-25.42c.49-.84,1.7-.84,2.18,0l28.4,48.56c.6,1.02,.1,2.33-1.03,2.7-2.23,.74-4.88,1.3-7.86,1.3-1.89,0-3.8-.22-5.71-.67,0,0-5.5-.87-12.86-5.26s-21.54-9.99-37.45-.92c-6.78,4.36-11.3,10.32-13.68,14.06-.37,.59,.27,1.28,.88,.96,5.47-2.92,20.21-9.82,33.5-7.34,7.9,1.47,16.92,7.43,26.3,10.85h0c15.52,5.75,30.73-3.88,30.76-3.9,1.61-1.06,2.55-1.87,2.71-2.01l.19-.17c2.48-2.16,3.07-5.79,1.41-8.62h0l.03-.02Z\"></path></g></g></svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with Microsoft Fabric Training in Perungudi",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "End-to-End Data Engineering Pipeline",
+    "text": "Raw business data is often messy and scattered. You built an automated pipeline in Microsoft Fabric to pull data from multiple sources, clean it using Apache Spark, and organize it into a trusted format. By implementing a Bronze, Silver, and Gold architecture, You ensured the analytics team always had reliable, high-quality data ready for reporting without manual intervention."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Retail Sales Analytics and Forecasting",
+    "text": "The retail team needed to know what was selling and what wasn't, but their old reports were outdated. You used Fabric and Power BI to build interactive dashboards that track sales, profit margins, and product performance in real-time. This helped the business spot trends early, forecast future demand accurately."
+   },
+   {
+    "tag": "Project 3",
+    "title": "Real-Time IoT Data Monitoring System",
+    "text": "Waiting for daily batch reports wasn't fast enough for our IoT sensors. You set up a real-time monitoring system using Fabric Eventstreams and Eventhouse to process live sensor data. This allowed the operations team to view live dashboards and instantly catch equipment anomalies or performance drops before they caused major downtime."
+   },
+   {
+    "tag": "Project 4",
+    "title": "E-Commerce Customer and Inventory Analytics",
+    "text": "E-commerce moves fast, and running out of stock is a quick way to lose customers. You connected our customer, order, and inventory data into a single Fabric Lakehouse. You then built dashboards that track buying habits alongside stock levels, ensuring the marketing and supply chain teams are always on the same page."
+   },
+   {
+    "tag": "Project 5",
+    "title": "Enterprise Data Warehouse and BI Solution",
+    "text": "The company had data scattered across dozens of systems, making it impossible to get a clear picture of overall performance. You designed a centralized data warehouse in Fabric using proper dimensional modeling. This gave leadership a single, reliable source of truth for revenue and operational metrics through clean, easy-to-use Power BI reports."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your Course Trainers",
+  "title": "Guidance From Trainers With Real-World Experience",
+  "sub": "",
+  "items": [
+   {
+    "photo": "{{uploads}}/2026/10/mentor-new-300x300.jpg",
+    "name": "Faizal Ahmed",
+    "role": "Industry Mentor",
+    "bio": "Ex‑Fidelity industry expert and technical trainer specialising in Python, SQL and Azure data engineering with Data Factory, Databricks and PySpark. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Azure Data Factory",
+     "Azure Databricks",
+     "PySpark"
+    ]
+   }
+  ]
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "Microsoft Fabric Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "Microsoft Fabric",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "Microsoft Fabric Training Placement Assistance",
+  "sub": "Microsoft Fabric Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "Skills You’ll Gain from Microsoft Fabric Training in Perungudi",
+  "title": "By the end, you can do this",
+  "items": [
+   "Understand the Microsoft Fabric ecosystem, workspace management, OneLake, and integrated analytics.",
+   "Create, manage, and automate data pipelines using Data Factory to integrate data from multiple sources.",
+   "Store, organize, transform, and query structured, & unstructured data using Data Warehouse solutions.",
+   "Use Apache Spark, notebooks, and SQL to clean, transform, and process large datasets efficiently.",
+   "Ingest, process, and analyze streaming data using Real-Time Intelligence capabilities in Microsoft Fabric.",
+   "Build dashboards and reports that turn complex datasets into actionable business insights.",
+   "Apply access controls, workspace permissions, data protection, and governance practices across Fabric workloads.",
+   "Monitor workloads, improve query efficiency, and manage data processing resources effectively.",
+   "Develop end-to-end analytics solutions integrating data ingestion, transformation, storage, and visualization.",
+   "Develop practical skills relevant to Data Engineer, BI Developer, Data Analyst, and Analytics Engineer roles."
+  ]
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "Microsoft Fabric Data Engineer",
+    "text": "Build and manage data pipelines, Lakehouse solutions, and data transformation workflows using Microsoft Fabric."
+   },
+   {
+    "title": "Microsoft Fabric Analytics Engineer",
+    "text": "Design analytical data models, optimize data workflows, and deliver business insights using Microsoft Fabric and Power BI."
+   },
+   {
+    "title": "Power BI Developer",
+    "text": "Develop interactive dashboards, semantic models, and business intelligence reports using Power BI, DAX, and Microsoft Fabric."
+   },
+   {
+    "title": "Data Warehouse Developer",
+    "text": "Design and manage data warehouses, SQL transformations, dimensional models, and enterprise analytics solutions using Microsoft Fabric."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "Microsoft Fabric Data Engineer",
+     "₹4–7 LPA",
+     "₹7–12 LPA",
+     "₹12–20+ LPA"
+    ],
+    [
+     "Microsoft Fabric Analytics Engineer",
+     "₹5–8 LPA",
+     "₹8–14 LPA",
+     "₹14–24+ LPA"
+    ],
+    [
+     "Power BI Developer",
+     "₹3.5–6 LPA",
+     "₹6–10 LPA",
+     "₹10–18+ LPA"
+    ],
+    [
+     "Data Warehouse Developer",
+     "₹4–7 LPA",
+     "₹7–13 LPA",
+     "₹13–22+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "",
+  "title": "",
+  "sub": ""
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "",
+  "title": "",
+  "sub": "",
+  "items": []
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the Microsoft Fabric Course in Perungudi",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for Microsoft Fabric Training in Perungudi?",
+    "a": "<p>We are offers expert-led, hands-on Microsoft Fabric training in Perungudi with real-world projects and practical learning. We provide dedicated placement support, flexible timings, and personalized mentorship to ensure your career success.</p>"
+   },
+   {
+    "q": "How much does the Microsoft Fabric course cost?",
+    "a": "<p>Our course fee is highly affordable and designed to offer maximum value, with flexible EMI options available for students and professionals. Please contact our course advisor directly for the latest fee structure and any ongoing seasonal discounts.</p>"
+   },
+   {
+    "q": "Who will train me in Microsoft Fabric, and how are the trainers selected?",
+    "a": "<p>You will be trained by certified Microsoft Fabric experts with years of real-time industry experience in data engineering and analytics. Our trainers are rigorously selected based on their technical expertise, teaching ability, and proven track record of student success.</p>"
+   },
+   {
+    "q": "What are the training modes available for the Microsoft Fabric Training course?",
+    "a": "<p>We offer both live online interactive classes and offline classroom training at our Perungudi center to suit your learning preference. Both modes include live doubt-clearing sessions, recorded video backups, and hands-on cloud lab access.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the Microsoft Fabric Training course?",
+    "a": "<p>You will build industry-standard projects like end-to-end ELT pipelines, real-time Power BI dashboards, and unified data lakes using OneLake. These capstone projects mirror actual corporate workflows to significantly boost your professional portfolio.</p>"
+   },
+   {
+    "q": "What is the duration of the Microsoft Fabric Training course?",
+    "a": "<p>Our comprehensive course typically spans 6 to 8 weeks, depending on whether you choose weekday or weekend batches. This duration ensures ample time for conceptual learning, hands-on lab practice, and complete project execution.</p>"
+   },
+   {
+    "q": "What if I miss a Microsoft Fabric training session?",
+    "a": "<p>Every live session is recorded and uploaded to your student portal for unlimited, lifetime access. You can also catch up by attending the next available batch’s session or scheduling a quick 1-on-1 doubt-clearing call with our mentors.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance after completing the course?",
+    "a": "<p>Yes, we provide dedicated placement assistance, including professional resume building, mock interviews, and direct referrals to our hiring partner network. Our goal is to help you secure in-demand roles like Data Engineer, Analytics Engineer, or Fabric Developer.</p>"
+   },
+   {
+    "q": "Is the Microsoft Fabric certification worth it?",
+    "a": "<p>Absolutely. Microsoft Fabric is currently the most trending unified analytics platform, and our certification validates your expertise to top employers. It significantly boosts your resume, increases your hiring chances, and can lead to higher salary packages in the data industry.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor for Microsoft Fabric Training?",
+    "a": "<p>Please contact our course advisor at <a href=\"tel:+917448848481\">+91 7448848481</a>, or you can share your queries through <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a>. </p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-perungudi",
+   "digital-marketing-training-in-perungudi",
+   "generative-ai-training-in-perungudi"
+  ],
+  "all": "See all 19 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

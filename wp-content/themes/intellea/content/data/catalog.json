@@ -1,0 +1,542 @@
+[
+ {
+  "slug": "data-analytics-training-course-in-perungudi",
+  "title": "Data Analytics Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Data-Analytics-Training-Banner-1024x577.webp",
+  "teaser": "Master SQL, Python, Excel and Power BI for data analysis.",
+  "tags": [
+   "Python",
+   "Excel",
+   "Power BI",
+   "Tableau",
+   "Numpy"
+  ]
+ },
+ {
+  "slug": "digital-marketing-training-in-perungudi",
+  "title": "Digital Marketing Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Digital-Marketing-Training-Banner-1024x576.webp",
+  "teaser": "Master SEO, Google Ads, social media marketing and content strategy.",
+  "tags": [
+   "Google Ads",
+   "MailChimp",
+   "Canva",
+   "Ahrefs",
+   "Google Analytics"
+  ]
+ },
+ {
+  "slug": "generative-ai-training-in-perungudi",
+  "title": "Generative AI Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Generative-AI-Training-Banner-1024x577.webp",
+  "teaser": "Explore LLMs, prompt engineering, RAG and AI agents using modern AI frameworks.",
+  "tags": [
+   "Python",
+   "Anthropic",
+   "Postman",
+   "Ollama",
+   "Hugging Face"
+  ]
+ },
+ {
+  "slug": "data-science-training-course-in-perungudi",
+  "title": "Data Science Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Data-Science-Training-Banner-1024x577.webp",
+  "teaser": "Learn Python, statistics, data visualization and machine learning algorithms.",
+  "tags": [
+   "Python",
+   "FastAPI",
+   "Pandas",
+   "TensorFlow",
+   "Numpy"
+  ]
+ },
+ {
+  "slug": "cyber-security-training-course-in-perungudi",
+  "title": "Cyber Security Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Cyber-Security-Training-Banner-1024x577.webp",
+  "teaser": "Develop skills in network security, ethical hacking, and penetration testing.",
+  "tags": [
+   "Kali Linux",
+   "OWASP",
+   "Docker",
+   "Databricks",
+   "Python"
+  ]
+ },
+ {
+  "slug": "aws-devops-training-course-in-perungudi",
+  "title": "AWS Dev Ops Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Intermediate → Advanced",
+  "image": "{{uploads}}/2026/07/AWS-DevOps-Training-Banner-1024x577.webp",
+  "teaser": "Master AWS cloud services, CI/CD pipelines, Docker and Kubernetes.",
+  "tags": [
+   "Docker",
+   "Terraform",
+   "Linux",
+   "Jenkins",
+   "Kubernetes"
+  ]
+ },
+ {
+  "slug": "salesforce-training-course-in-perungudi",
+  "title": "Salesforce Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Salesforce-Training-CRM-Banner-1024x576.webp",
+  "teaser": "Master Salesforce CRM, administration, objects, workflows and automation.",
+  "tags": [
+   "Salesforce",
+   "NumPy",
+   "FastAPI",
+   "VS Code",
+   "Git"
+  ]
+ },
+ {
+  "slug": "cloud-data-engineering-training-course-in-perungudi",
+  "title": "Cloud Data Engineering Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Cloud-Data-Engineering-Training-1024x577.webp",
+  "teaser": "Learn cloud data platforms, data pipelines, ETL processes and data processing.",
+  "tags": [
+   "AWS",
+   "Azure",
+   "Databricks",
+   "PySpark",
+   "Snowflake"
+  ]
+ },
+ {
+  "slug": "ai-engineering-training-course-in-perungudi",
+  "title": "AI Engineering Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Intermediate",
+  "image": "{{uploads}}/2026/07/AI-Engineering-Training-Banner-1024x578.webp",
+  "teaser": "Learn LLMs, AI agents, RAG, APIs and AI application development.",
+  "tags": [
+   "Python",
+   "FastAPI",
+   "Docker",
+   "PyTorch",
+   "TensorFlow"
+  ]
+ },
+ {
+  "slug": "data-engineering-training-in-perungudi",
+  "title": "Data Engineering Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Data-Engineering-Training-Banner-1024x577.webp",
+  "teaser": "Master SQL, Python, ETL and data pipeline development.",
+  "tags": [
+   "PySpark",
+   "Delta Lake",
+   "Data Factory",
+   "Azure",
+   "Unity Catalog"
+  ]
+ },
+ {
+  "slug": "mlops-training-course-in-perungudi",
+  "title": "MLOps Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Advanced",
+  "image": "{{uploads}}/2026/07/MLOps-Training-Dashboard-Laptop-1024x576.webp",
+  "teaser": "Learn ML deployment, model monitoring and automation using MLOps tools.",
+  "tags": [
+   "MLflow",
+   "Docker",
+   "Kubernetes",
+   "Kubeflow",
+   "Jupyter"
+  ]
+ },
+ {
+  "slug": "python-full-stack-with-ai-training-in-perungudi",
+  "title": "Python Full Stack with AI Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Python-Full-Stack-with-AI-Training-Banner-1024x577.webp",
+  "teaser": "Develop full-stack applications using Python, Django, frontend technologies and databases.",
+  "tags": [
+   "React",
+   "Hugging Face",
+   "FastAPI",
+   "PostgreSQL",
+   "Python"
+  ]
+ },
+ {
+  "slug": "full-stack-development-training-course-in-perungudi",
+  "title": "Full Stack Development Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Full-Stack-Development-Training-1024x576.webp",
+  "teaser": "Build responsive web applications using HTML, CSS, JS and modern frameworks.",
+  "tags": [
+   "JavaScript",
+   "React",
+   "Node.js",
+   "Express",
+   "MongoDB"
+  ]
+ },
+ {
+  "slug": "playwright-training-in-perungudi",
+  "title": "Playwright Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Playwright-Training-Tech-Banner-1024x576.webp",
+  "teaser": "Learn modern web application automation using Playwright, JavaScript and TypeScript.",
+  "tags": [
+   "JavaScript",
+   "Playwright",
+   "Postman",
+   "TypeScript",
+   "Allure Report"
+  ]
+ },
+ {
+  "slug": "microsoft-fabric-training-course-in-perungudi",
+  "title": "Microsoft Fabric Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Intermediate",
+  "image": "{{uploads}}/2026/07/Microsoft-Fabric-Training-Banner-1024x577.webp",
+  "teaser": "Explore Microsoft Fabric, OneLake, Data Factory and Power BI.",
+  "tags": [
+   "Microsoft Fabric",
+   "Power BI",
+   "PySpark",
+   "Numpy",
+   "Delta Lake"
+  ]
+ },
+ {
+  "slug": "servicenow-training-course-in-perungudi",
+  "title": "ServiceNow Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/ServiceNow-Training-Tech-Banner-1024x576.webp",
+  "teaser": "Learn ServiceNow platform administration, ITSM and workflow automation.",
+  "tags": [
+   "ServiceNow",
+   "JavaScript",
+   "Postman",
+   "GitHub",
+   "Vs Code"
+  ]
+ },
+ {
+  "slug": "snowflake-training-course-in-perungudi",
+  "title": "Snowflake Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Intermediate → Advanced",
+  "image": "{{uploads}}/2026/07/Snowflake-Training-Dashboard-Banner-1024x577.webp",
+  "teaser": "Learn cloud data warehousing, SQL, Snowflake architecture and data loading.",
+  "tags": [
+   "Snowflake",
+   "Snowpark Python",
+   "Google Cloud Storage",
+   "Azure Data Lake Storage",
+   "Apache Airflow"
+  ]
+ },
+ {
+  "slug": "etl-testing-training-course-in-perungudi",
+  "title": "ETL Testing Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Intermediate",
+  "image": "{{uploads}}/2026/07/ETL-Testing-Training-Banner-1024x577.webp",
+  "teaser": "Master ETL testing, SQL validation, data migration and data quality testing.",
+  "tags": [
+   "Informatica",
+   "PyTest",
+   "Jenkins",
+   "Apache Airflow",
+   "Amazon Deequ"
+  ]
+ },
+ {
+  "slug": "selenium-testing-training-course-in-perungudi",
+  "title": "Selenium Testing Training in Perungudi",
+  "branches": [
+   "perungudi"
+  ],
+  "level": "Beginner → Intermediate",
+  "image": "{{uploads}}/2026/07/Selenium-Testing-Training-Banner-1024x577.webp",
+  "teaser": "Learn web automation testing using Selenium WebDriver, Java and TestNG.",
+  "tags": [
+   "PyTest",
+   "Jenkins",
+   "Java",
+   "Selenium",
+   "Python"
+  ]
+ },
+ {
+  "slug": "data-analytics-training-course-in-anna-nagar",
+  "title": "Data Analytics Training in Anna Nagar",
+  "branches": [
+   "anna-nagar"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Data-Analytics-Training-Banner-1024x577.webp",
+  "teaser": "Master SQL, Python, Excel and Power BI for data analysis.",
+  "tags": [
+   "Python",
+   "Excel",
+   "Power BI",
+   "Tableau",
+   "Numpy"
+  ]
+ },
+ {
+  "slug": "digital-marketing-training-in-anna-nagar",
+  "title": "Digital Marketing Course in Anna Nagar",
+  "branches": [
+   "anna-nagar"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Digital-Marketing-Training-Banner-1024x576.webp",
+  "teaser": "Master SEO, Google Ads, social media marketing and content strategy.",
+  "tags": [
+   "Google Ads",
+   "MailChimp",
+   "Canva",
+   "Ahrefs",
+   "Google Analytics"
+  ]
+ },
+ {
+  "slug": "generative-ai-training-in-anna-nagar",
+  "title": "Generative AI Training in Anna Nagar",
+  "branches": [
+   "anna-nagar"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Generative-AI-Training-Banner-1024x577.webp",
+  "teaser": "Explore LLMs, prompt engineering, RAG and AI agents using modern AI frameworks.",
+  "tags": [
+   "Python",
+   "Anthropic",
+   "Postman",
+   "Ollama",
+   "Hugging Face"
+  ]
+ },
+ {
+  "slug": "cyber-security-training-course-in-anna-nagar",
+  "title": "Cyber Security Training in Anna Nagar",
+  "branches": [
+   "anna-nagar"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Cyber-Security-Training-Banner-1024x577.webp",
+  "teaser": "Develop skills in network security, ethical hacking, and penetration testing.",
+  "tags": [
+   "Kali Linux",
+   "OWASP",
+   "Docker",
+   "Databricks",
+   "Python"
+  ]
+ },
+ {
+  "slug": "etl-testing-training-course-in-anna-nagar",
+  "title": "ETL Testing Training in Anna Nagar",
+  "branches": [
+   "anna-nagar"
+  ],
+  "level": "Beginner → Intermediate",
+  "image": "{{uploads}}/2026/07/ETL-Testing-Training-Banner-1024x577.webp",
+  "teaser": "Master ETL testing, SQL validation, data migration and data quality testing.",
+  "tags": [
+   "Informatica",
+   "PyTest",
+   "Jenkins",
+   "Apache Airflow",
+   "Amazon Deequ"
+  ]
+ },
+ {
+  "slug": "mlops-training-course-in-anna-nagar",
+  "title": "MLOps Training in Anna Nagar",
+  "branches": [
+   "anna-nagar"
+  ],
+  "level": "Advanced",
+  "image": "{{uploads}}/2026/07/MLOps-Training-Dashboard-Laptop-1024x576.webp",
+  "teaser": "Learn ML deployment, model monitoring and automation using MLOps tools.",
+  "tags": [
+   "MLflow",
+   "Docker",
+   "Kubernetes",
+   "Kubeflow",
+   "Jupyter"
+  ]
+ },
+ {
+  "slug": "data-analytics-training-course-in-sholinganallur",
+  "title": "Data Analytics Training in Sholinganallur",
+  "branches": [
+   "sholinganallur"
+  ],
+  "level": "Beginner → Intermediate",
+  "image": "{{uploads}}/2026/07/Data-Analytics-Training-Banner-1024x577.webp",
+  "teaser": "Master SQL, Python, Excel and Power BI for data analysis.",
+  "tags": [
+   "Python",
+   "Excel",
+   "Power BI",
+   "Tableau",
+   "Numpy"
+  ]
+ },
+ {
+  "slug": "generative-ai-training-in-sholinganallur",
+  "title": "Generative AI Training in Sholinganallur",
+  "branches": [
+   "sholinganallur"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Generative-AI-Training-Banner-1024x577.webp",
+  "teaser": "Explore LLMs, prompt engineering, RAG and AI agents using modern AI frameworks.",
+  "tags": [
+   "Python",
+   "Anthropic",
+   "Postman",
+   "Ollama",
+   "Hugging Face"
+  ]
+ },
+ {
+  "slug": "digital-marketing-training-course-in-sholinganallur",
+  "title": "Digital Marketing Training in Sholinganallur",
+  "branches": [
+   "sholinganallur"
+  ],
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Digital-Marketing-Training-Banner-1024x576.webp",
+  "teaser": "Master SEO, Google Ads, social media marketing and content strategy.",
+  "tags": [
+   "Google Ads",
+   "MailChimp",
+   "Canva",
+   "Ahrefs",
+   "Google Analytics"
+  ]
+ },
+ {
+  "slug": "ai-engineering-training-course-in-chennai",
+  "title": "AI Engineering Training in Chennai",
+  "branches": [],
+  "listed": false,
+  "level": "Beginner → Intermediate",
+  "image": "{{uploads}}/2026/07/AI-Engineering-Training-Banner-1024x578.webp",
+  "teaser": "Learn LLMs, AI agents, RAG, APIs and AI application development.",
+  "tags": [
+   "Python",
+   "FastAPI",
+   "Docker",
+   "PyTorch",
+   "TensorFlow"
+  ]
+ },
+ {
+  "slug": "data-analytics-training-course-in-chennai",
+  "title": "Data Analytics Training in Chennai",
+  "branches": [],
+  "listed": false,
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Data-Analytics-Training-Banner-1024x577.webp",
+  "teaser": "Master SQL, Python, Excel and Power BI for data analysis.",
+  "tags": [
+   "Python",
+   "Excel",
+   "Power BI",
+   "Tableau",
+   "Numpy"
+  ]
+ },
+ {
+  "slug": "digital-marketing-training-course-in-chennai",
+  "title": "Digital Marketing Training in Chennai",
+  "branches": [],
+  "listed": false,
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Digital-Marketing-Training-Banner-1024x576.webp",
+  "teaser": "Master SEO, Google Ads, social media marketing and content strategy.",
+  "tags": [
+   "Google Ads",
+   "MailChimp",
+   "Canva",
+   "Ahrefs",
+   "Google Analytics"
+  ]
+ },
+ {
+  "slug": "generative-ai-training-course-in-chennai",
+  "title": "Generative AI Training in Chennai",
+  "branches": [],
+  "listed": false,
+  "level": "Beginner → Advanced",
+  "image": "{{uploads}}/2026/07/Generative-AI-Training-Banner-1024x577.webp",
+  "teaser": "Explore LLMs, prompt engineering, RAG and AI agents using modern AI frameworks.",
+  "tags": [
+   "Python",
+   "Anthropic",
+   "Postman",
+   "Ollama",
+   "Hugging Face"
+  ]
+ }
+]

@@ -1,0 +1,325 @@
+{
+ "hero": {
+  "lines": [
+   "No.1 Software Training",
+   "Institute in Chennai"
+  ],
+  "where": [
+   "Perungudi",
+   "Anna Nagar",
+   "Sholinganallur"
+  ],
+  "lede": "Intellea is a Software Training Institution Helping Students and Professionals Build Successful IT Careers. We Offer Industry-Relevant Courses, Practical Training, Real-Time Projects and Placement Assistance.",
+  "button": "Book Your Free Counselling Session",
+  "stats": [
+   {
+    "value": "400",
+    "suffix": "+",
+    "word": "Placed",
+    "label": "Freshers to IT"
+   },
+   {
+    "value": "270",
+    "suffix": "+",
+    "word": "Placed",
+    "label": "Non-IT to IT"
+   },
+   {
+    "value": "120",
+    "suffix": "+",
+    "word": "Placed",
+    "label": "Career Gap"
+   }
+  ],
+  "photos": [
+   {
+    "src": "{{theme}}/assets/home/hero-class-1.webp",
+    "alt": "Learners at their laptops while a mentor helps one of them"
+   },
+   {
+    "src": "{{theme}}/assets/home/hero-class-2.webp",
+    "alt": "A trainer leading a class at Intellea"
+   },
+   {
+    "src": "{{theme}}/assets/home/hero-class-3.webp",
+    "alt": "A trainer teaching a class in front of the screen"
+   }
+  ]
+ },
+ "band": [
+  "Learn In-Demand IT Skills",
+  "Get Guidance From Experts",
+  "Gain Hands-On Experience",
+  "Build Your Career With Us"
+ ],
+ "alumni": {
+  "eyebrow": "",
+  "title": "Our <b>Alumni</b> Work at Leading Tech Companies",
+  "sub": "Our Alumni are Building Successful Careers Across the IT Industry, Working With Leading MNC Companies and Growing Startups."
+ },
+ "courses": {
+  "eyebrow": "Featured courses",
+  "title": "Explore Our Courses. Build Your Future.",
+  "sub": "Choose the Right Course, Learn From Experienced Trainers and Gain Practical Skills Through Real-Time Projects. Get the Guidance and Placement Assistance You Need to Build Your Career.",
+  "slugs": [
+   "data-analytics-training-course-in-perungudi",
+   "digital-marketing-training-in-perungudi",
+   "generative-ai-training-in-perungudi",
+   "data-science-training-course-in-perungudi",
+   "cyber-security-training-course-in-perungudi",
+   "aws-devops-training-course-in-perungudi",
+   "salesforce-training-course-in-perungudi",
+   "cloud-data-engineering-training-course-in-perungudi",
+   "ai-engineering-training-course-in-perungudi",
+   "data-engineering-training-in-perungudi",
+   "mlops-training-course-in-perungudi",
+   "python-full-stack-with-ai-training-in-perungudi",
+   "full-stack-development-training-course-in-perungudi",
+   "playwright-training-in-perungudi",
+   "microsoft-fabric-training-course-in-perungudi",
+   "servicenow-training-course-in-perungudi",
+   "snowflake-training-course-in-perungudi",
+   "etl-testing-training-course-in-perungudi",
+   "selenium-testing-training-course-in-perungudi"
+  ]
+ },
+ "method": {
+  "eyebrow": "The Intellea learning methodology",
+  "title": "From Learning the Basics to <em>Working Like a Pro</em>.",
+  "sub": "We Guide You Through a Clear, Step-By-Step Journey to Your Tech Career. By Combining Expert Teaching, Hands-on Practice, Real-World Projects, and Complete Career Support.",
+  "ends": [
+   "Foundational knowledge",
+   "Professional expertise"
+  ],
+  "steps": [
+   {
+    "title": "Clear Concept Learning",
+    "text": "Build a strong tech foundation. Our expert trainers break down complex topics into simple, step-by-step lessons so you truly understand the topics."
+   },
+   {
+    "title": "Hands-On Practice",
+    "text": "Stop just reading, start coding. Strengthen your expertise through daily coding practice, industry-standard tools, and practical assignments."
+   },
+   {
+    "title": "Real-World Projects",
+    "text": "Build your portfolio. Apply what you’ve learned by working on actual business projects that solve real industry problems, making you 100% job-ready."
+   },
+   {
+    "title": "Career Development",
+    "text": "Land your dream job. We prepare you for success with professional resume building, realistic mock interviews, communication coaching, and placement assistance."
+   }
+  ]
+ },
+ "why": {
+  "eyebrow": "Why Intellea",
+  "title": "Don’t Take Another Course. <em>Master This One.</em>",
+  "sub": "We Focus On Quality Learning, That Helps You Build Practical Skills, Create a Strong Project Portfolio and Receive the Placement Assistance You Need to Start Your IT Career.",
+  "link": "More About Why Intellea",
+  "cards": [
+   {
+    "title": "Practical From Day One.",
+    "text": "Learn by doing through hands-on practice, guided sessions and real-world exercises.",
+    "list": [
+     "Guided practical sessions",
+     "Hands‑on exercises",
+     "Real‑world problem solving"
+    ],
+    "image": {
+     "src": "{{theme}}/assets/home/why-1.webp",
+     "alt": "A trainer guiding a learner through an exercise on a laptop"
+    }
+   },
+   {
+    "title": "Learn from Experienced Trainers.",
+    "text": "Gain practical insights from experienced professionals who bring real‑world knowledge into every session.",
+    "list": [
+     "Expert‑led instruction",
+     "Industry‑relevant knowledge",
+     "Useful technical skills"
+    ],
+    "image": {
+     "src": "{{theme}}/assets/home/why-2.webp",
+     "alt": "A trainer leading a session with learners at their laptops"
+    }
+   },
+   {
+    "title": "Guidance At Every Stage.",
+    "text": "Progress with trainer guidance, structured learning resources and dedicated doubt‑clearing support.",
+    "list": [
+     "Trainer guidance",
+     "Structured course materials",
+     "Continuous learning assistance"
+    ],
+    "image": {
+     "src": "{{theme}}/assets/home/why-3.webp",
+     "alt": "A trainer talking with a group of learners around a table"
+    }
+   },
+   {
+    "title": "Prepare For What’s Next.",
+    "text": "Strengthen your portfolio, develop interview skills and prepare for professional opportunities.",
+    "list": [
+     "Portfolio development",
+     "Interview preparation",
+     "Career and placement assistance"
+    ],
+    "image": {
+     "src": "{{theme}}/assets/home/why-4.webp",
+     "alt": "A trainer presenting a professional development session"
+    }
+   }
+  ]
+ },
+ "experience": {
+  "eyebrow": "The Intellea Learning Experience",
+  "title": "Theory Sets the Foundation. <em>Practice Builds the Future.</em>",
+  "photo": {
+   "src": "{{uploads}}/2026/11/WhatsApp-Image-2026-11-11-at-12.04.53-PM-576x1024.jpeg",
+   "alt": "Learners working on laptops in an Intellea classroom while a mentor guides them"
+  },
+  "label": "Learning beyond theory",
+  "skills": [
+   "Python",
+   "Data & AI",
+   "Cloud"
+  ],
+  "code": "<code><span class=\"v\">project</span> <span class=\"o\">=</span> {\n    <span class=\"k\">\"concepts\"</span>: <span class=\"s\">\"understood\"</span>,\n    <span class=\"k\">\"skills\"</span>: <span class=\"s\">\"applied\"</span>,\n    <span class=\"k\">\"projects\"</span>: <span class=\"s\">\"developed\"</span>,\n    <span class=\"k\">\"progress\"</span>: <span class=\"s\">\"measurable\"</span>\n}</code>",
+  "kicker": "A structured path to professional growth",
+  "heading": "Learn with Purpose. Build with Confidence.",
+  "text": "Every stage of the Intellea learning experience is designed to connect knowledge with meaningful application.",
+  "points": [
+   {
+    "stage": "Learn",
+    "title": "Expert-Led Education",
+    "text": "Develop a strong technical foundation through structured learning programs led by experienced industry experts."
+   },
+   {
+    "stage": "Apply",
+    "title": "Practical Skill Development",
+    "text": "Strengthen your understanding through guided labs, technical exercises and applied problem-solving."
+   },
+   {
+    "stage": "Build",
+    "title": "Industry-Oriented Projects",
+    "text": "Build applications, data solutions and AI-powered solutions that demonstrate your technical knowledge and practical abilities."
+   }
+  ],
+  "cta": "Explore Our Programs"
+ },
+ "lms": {
+  "eyebrow": "Inside the Intellea LMS",
+  "title": "Learn Smarter with Your <b>AI Learning Partner.</b>",
+  "sub": "Your AI Trainer Will Guide You Through Every Module in Real-Time. Afterward, This Platform is Your Dedicated Space to Practice, Review, and Get Expert Help Whenever You Need It.",
+  "poster": "{{theme}}/assets/video/intellea-lms-poster.webp",
+  "sources": [
+   {
+    "src": "{{theme}}/assets/video/intellea-lms-720.mp4",
+    "media": "(min-width: 761px)"
+   },
+   {
+    "src": "{{theme}}/assets/video/intellea-lms-480.mp4",
+    "media": ""
+   }
+  ],
+  "chapters": [
+   {
+    "at": 25,
+    "name": "Live classes",
+    "time": "0:25"
+   },
+   {
+    "at": 33,
+    "name": "Quizzes & assessments",
+    "time": "0:33"
+   },
+   {
+    "at": 40,
+    "name": "The Coding Arena",
+    "time": "0:40"
+   },
+   {
+    "at": 49,
+    "name": "Intelli, your AI tutor",
+    "time": "0:49"
+   },
+   {
+    "at": 69,
+    "name": "Progress you can see",
+    "time": "1:09"
+   },
+   {
+    "at": 77,
+    "name": "Certifications",
+    "time": "1:17"
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Learn from experts",
+  "title": "Guidance From People Who <em>Know the Work.</em>",
+  "sub": "Good Mentors Make Learning the Hard Stuff Feel Easy. Learn From Real Experts in the Field, Ask Your Questions, and Get Helpful Feedback as You Improve.",
+  "photo": {
+   "src": "{{theme}}/assets/home/mentor-1.webp",
+   "alt": "An Intellea mentor looking over a learner's work as she types at her laptop in class"
+  },
+  "points": [
+   {
+    "title": "Industry‑relevant teaching",
+    "text": "Current tools, real workflows and practical examples."
+   },
+   {
+    "title": "Room to ask, try and improve",
+    "text": "Open discussions, doubt clearing and actionable feedback."
+   },
+   {
+    "title": "Support beyond the classroom",
+    "text": "Keep learning between sessions with Intelli AI assistance."
+   }
+  ]
+ },
+ "success": {
+  "eyebrow": "Reviews & Testimonials",
+  "title": "Success in Their <b>Own Words</b>",
+  "sub": "We Love Hearing From Our Learners. Take a Look at Their Video Stories and Read Our Google Reviews to See How We’ve Helped Them Grow.",
+  "offerTitle": "The Day the Hard Work <em>Pays Off</em>.",
+  "offerCta": "Your Day Could Be Next"
+ },
+ "placed": {
+  "eyebrow": "Proudly placed",
+  "title": "Our learners, now at <b>leading companies</b>",
+  "sub": "Recent Intellea learners and the offers they earned."
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Good Questions. <em>Clear Answers.</em>",
+  "sub": "Every New Beginning Comes with Questions. Here are a Few We Hear Most Often.",
+  "ask": "Ask Us Anything",
+  "items": [
+   {
+    "q": "What makes Intellea different from other training institutes?",
+    "a": "<p>We focus on real work, not just theory. You learn by building live, industry-level projects alongside expert mentors. This ensures you graduate truly job-ready, not just course-ready.</p>"
+   },
+   {
+    "q": "Do you provide placement support, and how does it work?",
+    "a": "<p>Yes, absolutely. We offer end-to-end career support. This includes personalized resume building, mock interviews, and direct job referrals to our hiring partners to help you land your role.</p>"
+   },
+   {
+    "q": "Will the Intellea certification actually help me get shortlisted?",
+    "a": "<p>Yes, Our certifications are industry-recognized and highly valued by employers because they prove you have hands-on, practical skills not just textbook knowledge.</p>"
+   },
+   {
+    "q": "I have no prior IT experience. Can I still succeed and get placed?",
+    "a": "<p>100% yes. Most of our top-placed students started as beginners. Our step-by-step curriculum and dedicated mentors are specifically designed to guide you from the basics to a professional level.</p>"
+   },
+   {
+    "q": "What if I fall behind or need extra help during the course?",
+    "a": "<p>You are never left alone. We provide dedicated mentor support, regular doubt-clearing sessions, and a collaborative learning community to ensure every single student succeeds.</p>"
+   }
+  ]
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees and placement assistance.",
+  "button": "Book a free counselling session"
+ }
+}

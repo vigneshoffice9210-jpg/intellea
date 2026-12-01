@@ -1,0 +1,723 @@
+{
+ "slug": "digital-marketing-training-course-in-sholinganallur",
+ "title": "Digital Marketing Training in Sholinganallur",
+ "h1": "AI-Powered Digital Marketing <em>Training</em> in Sholinganallur",
+ "points": [
+  "<b>Build Your Dream Future</b> at the Best Digital Marketing Training Institute.",
+  "We Offer Flexible Timings to Match Your Busy Life.",
+  "Get Hands-on Practical Training, and <b>We’ll Help You Get Placed. </b>",
+  "Gain Hands-on Corporate <b>Exposure With a Paid Internship.</b>"
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{uploads}}/2026/10/Digital-Marketing-AI-Brochure-Career-Ready.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "Digital Marketing training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "Google Ads",
+   "svg": ""
+  },
+  {
+   "name": "Canva",
+   "svg": ""
+  },
+  {
+   "name": "MailChimp",
+   "svg": ""
+  },
+  {
+   "name": "Ahrefs",
+   "svg": ""
+  },
+  {
+   "name": "Google Analytics",
+   "svg": ""
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20Digital%20Marketing%20Training%20in%20Sholinganallur%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the Digital Marketing Course in Sholinganallur",
+  "sub": "",
+  "paras": [
+   "Our Digital Marketing Course in Sholinganallur uses a live case-study approach for students, freshers, and working professionals. Instead of basic theory, you will step into the role of a marketing manager for a real brand. Starting with fundamentals, you will execute hands-on campaigns in SEO, Google Ads, social media, email, and analytics to boost online visibility and generate quality leads. Through instructor-led sessions, you will solve real business problems, track performance, and optimize strategies. Expert mentors will guide your progress with practical assignments and dedicated doubt-clearing sessions. Finally, you will transition from learning to earning with tailored resume building, mock interviews, and career resources. Upon completing your live client projects, you will earn an industry-recognized certificate and receive dedicated placement assistance to confidently launch your digital marketing career."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "Digital Marketing training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start with digital marketing fundamentals, no prior experience required. Learn step by step and build confidence in SEO, social media marketing, content creation, and online advertising."
+   },
+   {
+    "title": "Level Up Your Marketing Skills",
+    "text": "Learn keyword research, Google Ads, social media campaigns, email marketing, and analytics to strengthen your existing marketing skills."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Develop practical digital marketing skills through hands-on projects and explore new career opportunities in SEO, performance marketing, content marketing, and digital marketing analytics."
+   },
+   {
+    "title": "Anyone Ready to Learn Digital Marketing",
+    "text": "Work on real-world projects, explore industry-relevant tools, and learn to improve online visibility, generate leads, optimize campaigns, and measure marketing performance."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "Digital Marketing Training in Sholinganallur Curriculum",
+  "sub": "Build job-ready digital marketing skills in SEO, social media marketing, Google Ads, email automation, and performance optimization. Learn through hands-on projects and build working applications for your GitHub portfolio.",
+  "phases": [
+   {
+    "name": "PHASE 01 · DIGITAL MARKETING FOUNDATIONS & AI READINESS",
+    "modules": [
+     {
+      "no": "01",
+      "title": "Digital Marketing Fundamentals & The AI Landscape",
+      "summary": "Understand core marketing principles, customer psychology, and how AI is reshaping the digital marketing landscape.",
+      "topics": [
+       "Marketing funnels, KPIs, and ROI measurement.",
+       "Evolution of AI in digital marketing and the MarTech stack.",
+       "AI-assisted customer persona development and segmentation.",
+       "Traditional marketing vs. AI-driven marketing models.",
+       "Ethical AI, data privacy, and copyright compliance.",
+       "Introduction to prompt engineering for marketers."
+      ],
+      "level": "Beginner",
+      "build": "Build: An AI-assisted, data-backed digital marketing strategy document for a sample brand."
+     },
+     {
+      "no": "02",
+      "title": "Website Development & Conversion Rate Optimization (CRO)",
+      "summary": "Build, manage, and optimize high-converting websites using modern CMS platforms and AI-driven analytics.",
+      "topics": [
+       "WordPress/Webflow fundamentals and site architecture.",
+       "UI/UX principles and mobile-first responsive design.",
+       "Landing page psychology and call-to-action (CTA) optimization.",
+       "Core Web Vitals, site speed, and technical performance.",
+       "AI-powered A/B testing and multivariate testing.",
+       "Heatmap analysis and user session recording interpretation."
+      ],
+      "level": "Beginner",
+      "build": "Build: A high-converting landing page with AI-generated copy variations and heatmap tracking."
+     },
+     {
+      "no": "03",
+      "title": "Search Engine Optimization (SEO) & Generative Engine Optimization (GEO)",
+      "summary": "Master traditional organic search tactics and adapt strategies for modern AI-powered search experiences.",
+      "topics": [
+       "Advanced keyword research, search intent, and topic clustering.",
+       "On-page SEO and technical SEO (sitemaps, canonical tags, redirects).",
+       "Off-page SEO, digital PR, and high-quality link-building strategies.",
+       "Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO).",
+       "Structured data, schema markup, and rich snippet optimization.",
+       "Comprehensive SEO auditing using AI-driven tools."
+      ],
+      "level": "Intermediate",
+      "build": "Build: A full-scale SEO/GEO audit with implemented optimizations to rank a target webpage for AI search visibility."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 02 · AI-DRIVEN CONTENT, PAID MEDIA & SOCIAL GROWTH",
+    "modules": [
+     {
+      "no": "04",
+      "title": "AI-Powered Content Marketing & Copywriting",
+      "summary": "Leverage Generative AI to create scalable, high-quality, and brand-aligned content across multiple marketing channels.",
+      "topics": [
+       "Developing content strategies and editorial calendars.",
+       "Advanced prompt engineering for long-form and short-form content.",
+       "AI copywriting, human-in-the-loop editing, and fact-checking.",
+       "AI video script generation and content repurposing workflows.",
+       "Customizing AI models to match specific brand voices.",
+       "Content performance tracking and iterative optimization."
+      ],
+      "level": "Intermediate",
+      "build": "Build: A 30-day AI-optimized content calendar with a published cluster of SEO-friendly blog posts and social assets."
+     },
+     {
+      "no": "05",
+      "title": "Performance Marketing & AI Ad Bidding (Google & Meta)",
+      "summary": "Run, manage, and scale paid advertising campaigns using AI-driven bidding and advanced audience targeting.",
+      "topics": [
+       "Google Ads and Meta Ads account architecture.",
+       "AI bidding strategies (tCPA, tROAS, Maximize Conversions).",
+       "Advanced audience segmentation and lookalike modeling.",
+       "Conversion tracking, pixel setup, and GA4 integration.",
+       "Performance Max and Meta Advantage+ campaign management.",
+       "AI-assisted ad creative testing and dynamic creative optimization (DCO)."
+      ],
+      "level": "Intermediate",
+      "build": "Build: A simulated Google Ads lead-generation campaign with AI-optimized bidding and GA4 conversion tracking."
+     },
+     {
+      "no": "06",
+      "title": "Social Media Marketing & Influencer Analytics",
+      "summary": "Drive brand engagement and community growth using data-backed social media and influencer marketing strategies.",
+      "topics": [
+       "Platform-specific algorithm decoding (Instagram, LinkedIn, YouTube).",
+       "Short-form video strategy (Reels, Shorts, TikToks) and hooks.",
+       "AI tools for influencer identification and vetting.",
+       "Community management, social listening, and sentiment analysis.",
+       "Meta Conversions API (CAPI) and server-side tracking basics.",
+       "Social media ROI measurement and attribution."
+      ],
+      "level": "Intermediate",
+      "build": "Build: A 4-week Instagram Reels campaign complete with an AI-generated influencer outreach and collaboration plan."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 03 · MARKETING AUTOMATION, DATA & AI ENGINEERING BASICS",
+    "modules": [
+     {
+      "no": "07",
+      "title": "Email Marketing, CRM & Workflow Automation",
+      "summary": "Build automated, personalized customer journeys using modern CRM and email marketing automation platforms.",
+      "topics": [
+       "List building, consent management, and deliverability best practices.",
+       "Advanced email segmentation and dynamic personalization.",
+       "Designing automated workflows (welcome series, abandoned cart).",
+       "CRM fundamentals (HubSpot/Salesforce) and pipeline management.",
+       "Predictive lead scoring models and behavioral triggers.",
+       "A/B testing for subject lines, content, and send-time optimization."
+      ],
+      "level": "Advanced",
+      "build": "Build: A multi-step automated email nurture sequence integrated with a functional CRM lead-scoring pipeline."
+     },
+     {
+      "no": "08",
+      "title": "Marketing Data Analytics & Visualization",
+      "summary": "Transform raw marketing data into actionable, visual insights using advanced analytics and business intelligence tools.",
+      "topics": [
+       "GA4 advanced event tracking and custom dimensions.",
+       "Google Tag Manager (GTM) setup and trigger management.",
+       "UTM parameter frameworks and multi-touch attribution modeling.",
+       "Building interactive dashboards in Looker Studio.",
+       "Customer Acquisition Cost (CAC) and Lifetime Value (CLV) analysis.",
+       "Introduction to predictive analytics for marketing forecasting."
+      ],
+      "level": "Advanced",
+      "build": "Build: An interactive, real-time marketing performance dashboard in Looker Studio connecting GA4 and Meta Ads data."
+     },
+     {
+      "no": "09",
+      "title": "Introduction to AI Engineering for Marketers (MarTech)",
+      "summary": "Bridge the gap between marketing and software engineering by learning foundational AI development and automation skills.",
+      "topics": [
+       "Python basics for marketing data manipulation (Pandas).",
+       "No-code/low-code API integrations (Zapier, Make, n8n).",
+       "Understanding Large Language Models (LLMs) and their APIs.",
+       "Building simple rule-based and AI chatbots for lead capture.",
+       "Web scraping fundamentals for competitor and market analysis.",
+       "Data cleaning, preparation, and structuring for AI models."
+      ],
+      "level": "Advanced",
+      "build": "Build: A no-code/low-code AI chatbot embedded on a website to automatically capture, qualify, and route leads to a CRM."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 04 · ADVANCED AI ENGINEERING, REAL-WORLD DEPLOYMENT & CAPSTONE",
+    "modules": [
+     {
+      "no": "10",
+      "title": "Advanced AI Engineering: RAG & Marketing Agents",
+      "summary": "Deploy advanced AI solutions like Retrieval-Augmented Generation (RAG) to enhance customer experience and internal productivity.",
+      "topics": [
+       "Understanding RAG architecture and its marketing applications.",
+       "Vector databases for storing and retrieving marketing content.",
+       "Building custom AI marketing assistants for sales enablement.",
+       "Automating weekly reporting with autonomous AI agents.",
+       "API security, data privacy, and guardrails in enterprise AI.",
+       "Prompt chaining for complex, multi-step marketing workflows."
+      ],
+      "level": "Expert",
+      "build": "Build: A RAG-powered internal marketing knowledge base or customer-facing FAQ agent using LangChain or a no-code platform."
+     },
+     {
+      "no": "11",
+      "title": "Programmatic Advertising & Predictive Marketing Engineering",
+      "summary": "Leverage machine learning models to forecast trends, automate ad buying, and maximize return on ad spend (ROAS).",
+      "topics": [
+       "Programmatic advertising ecosystems and Real-Time Bidding (RTB).",
+       "Predictive customer churn modeling and retention strategies.",
+       "Dynamic Creative Optimization (DCO) at scale.",
+       "Marketing Mix Modeling (MMM) for budget allocation.",
+       "Privacy-first tracking: Server-side tagging and Google Consent Mode.",
+       "Integrating machine learning APIs into existing marketing stacks."
+      ],
+      "level": "Expert",
+      "build": "Build: A predictive lead-scoring model using historical campaign data to automatically optimize ad spend allocation."
+     },
+     {
+      "no": "12",
+      "title": "Capstone Project, Portfolio Development & Career Launch",
+      "summary": "Synthesize all learned skills into a comprehensive, deployable marketing engineering solution and prepare for the job market.",
+      "topics": [
+       "End-to-end AI-driven campaign architecture and deployment.",
+       "Professional portfolio building and case study documentation.",
+       "Navigating career paths: In-house MarTech, agency, or freelancing.",
+       "Technical interview preparation for AI marketing roles.",
+       "Resume optimization using AI tools and LinkedIn branding.",
+       "Establishing a continuous learning framework for emerging AI tech."
+      ],
+      "level": "Expert",
+      "build": "Build: A complete, deployed \"AI-Driven Marketing Growth System\" with a live dashboard, and automation workflows."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our Digital Marketing Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "Google Ads",
+    "svg": ""
+   },
+   {
+    "name": "Canva",
+    "svg": ""
+   },
+   {
+    "name": "MailChimp",
+    "svg": ""
+   },
+   {
+    "name": "Ahrefs",
+    "svg": ""
+   },
+   {
+    "name": "Google Analytics",
+    "svg": ""
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with Digital Marketing Training in Sholinganallur",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "AI-Optimized E-commerce Conversion & Analytics Dashboard",
+    "text": "Build a comprehensive Looker Studio dashboard integrated with GA4 and Meta Ads to track e-commerce sales, cart abandonment rates, and return on ad spend. This project solves the business problem of unclear marketing ROI by providing real-time, automated insights into which ad campaigns actually drive profitable product purchases."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Automated B2B Lead Capture & CRM Nurture Workflow",
+    "text": "Develop an automated lead capture system using an AI chatbot and Zapier to instantly qualify website visitors and route them into a HubSpot CRM pipeline. This addresses the critical business problem of losing potential B2B clients due to slow response times by ensuring every inquiry receives immediate, personalized follow-up."
+   },
+   {
+    "tag": "Project 3",
+    "title": "Local SEO & AI Reputation Management Campaign",
+    "text": "Create a hyper-local search optimization strategy using Google Business Profile and Ahrefs to dominate local map pack rankings and manage online reputation. This project solves the real-world problem of local businesses losing foot traffic and phone calls to higher-ranking competitors by improving search visibility and automating responses."
+   },
+   {
+    "tag": "Project 4",
+    "title": "GEO-Optimized Content Cluster for SaaS Lead Generation",
+    "text": "Design a comprehensive content cluster optimized for Generative Engine Optimization (GEO) using SurferSEO and SEMrush to capture AI-driven search traffic. This addresses the growing business problem of SaaS companies losing organic visibility to AI search overviews by structuring content to be directly cited and featured by AI engines."
+   },
+   {
+    "tag": "Project 5",
+    "title": "Data-Driven Social Media & Influencer ROI Campaign",
+    "text": "Launch a data-driven social media campaign using Meta Business Suite and influencer analytics platforms to track exact sales conversions from creator partnerships. This project solves the common business problem of D2C brands wasting ad budgets on influencers who generate vanity metrics instead of actual product revenue."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your Course Trainers",
+  "title": "Guidance From Trainers With Real-World Experience",
+  "sub": "",
+  "items": [
+   {
+    "photo": "{{uploads}}/2026/11/wmremove-transformed-300x280.webp",
+    "name": "Pooja",
+    "role": "Digital Marketing Mentor",
+    "bio": "Pooja is an industry expert and digital marketing mentor specializing in social media strategy, content marketing, and brand storytelling with Meta Business Suite, Canva, and HubSpot. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Social Media",
+     "Content Marketing",
+     "Content Creation",
+     "SEO",
+     "ORM",
+     "Canva",
+     "HubSpot"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/06/dnaxiby3zy9eiabmqd5v-300x278.jpg",
+    "name": "Afreen",
+    "role": "Digital Marketing Mentor",
+    "bio": "Meet Afreen, a digital marketing expert specializing in SEO, Google Ads, and performance marketing. With deep proficiency in GA4, GSC, GTM, and Keyword Planner, she guides you through hands‑on, real‑world campaigns to build practical skills that actually work.",
+    "tags": [
+     "SEO",
+     "SMO",
+     "Social Media Marketing",
+     "Google & Meta Ads",
+     "Google Analytics 4",
+     "Google Search Console"
+    ]
+   }
+  ]
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "Digital Marketing Course Certification",
+  "sub": "",
+  "image": "{{theme}}/assets/certificate/intellea-certificate.webp",
+  "name": "Digital Marketing",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "Digital Marketing Training Placement Assistance",
+  "sub": "Digital Marketing Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "Skills You’ll Gain from Digital Marketing Training in Sholinganallur",
+  "title": "By the end, you can do this",
+  "items": [
+   "Develop digital marketing strategies based on business goals, target audiences, and measurable KPIs.",
+   "Create user-friendly landing pages and optimize websites to improve user experience and conversions.",
+   "Measure campaign performance using CTR, CPC, CPL, CAC, conversion rate, and ROAS metrics.",
+   "Use AI tools for content research, campaign planning, reporting, and marketing workflow automation.",
+   "Create social media content calendars, manage social media platforms, and execute Instagram Reels campaigns.",
+   "Build Facebook and Instagram advertising campaigns, target relevant audiences, test creatives, and optimize results.",
+   "Develop SEO-friendly blogs, social media posts, email content, advertisements, and persuasive landing page copy.",
+   "Set up email marketing campaigns, audience segmentation, automated workflows, and CRM-based lead follow-ups.",
+   "Analyze website traffic, user behavior, and conversions using Google Analytics 4, and Google Search Console.",
+   "Build a digital marketing portfolio and develop practical skills for digital marketing jobs, freelancing, and agency work."
+  ]
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "Digital Marketing Executive",
+    "text": "Execute digital marketing campaigns, manage online channels, and support SEO, and content marketing,"
+   },
+   {
+    "title": "SEO Specialist",
+    "text": "Conduct keyword research, optimize website content, perform SEO audits, and improve organic search visibility."
+   },
+   {
+    "title": "Social Media Marketing Specialist",
+    "text": "Plan social media content, manage brand accounts, create campaigns, and analyze audience engagement."
+   },
+   {
+    "title": "Google Ads / PPC Specialist",
+    "text": "Manage paid advertising campaigns, optimize budgets, track conversions, and improve return on ad spend."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "Digital Marketing Executive",
+     "₹2–4 LPA",
+     "₹4–7 LPA",
+     "₹7–12+ LPA"
+    ],
+    [
+     "SEO Specialist",
+     "₹2.5–4 LPA",
+     "₹4–8 LPA",
+     "₹8–15+ LPA"
+    ],
+    [
+     "Social Media Marketing Specialist",
+     "₹2.5–4.5 LPA",
+     "₹4–8 LPA",
+     "₹8–14+ LPA"
+    ],
+    [
+     "Google Ads / PPC Specialist",
+     "₹3–5 LPA",
+     "₹5–10 LPA",
+     "₹10–18+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "Video stories",
+  "title": "Hear it from our learners",
+  "sub": "Real learners on what changed for them after Intellea."
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "Proudly placed",
+  "title": "Our learners, now at <b>leading companies</b>",
+  "sub": "Recent Intellea learners and the offers they earned.",
+  "items": [
+   {
+    "src": "{{theme}}/assets/home/placed-23.webp",
+    "alt": "Arun Kumar, Digital Marketer, placed at Zoho (6 LPA)",
+    "name": "Arun Kumar",
+    "role": "Digital Marketer",
+    "company": "Zoho",
+    "package": "6 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-24.webp",
+    "alt": "Divya S, Digital Marketer, placed at Accenture (7 LPA)",
+    "name": "Divya S",
+    "role": "Digital Marketer",
+    "company": "Accenture",
+    "package": "7 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-25.webp",
+    "alt": "Harini M, Digital Marketer, placed at Siemens (9 LPA)",
+    "name": "Harini M",
+    "role": "Digital Marketer",
+    "company": "Siemens",
+    "package": "9 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-26.webp",
+    "alt": "Karthik Raj, Digital Marketer, placed at Oracle (8 LPA)",
+    "name": "Karthik Raj",
+    "role": "Digital Marketer",
+    "company": "Oracle",
+    "package": "8 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-27.webp",
+    "alt": "Nithya R, Digital Marketer, placed at Tech Mahindra (5.5 LPA)",
+    "name": "Nithya R",
+    "role": "Digital Marketer",
+    "company": "Tech Mahindra",
+    "package": "5.5 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-28.webp",
+    "alt": "Priya Sharma, Digital Marketing Executive, placed at Infosys (5 LPA)",
+    "name": "Priya Sharma",
+    "role": "Digital Marketing Executive",
+    "company": "Infosys",
+    "package": "5 LPA"
+   },
+   {
+    "src": "{{theme}}/assets/home/placed-29.webp",
+    "alt": "Sanjay Kumar, Digital Marketer, placed at Caterpillar (6.5 LPA)",
+    "name": "Sanjay Kumar",
+    "role": "Digital Marketer",
+    "company": "Caterpillar",
+    "package": "6.5 LPA"
+   }
+  ]
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the Digital Marketing Course in Sholinganallur",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for Digital Marketing Training in Sholinganallur?",
+    "a": "<p>Intellea delivers industry-aligned, hands-on digital marketing training with real-world projects and expert mentorship in Sholinganallur. You will gain job-ready skills in SEO, AI-driven marketing, and analytics, backed by our 100% placement support guarantee.</p>"
+   },
+   {
+    "q": "What is the fee for the Digital Marketing course?",
+    "a": "<p>The course is affordably priced with flexible EMI options and exclusive early-bird discounts to suit every student's budget. Please contact our course advisor directly for the latest, detailed fee structure and ongoing scholarship offers.</p>"
+   },
+   {
+    "q": "Who will train me in Digital Marketing?",
+    "a": "<p>You will be trained by seasoned industry professionals like Afreen and Pooja, who specialize in SEO, GA4, Meta Ads, and performance marketing. They bring real-world campaign experience and provide personalized, practical guidance throughout your entire learning journey.</p>"
+   },
+   {
+    "q": "What training modes are available?",
+    "a": "<p>We offer highly flexible training modes, including interactive live online classes and offline classroom sessions at our Sholinganallur center. You can easily choose weekday or weekend batches that perfectly align with your personal or professional schedule.</p>"
+   },
+   {
+    "q": "What practical projects will I work on?",
+    "a": "<p>You will build a strong portfolio with live projects like SEO audits, AI search optimization, Google Ads lead generation, and Instagram Reels campaigns. Additionally, you will create automated email workflows and comprehensive marketing analytics dashboards using GA4 and Looker Studio.</p>"
+   },
+   {
+    "q": "How long does the Digital Marketing course take?",
+    "a": "<p>The comprehensive curriculum typically spans 3 to 4 months, depending on your chosen batch type and individual learning pace. This duration ensures thorough coverage of all 12 modules while allowing ample time for hands-on, practical application.</p>"
+   },
+   {
+    "q": "What if I miss a training session?",
+    "a": "<p>All sessions are recorded and uploaded to our AI-powered student learning portal for you to review at your absolute convenience. You can also attend a makeup class with another batch or schedule one-on-one doubt-clearing sessions with our expert trainers.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance?",
+    "a": "<p>Yes, we provide end-to-end placement assistance, including personalized resume building, mock interviews, and direct job referrals. Our strong network of hiring partners in Sholinganallur actively recruits our certified, project-ready digital marketing graduates.</p>"
+   },
+   {
+    "q": "Is a Digital Marketing certification worth it?",
+    "a": "<p>Absolutely, our industry-recognized certification validates your practical, hands-on marketing skills directly to top employers. It significantly boosts your resume, giving you a strong competitive edge in today’s fast-growing, AI-integrated digital job market.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor?",
+    "a": "<p>You can directly call our course advisor at <a href=\"tel:+917448848481\">+91 74488 48481</a> for immediate assistance and personalized batch guidance. Alternatively, share your queries via email at <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a> or book a free counseling session on our official website.</p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "data-analytics-training-course-in-sholinganallur",
+   "generative-ai-training-in-sholinganallur"
+  ],
+  "all": "See all 3 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

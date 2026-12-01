@@ -1,0 +1,202 @@
+{
+ "hero": {
+  "eyebrow": "The future starts here",
+  "title": "Meet the Minds <em>Shaping Tomorrow</em>",
+  "sub": "Get inspired by learners who are embracing AI, exploring emerging technologies, and building skills for tomorrow's careers.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-hero-guidance.webp",
+   "alt": "Three Intellea learners talking through an idea at a table"
+  },
+  "secondary": "Explore What's Possible"
+ },
+ "notes": {
+  "eyebrow": "",
+  "title": "Inspiring Journeys. Limitless Possibilities.",
+  "sub": "Explore real learning experiences from students preparing to make their mark in an AI-powered world.",
+  "items": [
+   {
+    "text": "The Python and machine-learning sessions finally clicked, because we built models instead of just watching slides.",
+    "initials": "KR",
+    "name": "Karthik Raja",
+    "course": "Data Science"
+   },
+   {
+    "text": "Spring Boot and REST APIs stopped being buzzwords once I shipped a working service I could explain end to end.",
+    "initials": "SK",
+    "name": "Sandeep Kumar",
+    "course": "Java Developer"
+   },
+   {
+    "text": "Structured, practical and close to what the job actually asks for. The mentor feedback loop kept me moving.",
+    "initials": "DS",
+    "name": "Deepika Sri",
+    "course": "ETL Testing"
+   },
+   {
+    "text": "Deploying to a real cloud environment was the confidence jump I needed before interviews.",
+    "initials": "AM",
+    "name": "Arjun Menon",
+    "course": "Cloud Engineering"
+   },
+   {
+    "text": "Coming from a non-IT background, the small batches meant I never got left behind.",
+    "initials": "PM",
+    "name": "Priyadharshini M",
+    "course": "Cloud & Data"
+   },
+   {
+    "text": "The Work & Learn approach helped me connect concepts with practical business use cases, especially in cloud workflows and automation.",
+    "initials": "NB",
+    "name": "Naveen Balaji",
+    "course": "Cloud Data"
+   },
+   {
+    "text": "The learning path was clear, hands-on and career focused. I liked the way mentors connected AI tools with real project implementation.",
+    "initials": "SR",
+    "name": "Sneha Ramesh",
+    "course": "AI Program"
+   },
+   {
+    "text": "Portfolio tasks, mock interviews and project reviews gave me confidence to explain my skills better during interviews.",
+    "initials": "VA",
+    "name": "Vignesh Anand",
+    "course": "Data Engineering"
+   },
+   {
+    "text": "Intellea gave me a structured path from learning basics to building real-time projects. The mentoring support was very useful.",
+    "initials": "FN",
+    "name": "Fathima Noor",
+    "course": "Cloud & Data"
+   },
+   {
+    "text": "Good balance of technical training, career guidance and project exposure. The sessions felt practical and industry oriented.",
+    "initials": "RK",
+    "name": "Ranjith Kumar",
+    "course": "Software Development"
+   }
+  ]
+ },
+ "videos": {
+  "eyebrow": "Video stories",
+  "title": "Hear it from our learners",
+  "sub": "Real learners on what changed for them after Intellea.",
+  "items": [
+   {
+    "yt": "X_uzk_T7PgE",
+    "name": "Intellea learner",
+    "line": "Why I chose Intellea for Data Engineering"
+   },
+   {
+    "yt": "ldqxx10pS4Q",
+    "name": "Sudesh Kumar",
+    "line": "From B.Tech IT graduate to Data Engineering"
+   },
+   {
+    "yt": "xBke4qbz1N0",
+    "name": "Hari",
+    "line": "From a career gap to practical learning"
+   },
+   {
+    "yt": "nPObV6MFeTI",
+    "name": "Rahim Basha",
+    "line": "From AI/ML student to internship"
+   },
+   {
+    "yt": "eaTXil6wDMw",
+    "name": "Muruga Vignesh",
+    "line": "From zero coding to an IT internship"
+   },
+   {
+    "yt": "7cey4aHE2W4",
+    "name": "Uma",
+    "line": "From BCA graduate to a Data Science & AI career"
+   },
+   {
+    "yt": "DFVLyD8c8uY",
+    "name": "Yasin Raj",
+    "line": "From AI learner to AI builder"
+   },
+   {
+    "yt": "vlA9z9nVNxg",
+    "name": "Johnson",
+    "line": "From aspiring IT professional to intern"
+   },
+   {
+    "yt": "V_sNJqTqUGU",
+    "name": "Fiona & Riona",
+    "line": "Twin sisters who chose Intellea for AI"
+   },
+   {
+    "yt": "37WkwMJpUqc",
+    "name": "Vijay",
+    "line": "From confused fresher to a 9 LPA placement"
+   },
+   {
+    "yt": "TDD65QczBCo",
+    "name": "Swetha",
+    "line": "From engineering graduate to IT professional"
+   },
+   {
+    "yt": "KCkaV2tKwmc",
+    "name": "Gunalesh",
+    "line": "From ECE graduate to IT professional"
+   },
+   {
+    "yt": "39pYo3k_UMU",
+    "name": "Mirthul",
+    "line": "Placed after the Data Analytics course"
+   },
+   {
+    "yt": "yjp-zeptgvQ",
+    "name": "Mahesh",
+    "line": "Placed at ₹5.5 LPA in Digital Marketing"
+   }
+  ]
+ },
+ "quotes": {
+  "eyebrow": "In their words",
+  "title": "Learning that translated into confidence",
+  "sub": "Longer reflections from learners across our Data, AI, Java and full-stack tracks.",
+  "items": [
+   {
+    "text": "My experience with the Data Science course at Intellea was excellent. The trainers covered Python, machine learning concepts and real-time case studies in a very understandable way. The project-based sessions gave me practical knowledge and the confidence to explain my work in interviews.",
+    "name": "Jeevitha V",
+    "course": "Data Science"
+   },
+   {
+    "text": "I completed my Java Developer course at Intellea. The real-time training helped me understand programming concepts clearly and apply them with confidence. Core Java, Spring Boot and REST APIs all clicked because we were building, not just watching.",
+    "name": "Mahendran Gunabalan",
+    "course": "Java Developer"
+   },
+   {
+    "text": "The ETL Testing training was well structured, practical and aligned with real-time industry requirements. Trainers explained complex topics in a clear, professional way, and the mentor guidance kept me consistent throughout.",
+    "name": "Mohammed Irfan",
+    "course": "ETL Testing"
+   },
+   {
+    "text": "The program gave me strong exposure to core Java, Spring Boot, REST APIs and project-based learning. Looking back, it was a genuinely valuable investment in my career. I walked away with a portfolio, not just notes.",
+    "name": "Hazara Shafeeqa",
+    "course": "Java Developer"
+   },
+   {
+    "text": "Intellea gave me a structured path from learning the basics to building real-time projects. The mentoring support and the Work & Learn structure made switching careers feel achievable instead of overwhelming.",
+    "name": "Aravind Krishnan",
+    "course": "Cloud & Data"
+   },
+   {
+    "text": "The regular coding practice and mentor guidance helped me build strong fundamentals. The Work & Learn structure kept me accountable, and the interview preparation was practical and industry oriented.",
+    "name": "Shalini Jacob",
+    "course": "Full-Stack"
+   }
+  ]
+ },
+ "alumni": {
+  "eyebrow": "Where our alumni work",
+  "title": "Intellea <b>alumni</b> work at leading tech companies and growing startups"
+ },
+ "final": {
+  "title": "Want a success story of your own?",
+  "text": "Book a free counselling session and we'll show you the path from your first project to your first offer.",
+  "button": "Book a free counselling session"
+ }
+}

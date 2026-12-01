@@ -1,0 +1,685 @@
+{
+ "slug": "data-analytics-training-course-in-sholinganallur",
+ "title": "Data Analytics Training in Sholinganallur",
+ "h1": "Data Analytics <em>Training</em> in Sholinganallur",
+ "points": [
+  "Build Your Dream Future at the <b>Best Data Analytics Institute.</b>",
+  "<b>Get a Hands-on Paid Internship</b> in Real Industry Work.",
+  "Follow a Clear, Step-By-Step Syllabus That Covers Every Topic.",
+  "Learn Directly From Industry Experts With <b>Real Industry Experience.</b>"
+ ],
+ "rating": "4.9",
+ "reviewsCount": "455 Google reviews",
+ "faces": [
+  "{{uploads}}/2026/10/learner-photo-1.jpg",
+  "{{uploads}}/2026/10/learner-photo-2.jpg",
+  "{{uploads}}/2026/10/learner-photo-3.jpg",
+  "{{uploads}}/2026/10/learner-photo-4.jpg",
+  "{{uploads}}/2026/10/learner-photo-5.jpg",
+  "{{uploads}}/2026/10/learner-photo-6.jpg"
+ ],
+ "trust": "500+ trained · 100% placed · 120+ projects built",
+ "chips": [
+  "Regular batch classes",
+  "Doubt‑clearing sessions",
+  "Expert classes",
+  "Real projects",
+  "Placement support",
+  "Global Certificates"
+ ],
+ "brochure": "{{theme}}/assets/intellea-work-learn-brochure.pdf",
+ "photos": [
+  {
+   "src": "{{theme}}/assets/photos/why-career.webp",
+   "alt": "Data Analytics training at Intellea"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-trainer.webp",
+   "alt": "Taught by trainers who work in the industry"
+  },
+  {
+   "src": "{{theme}}/assets/course-hero/course-hero-handson.webp",
+   "alt": "Hands-on practice in every class"
+  }
+ ],
+ "hoursText": "Class hours 9:30 AM to 8:00 PM",
+ "railTools": [
+  {
+   "name": "Python",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><linearGradient id=\"python-original-a-t4\" gradientUnits=\"userSpaceOnUse\" x1=\"70.252\" y1=\"1237.476\" x2=\"170.659\" y2=\"1151.089\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#5A9FD4\"></stop><stop offset=\"1\" stop-color=\"#306998\"></stop></linearGradient><linearGradient id=\"python-original-b-t4\" gradientUnits=\"userSpaceOnUse\" x1=\"209.474\" y1=\"1098.811\" x2=\"173.62\" y2=\"1149.537\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#FFD43B\"></stop><stop offset=\"1\" stop-color=\"#FFE873\"></stop></linearGradient><path fill=\"url(#python-original-a-t4)\" d=\"M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z\" transform=\"translate(0 10.26)\"></path><path fill=\"url(#python-original-b-t4)\" d=\"M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z\" transform=\"translate(0 10.26)\"></path><radialGradient id=\"python-original-c-t4\" cx=\"1825.678\" cy=\"444.45\" r=\"26.743\" gradientTransform=\"matrix(0 -.24 -1.055 0 532.979 557.576)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#B8B8B8\" stop-opacity=\".498\"></stop><stop offset=\"1\" stop-color=\"#7F7F7F\" stop-opacity=\"0\"></stop></radialGradient><path opacity=\".444\" fill=\"url(#python-original-c-t4)\" d=\"M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z\"></path></svg>"
+  },
+  {
+   "name": "Excel",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Слой 1\" viewBox=\"0 0 486 500\"><defs><radialGradient id=\"a-t5\" cx=\"-746.66\" cy=\"781.44\" r=\"13.89\" data-name=\"Безымянный градиент\" fx=\"-746.66\" fy=\"781.44\" gradientTransform=\"matrix(-28.32596 -29.80763 -23.11916 21.97986 -2596.39 -38900.31)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".06\" stop-color=\"#379539\"></stop><stop offset=\".42\" stop-color=\"#297c2d\"></stop><stop offset=\".7\" stop-color=\"#15561c\"></stop></radialGradient><radialGradient id=\"b-t5\" cx=\"-773.19\" cy=\"771.25\" r=\"13.89\" data-name=\"Безымянный градиент 2\" fx=\"-773.19\" fy=\"771.25\" gradientTransform=\"matrix(-11.97612 -11.58137 -8.95853 9.26806 -2155.12 -15858.88)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#073b10\"></stop><stop offset=\".99\" stop-color=\"#084a13\" stop-opacity=\"0\"></stop></radialGradient><radialGradient id=\"f-t5\" cx=\"-824.11\" cy=\"810.99\" r=\"13.89\" data-name=\"Безымянный градиент 6\" fx=\"-824.11\" fy=\"810.99\" gradientTransform=\"matrix(-9.02 0 0 19.09 -7120.4 -15378.69)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".29\" stop-color=\"#4eb43b\"></stop><stop offset=\"1\" stop-color=\"#72cc61\" stop-opacity=\"0\"></stop></radialGradient><radialGradient id=\"h-t5\" cx=\"-769.14\" cy=\"808.9\" r=\"13.89\" data-name=\"Безымянный градиент 8\" fx=\"-769.14\" fy=\"808.9\" gradientTransform=\"matrix(-16.9077 -13.68182 13.64112 -16.86345 -23523.37 3309.71)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".44\" stop-color=\"#79e96d\"></stop><stop offset=\"1\" stop-color=\"#d0eb76\"></stop></radialGradient><radialGradient id=\"i-t5\" cx=\"-675.64\" cy=\"793.28\" r=\"13.89\" data-name=\"Безымянный градиент 9\" fx=\"-675.64\" fy=\"793.28\" gradientTransform=\"matrix(15.99196 15.99755 45.54153 -45.54797 -25315.85 47178.18)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#20a85e\"></stop><stop offset=\".94\" stop-color=\"#09442a\"></stop></radialGradient><radialGradient id=\"j-t5\" cx=\"-657.62\" cy=\"853.99\" r=\"13.89\" data-name=\"Безымянный градиент 10\" fx=\"-657.62\" fy=\"853.99\" gradientTransform=\"matrix(0 11.2 12.9 0 -10902.85 7734.8)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".58\" stop-color=\"#33a662\" stop-opacity=\"0\"></stop><stop offset=\".97\" stop-color=\"#98f0b0\"></stop></radialGradient><linearGradient id=\"c-t5\" x1=\"69.43\" x2=\"260.84\" y1=\"210.33\" y2=\"210.33\" data-name=\"Безымянный градиент 3\" gradientTransform=\"matrix(1 0 0 -1 0 502)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#52d17c\"></stop><stop offset=\".33\" stop-color=\"#4aa647\"></stop></linearGradient><linearGradient id=\"d-t5\" x1=\"194.4\" x2=\"194.4\" y1=\"335.33\" y2=\"161.68\" data-name=\"Безымянный градиент 4\" gradientTransform=\"matrix(1 0 0 -1 0 502)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#29852f\"></stop><stop offset=\".5\" stop-color=\"#4aa647\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"e-t5\" x1=\"80.49\" x2=\"311.45\" y1=\"297.22\" y2=\"497.54\" data-name=\"Безымянный градиент 5\" gradientTransform=\"matrix(1 0 0 -1 0 502)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#66d052\"></stop><stop offset=\"1\" stop-color=\"#85e972\"></stop></linearGradient><linearGradient id=\"g-t5\" x1=\"182.11\" x2=\"69.43\" y1=\"377\" y2=\"377\" data-name=\"Безымянный градиент 7\" gradientTransform=\"matrix(1 0 0 -1 0 502)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".18\" stop-color=\"#c0e075\" stop-opacity=\"0\"></stop><stop offset=\"1\" stop-color=\"#d1eb95\"></stop></linearGradient></defs><path d=\"M69.43 159.72c0-34.52 27.98-62.5 62.49-62.5h354.09v361.11c0 23.01-18.65 41.67-41.66 41.67H152.74c-46.01 0-83.31-37.31-83.31-83.33V159.72Z\" style=\"fill:url(#a-t5)\"></path><path d=\"M69.43 159.72c0-34.52 27.98-62.5 62.49-62.5h354.09v361.11c0 23.01-18.65 41.67-41.66 41.67H152.74c-46.01 0-83.31-37.31-83.31-83.33V159.72Z\" style=\"fill:url(#b-t5);fill-opacity:.7\"></path><path d=\"M69.43 229.17c0-34.52 27.98-62.5 62.49-62.5h187.46c-23.01 0-41.66 18.66-41.66 41.67v83.33c0 23.01-18.65 41.67-41.66 41.67h-83.31c-46.01 0-83.31 37.31-83.31 83.33v-187.5Z\" style=\"fill:url(#c-t5)\"></path><path d=\"M69.43 229.17c0-34.52 27.98-62.5 62.49-62.5h187.46c-23.01 0-41.66 18.66-41.66 41.67v83.33c0 23.01-18.65 41.67-41.66 41.67h-83.31c-46.01 0-83.31 37.31-83.31 83.33v-187.5Z\" style=\"fill:url(#d-t5);fill-opacity:.3\"></path><path d=\"M69.43 83.33C69.43 37.31 106.73 0 152.74 0h166.63v166.67H152.74c-46.01 0-83.31 37.31-83.31 83.33V83.33Z\" style=\"fill:url(#e-t5)\"></path><path d=\"M69.43 83.33C69.43 37.31 106.73 0 152.74 0h166.63v166.67H152.74c-46.01 0-83.31 37.31-83.31 83.33V83.33Z\" style=\"fill:url(#f-t5)\"></path><path d=\"M69.43 83.33C69.43 37.31 106.73 0 152.74 0h166.63v166.67H152.74c-46.01 0-83.31 37.31-83.31 83.33V83.33Z\" style=\"fill:url(#g-t5)\"></path><rect width=\"208.29\" height=\"166.67\" x=\"277.71\" rx=\"41.66\" ry=\"41.66\" style=\"fill:url(#h-t5)\"></rect><rect width=\"222.17\" height=\"222.22\" y=\"236.11\" rx=\"45.13\" ry=\"45.13\" style=\"fill:url(#i-t5)\"></rect><rect width=\"222.17\" height=\"222.22\" y=\"236.11\" rx=\"45.13\" ry=\"45.13\" style=\"fill-opacity:.3;fill:url(#j-t5)\"></rect><path d=\"M169.48 410.71h-34.25l-21.5-40.47c-.77-1.42-1.36-2.54-1.77-3.37-.35-.88-.74-1.89-1.15-3.01h-.35c-.53 1.42-1.03 2.57-1.5 3.45-.47.89-1.03 1.98-1.68 3.28l-22.3 40.11h-32.3l38.76-63.58-36.1-63.4h33.8l19.11 36.13c.77 1.48 1.42 2.78 1.95 3.9.59 1.06 1.18 2.33 1.77 3.81h.35l1.95-4.07c.53-1 1.24-2.33 2.12-3.98l19.82-35.77h32.21l-36.63 62.43 37.7 64.55Z\" style=\"fill:#fff\"></path></svg>"
+  },
+  {
+   "name": "Power BI",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 630 630\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n    <desc>Created with Sketch.</desc>\n    <defs>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-1-t6\">\n            <stop stop-color=\"#EBBB14\" offset=\"0%\"></stop>\n            <stop stop-color=\"#B25400\" offset=\"100%\"></stop>\n        </linearGradient>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-2-t6\">\n            <stop stop-color=\"#F9E583\" offset=\"0%\"></stop>\n            <stop stop-color=\"#DE9800\" offset=\"100%\"></stop>\n        </linearGradient>\n        <path d=\"M346,604 L346,630 L320,630 L153,630 C138.640597,630 127,618.359403 127,604 L127,183 C127,168.640597 138.640597,157 153,157 L320,157 C334.359403,157 346,168.640597 346,183 L346,604 Z\" id=\"path-3-t6\"></path>\n        <filter x=\"-9.1%\" y=\"-6.3%\" width=\"136.5%\" height=\"116.9%\" filterUnits=\"objectBoundingBox\" id=\"filter-4-t6\">\n            <feOffset dx=\"20\" dy=\"10\" in=\"SourceAlpha\" result=\"shadowOffsetOuter1\"></feOffset>\n            <feGaussianBlur stdDeviation=\"10\" in=\"shadowOffsetOuter1\" result=\"shadowBlurOuter1\"></feGaussianBlur>\n            <feColorMatrix values=\"0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.0530211976 0\" type=\"matrix\" in=\"shadowBlurOuter1\"></feColorMatrix>\n        </filter>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-5-t6\">\n            <stop stop-color=\"#F9E68B\" offset=\"0%\"></stop>\n            <stop stop-color=\"#F3CD32\" offset=\"100%\"></stop>\n        </linearGradient>\n    </defs>\n    <g stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\">\n        <g transform=\"translate(77.500000, 0.000000)\">\n            <rect fill=\"url(#linearGradient-1-t6)\" x=\"256\" y=\"0\" width=\"219\" height=\"630\" rx=\"26\"></rect>\n            <g>\n                <use fill=\"black\" fill-opacity=\"1\" filter=\"url(#filter-4-t6)\" xlink:href=\"#path-3-t6\"></use>\n                <use fill=\"url(#linearGradient-2-t6)\" fill-rule=\"evenodd\" xlink:href=\"#path-3-t6\"></use>\n            </g>\n            <path d=\"M219,604 L219,630 L193,630 L26,630 C11.6405965,630 1.75851975e-15,618.359403 0,604 L0,341 C-1.75851975e-15,326.640597 11.6405965,315 26,315 L193,315 C207.359403,315 219,326.640597 219,341 L219,604 Z\" fill=\"url(#linearGradient-5-t6)\"></path>\n        </g>\n    </g>\n</svg>"
+  },
+  {
+   "name": "Tableau",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 53 53\">\n\t<g>\n\t\t<path style=\"fill: #7099a6;\" d=\"M26.19 2.45L26.19 4.91L21.79 4.91L21.79 6.51L26.19 6.51L26.19 11.41L27.91 11.41L27.91 6.51L32.42 6.51L32.42 4.91L27.91 4.91L27.91 0L26.19 0L26.19 2.45Z\"></path>\n\t\t<path style=\"fill: #eb912c;\" d=\"M11.81 8.69L11.81 12.26L5.15 12.26L5.15 14.5L11.81 14.5L11.81 21.75L14.28 21.75L14.28 14.5L21.04 14.5L21.04 12.26L14.28 12.26L14.28 5.12L11.81 5.12L11.81 8.69Z\"></path>\n\t\t<path style=\"fill: #59879b;\" d=\"M39.72 8.69L39.72 12.26L33.06 12.26L33.06 14.61L39.72 14.61L39.72 21.75L42.29 21.75L42.29 14.61L48.95 14.61L48.95 12.26L42.29 12.26L42.29 5.12L39.72 5.12L39.72 8.69Z\"></path>\n\t\t<path fill-rule=\"evenodd\" style=\"fill: #1f447e;\" d=\"M161.23 10.66L164.66 10.66L164.66 41.06L161.23 41.06L161.23 10.66ZM132.83 13.86L136.32 13.86L136.32 18.08C136.32 22.04 136.34 22.28 136.51 22.23C136.62 22.19 137.14 22.05 137.67 21.9C138.3 21.73 139.06 21.62 139.87 21.57C140.79 21.53 141.33 21.56 142.01 21.69C142.59 21.8 143.28 22.04 143.89 22.34C144.42 22.6 145.12 23.04 145.45 23.33C145.77 23.61 146.28 24.2 146.57 24.64C146.87 25.08 147.24 25.78 147.4 26.21C147.57 26.63 147.78 27.42 147.88 27.97C148 28.69 148.03 29.31 147.99 30.29C147.96 31.02 147.85 31.93 147.75 32.31C147.66 32.69 147.42 33.34 147.23 33.75C147.04 34.16 146.66 34.79 146.39 35.14C146.13 35.49 145.6 36.01 145.22 36.3C144.85 36.59 144.17 36.99 143.73 37.19C143.29 37.4 142.56 37.66 142.12 37.78C141.43 37.97 140.99 38 139.01 38.01C137.14 38.02 136.53 37.98 135.79 37.82C135.29 37.71 134.46 37.5 133.96 37.36C133.46 37.22 133.02 37.06 132.98 37.02C132.94 36.98 132.89 31.76 132.87 25.41L132.83 13.86ZM137.18 25.24L136.38 25.52L136.38 34.39C138.06 34.83 138.42 34.86 139.54 34.83C140.64 34.8 141 34.75 141.53 34.55C141.88 34.41 142.37 34.15 142.6 33.96C142.84 33.78 143.18 33.44 143.36 33.21C143.54 32.98 143.8 32.5 143.93 32.15C144.07 31.8 144.23 31.13 144.29 30.66C144.38 30.02 144.38 29.58 144.28 28.9C144.2 28.29 144.03 27.74 143.78 27.22C143.58 26.79 143.23 26.26 143.01 26.04C142.79 25.82 142.39 25.51 142.12 25.36C141.86 25.2 141.35 25 140.99 24.91C140.64 24.81 140.01 24.74 139.6 24.75C139.19 24.76 138.65 24.81 138.42 24.86C138.18 24.91 137.63 25.08 137.18 25.24ZM76 14.93L79.43 14.93L79.43 24.63L88.66 24.63L88.66 27.83L79.43 27.83L79.43 38.28L76 38.28L76 27.83L66.77 27.83L66.77 24.63L76 24.63L76 14.93Z\"></path>\n\t\t<path style=\"fill: #e8762c;\" d=\"M25.55 20.85L25.55 24.85L18.14 24.85L18.14 27.83L25.55 27.83L25.55 35.83L28.55 35.83L28.55 27.83L35.96 27.83L35.96 24.85L28.55 24.85L28.55 16.85L25.55 16.85L25.55 20.85Z\"></path>\n\t\t<path style=\"fill: #5b6591;\" d=\"M47.34 22.87L47.34 25.38L42.83 25.38L42.83 27.41L47.34 27.41L47.34 32.42L49.59 32.42L49.59 27.41L54.1 27.41L54.1 25.38L49.59 25.38L49.59 20.37L47.34 20.37L47.34 22.87Z\"></path>\n\t\t<path style=\"fill: #7099a6;\" d=\"M4.4 23.09L4.4 25.49L0 25.49L0 27.19L4.4 27.19L4.4 31.99L6.12 31.99L6.12 27.19L10.63 27.03L10.63 25.49L6.12 25.49L6.12 20.69L4.4 20.69L4.4 23.09Z\"></path>\n\t\t<path fill-rule=\"evenodd\" style=\"fill: #1f447e;\" d=\"M112.82 21.43L116.25 21.43L116.25 27.75C116.25 31.23 116.21 34.76 116.09 37.12L115.23 37.38C114.76 37.52 113.77 37.74 113.03 37.87C111.9 38.06 111.39 38.08 109.76 38.04C108.25 38 107.64 37.94 106.97 37.77C106.49 37.64 105.67 37.33 105.14 37.07C104.58 36.79 103.91 36.35 103.53 36.02C103.18 35.7 102.68 35.13 102.44 34.76C102.19 34.38 101.86 33.78 101.72 33.43C101.58 33.08 101.37 32.38 101.27 31.89C101.13 31.17 101.1 30.64 101.14 29.38C101.19 28.17 101.26 27.58 101.43 26.98C101.56 26.54 101.86 25.82 102.09 25.38C102.32 24.94 102.78 24.27 103.12 23.9C103.47 23.52 104.04 23.02 104.39 22.78C104.74 22.55 105.32 22.24 105.68 22.1C106.03 21.96 106.67 21.77 107.1 21.69C107.53 21.61 108.33 21.54 108.87 21.54C109.42 21.54 110.2 21.62 110.62 21.7C111.03 21.79 111.68 22.01 112.07 22.19C112.45 22.36 112.78 22.51 112.79 22.5C112.8 22.5 112.82 22.26 112.82 21.97L112.82 21.43ZM106.98 25.36C106.69 25.52 106.27 25.85 106.04 26.1C105.81 26.35 105.5 26.79 105.36 27.09C105.21 27.38 105.02 27.92 104.93 28.29C104.84 28.65 104.77 29.31 104.77 29.75C104.77 30.19 104.82 30.84 104.88 31.19C104.95 31.54 105.13 32.12 105.3 32.47C105.5 32.89 105.82 33.32 106.23 33.7C106.63 34.07 107.1 34.38 107.51 34.54C108.01 34.74 108.41 34.8 109.44 34.85C110.17 34.88 111.09 34.84 111.58 34.77C112.05 34.7 112.49 34.61 112.56 34.57C112.64 34.52 112.7 33.13 112.75 30.15L112.82 25.81C111.94 25.33 111.45 25.11 111.15 25.01C110.86 24.9 110.18 24.8 109.65 24.78C108.99 24.75 108.5 24.79 108.09 24.91C107.77 25 107.27 25.2 106.98 25.36ZM218.98 21.43L222.41 21.43L222.41 26.79C222.41 29.74 222.38 33.27 222.25 37.12L221.39 37.38C220.92 37.52 219.97 37.74 219.27 37.85C218.38 38.01 217.53 38.07 216.38 38.07C215.47 38.07 214.42 38.02 214.04 37.96C213.66 37.89 212.91 37.7 212.38 37.53C211.81 37.35 211.07 37 210.61 36.7C210.16 36.41 209.54 35.9 209.22 35.55C208.91 35.21 208.47 34.61 208.26 34.23C208.05 33.85 207.76 33.15 207.62 32.69C207.41 32.02 207.35 31.5 207.3 30.29C207.27 29.32 207.3 28.46 207.38 27.99C207.45 27.58 207.63 26.89 207.78 26.45C207.92 26.01 208.25 25.31 208.51 24.9C208.76 24.49 209.3 23.84 209.71 23.46C210.17 23.04 210.77 22.61 211.26 22.37C211.7 22.16 212.34 21.9 212.7 21.8C213.05 21.71 213.92 21.6 214.63 21.57C215.58 21.53 216.13 21.57 216.72 21.69C217.17 21.79 217.84 22.01 218.23 22.19C218.61 22.36 218.94 22.51 218.95 22.5C218.97 22.5 218.98 22.26 218.98 21.97L218.98 21.43ZM213.14 25.36C212.85 25.52 212.43 25.85 212.2 26.1C211.97 26.35 211.67 26.79 211.52 27.09C211.37 27.38 211.18 27.92 211.09 28.29C211 28.65 210.93 29.36 210.93 29.86C210.93 30.36 211 31.07 211.09 31.43C211.18 31.8 211.35 32.3 211.48 32.55C211.61 32.8 211.94 33.24 212.21 33.52C212.48 33.81 212.92 34.15 213.18 34.28C213.45 34.42 213.93 34.61 214.26 34.7C214.63 34.81 215.24 34.87 215.95 34.87C216.55 34.87 217.4 34.82 217.82 34.76C218.25 34.7 218.66 34.61 218.72 34.57C218.81 34.52 218.86 33.23 218.89 30.14L218.92 25.77C217.84 25.22 217.24 24.99 216.88 24.9C216.53 24.81 215.93 24.74 215.54 24.75C215.16 24.75 214.58 24.83 214.26 24.91C213.93 25 213.43 25.2 213.14 25.36ZM186.78 21.59C187.4 21.62 188.19 21.72 188.55 21.81C188.9 21.9 189.48 22.11 189.83 22.28C190.19 22.44 190.77 22.79 191.12 23.06C191.48 23.33 191.98 23.83 192.24 24.17C192.5 24.51 192.87 25.13 193.07 25.54C193.27 25.95 193.53 26.67 193.65 27.14C193.77 27.61 193.91 28.56 194.02 30.5L182.16 30.5L182.23 30.9C182.26 31.12 182.39 31.59 182.49 31.94C182.6 32.29 182.88 32.84 183.1 33.15C183.32 33.46 183.65 33.83 183.82 33.96C184 34.09 184.36 34.31 184.63 34.45C184.89 34.58 185.35 34.75 185.65 34.83C185.95 34.91 186.75 34.98 187.47 34.98C188.18 34.98 189.2 34.91 189.73 34.82C190.26 34.73 191.01 34.55 191.39 34.43C191.77 34.31 192.27 34.12 192.49 34.01C192.71 33.9 192.94 33.8 193 33.8C193.07 33.8 193.11 34.41 193.11 37L192.52 37.27C192.19 37.42 191.51 37.66 190.99 37.81C190.47 37.95 189.52 38.13 188.87 38.2C187.98 38.29 187.38 38.29 186.45 38.2C185.77 38.13 184.78 37.95 184.25 37.8C183.72 37.65 182.95 37.35 182.55 37.13C182.14 36.91 181.45 36.4 181.01 35.99C180.56 35.58 180 34.91 179.74 34.5C179.48 34.09 179.16 33.39 179.01 32.95C178.86 32.51 178.68 31.74 178.61 31.25C178.53 30.7 178.51 29.93 178.55 29.33C178.58 28.77 178.71 27.93 178.83 27.46C178.95 26.99 179.24 26.22 179.47 25.75C179.7 25.28 180.13 24.61 180.41 24.26C180.7 23.91 181.27 23.37 181.68 23.06C182.09 22.75 182.78 22.36 183.21 22.18C183.63 22 184.36 21.79 184.82 21.7C185.37 21.6 186.03 21.56 186.78 21.59ZM184.43 25.41C184.11 25.6 183.66 25.97 183.42 26.23C183.19 26.5 182.88 26.94 182.74 27.22C182.6 27.5 182.48 27.77 182.48 27.83C182.48 27.9 183.83 27.94 186.32 27.94L190.16 27.94C190.05 27.15 189.95 26.76 189.87 26.55C189.78 26.35 189.52 25.97 189.29 25.72C189.01 25.41 188.67 25.19 188.28 25.04C187.95 24.93 187.35 24.81 186.94 24.78C186.46 24.76 185.97 24.8 185.59 24.9C185.27 24.99 184.75 25.22 184.43 25.41ZM235.71 21.86L239.27 21.86L239.26 27.22C239.26 32.27 239.27 32.62 239.47 33.27C239.6 33.67 239.84 34.14 240.04 34.38C240.23 34.6 240.63 34.9 240.93 35.04C241.22 35.18 241.78 35.34 242.16 35.39C242.57 35.45 243.15 35.45 243.56 35.39C243.94 35.34 244.5 35.18 244.79 35.04C245.09 34.9 245.49 34.6 245.68 34.38C245.88 34.14 246.13 33.67 246.25 33.27C246.45 32.62 246.46 32.27 246.46 21.86L249.97 21.86L249.95 27.65C249.94 33.13 249.93 33.46 249.73 34.07C249.61 34.42 249.36 34.95 249.17 35.24C248.98 35.54 248.65 35.95 248.42 36.17C248.2 36.39 247.72 36.74 247.37 36.95C247.02 37.16 246.34 37.45 245.87 37.6C245.33 37.77 244.61 37.9 243.94 37.95C243.34 37.98 242.38 37.98 241.79 37.94C241.12 37.9 240.39 37.77 239.86 37.6C239.38 37.45 238.71 37.16 238.35 36.95C238 36.74 237.53 36.39 237.3 36.17C237.08 35.95 236.74 35.54 236.55 35.24C236.37 34.95 236.12 34.42 236 34.07C235.79 33.47 235.78 33.1 235.75 27.65L235.71 21.86Z\"></path>\n\t\t<path style=\"fill: #c72035;\" d=\"M11.81 34.39L11.81 37.96L5.15 37.96L5.15 40.31L11.81 40.31L11.81 47.45L14.38 47.45L14.38 40.31L21.04 40.31L21.04 37.96L14.38 37.96L14.38 30.82L11.81 30.82L11.81 34.39Z\"></path>\n\t\t<path style=\"fill: #1f447e;\" d=\"M39.72 34.39L39.72 37.96L33.06 37.96L33.06 40.2L39.72 40.2L39.72 47.45L42.29 47.45L42.29 40.2L48.95 40.2L48.95 37.96L42.29 37.96L42.29 30.82L39.72 30.82L39.72 34.39Z\"></path>\n\t\t<path style=\"fill: #5b6591;\" d=\"M25.98 43.46L25.98 45.96L21.47 45.96L21.47 47.99L25.98 47.99L25.98 53L28.23 53L28.23 47.99L32.74 47.99L32.74 45.96L28.23 45.96L28.23 40.95L25.98 40.95L25.98 43.46Z\"></path>\n\t</g>\n</svg>"
+  },
+  {
+   "name": "Numpy",
+   "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#4DABCF\" d=\"m55.012 26.006-21.38-10.789L10.154 26.93l21.969 11.027Zm9.808 4.951L87.241 42.28 63.982 53.955l-22-11.043Zm29.948-15.581 23.037 11.552L97.2 37.272 74.735 25.938ZM84.853 10.4 64.113 0 43.598 10.24 64.97 21.014ZM68.64 99.702V128l25.122-12.537-.023-28.31ZM93.727 77.27l-.028-28.012-25.06 12.458V89.74Zm30.158-5.246v28.41l-21.43 10.69-.017-28.279zm0-9.935V34.25l-21.47 10.673.016 28.068z\"></path><path fill=\"#4c75cf\" d=\"m59.77 61.716-16.918-8.512V89.97s-20.7-44.033-22.612-47.99c-.246-.513-1.263-1.07-1.522-1.209-3.731-1.947-14.603-7.45-14.603-7.45v64.977l15.04 8.063V72.382s20.478 39.346 20.689 39.78c.214.429 2.257 4.57 4.459 6.028 2.92 1.939 15.458 9.477 15.458 9.477z\"></path></svg>"
+  }
+ ],
+ "whatsapp": "https://wa.me/917448848481?text=Hi%20Intellea%21%20I%E2%80%99m%20interested%20in%20the%20Data%20Analytics%20Training%20in%20Sholinganallur%20course.%20Can%20you%20share%20the%20fees%20and%20the%20next%20batch%20dates%3F",
+ "overview": {
+  "eyebrow": "About this course",
+  "title": "What You’ll Learn in the Data Analytics Course in Sholinganallur",
+  "sub": "",
+  "paras": [
+   "Our Data Analytics Course in Sholinganallur is designed to transform you into a confident, job-ready data professional. We believe in learning by doing, so instead of overwhelming you with heavy theory, you’ll progress step-by-step from foundational basics to real-world analysis using industry-standard tools like Excel, SQL, Python, and Power BI. Your learning journey is highly practical, featuring hands-on assignments, live industry datasets, and multiple projects that build up to a comprehensive Capstone Project. You’ll never be left to figure things out alone—our expert trainers provide personalized guidance, clear your doubts, and share exclusive study resources. Your success is our top priority, which is why our support extends far beyond the classroom. We offer complete career preparation, including professional resume building, LinkedIn profile optimization, communication coaching, and realistic mock interviews. Upon successful completion, you’ll earn an industry-recognized certificate and receive dedicated placement assistance to help you confidently land your dream role in the data field."
+  ]
+ },
+ "batches": {
+  "eyebrow": "Upcoming batches",
+  "title": "Find the Right Batch for Your Learning Journey",
+  "sub": "Start learning at a time that works best for you. Explore our upcoming morning and evening batches."
+ },
+ "who": {
+  "eyebrow": "Who Should Take This Course",
+  "title": "Is This Course Right for You",
+  "sub": "Whatever your starting point, the course meets you there and takes you step by step to job ready.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-who.webp",
+   "alt": "Data Analytics training at Intellea"
+  },
+  "cards": [
+   {
+    "title": "Complete Beginners",
+    "text": "Start with the basics of data analytics with no prior experience required. Learn step by step and build confidence as you work."
+   },
+   {
+    "title": "Level Up as a Professional",
+    "text": "Learn how to use Excel, SQL, Python, and data visualization tools to strengthen your existing skills and make data-driven decisions."
+   },
+   {
+    "title": "Career Switchers",
+    "text": "Build practical data analytics skills that can help you transition from your current role into a career in data analytics."
+   },
+   {
+    "title": "Anyone Ready to Learn Data Analytics",
+    "text": "Explore data analytics through practical projects and build skills you can apply to real-world business problems."
+   }
+  ]
+ },
+ "curriculum": {
+  "eyebrow": "Curriculum",
+  "title": "Data Analytics Training in Sholinganallur Curriculum",
+  "sub": "Build job-ready Data Analytics skills across SQL, Python, Excel, Power BI, DAX, data visualization, data modeling, and business analytics. Learn through hands-on projects and build interactive dashboards for your GitHub.",
+  "phases": [
+   {
+    "name": "PHASE 01 · FOUNDATION & DATA WRANGLING",
+    "modules": [
+     {
+      "no": "01",
+      "title": "Data Analytics Fundamentals & Python Programming",
+      "summary": "Master the core tools and programming basics required to efficiently manipulate and analyze data.",
+      "topics": [
+       "Data Analytics lifecycle and industry roles",
+       "Python basics: variables, data structures, and functions",
+       "Data manipulation with Pandas DataFrames",
+       "Numerical computing with NumPy",
+       "Jupyter Notebooks and VS Code environment setup",
+       "Version control basics with Git and GitHub"
+      ],
+      "level": "Beginner",
+      "build": "Build: A Python script to automatically clean and standardize a raw CSV dataset."
+     },
+     {
+      "no": "02",
+      "title": "Advanced SQL & Database Management",
+      "summary": "Go beyond basic queries to master complex data extraction and database optimization.",
+      "topics": [
+       "Relational database design and normalization",
+       "Advanced querying: CTEs, Subqueries, and Window Functions",
+       "Stored procedures, triggers, and views",
+       "Query optimization, indexing, and execution plans",
+       "NoSQL database basics (MongoDB)",
+       "Connecting Python applications to SQL databases"
+      ],
+      "level": "Beginner → Intermediate",
+      "build": "Build: A scalable, normalized e-commerce relational database design and query suite."
+     },
+     {
+      "no": "03",
+      "title": "Data Wrangling & Exploratory Data Analysis (EDA)",
+      "summary": "Transform raw data into clean, analysis-ready formats while uncovering hidden patterns.",
+      "topics": [
+       "Handling missing data, duplicates, and outliers",
+       "Data transformation and feature engineering techniques",
+       "Statistical summaries and data distribution analysis",
+       "Data visualization with Matplotlib and Seaborn",
+       "Hypothesis testing and A/B testing fundamentals",
+       "Automating EDA reports (e.g., Pandas Profiling / Sweetviz)"
+      ],
+      "level": "Intermediate",
+      "build": "Build: A comprehensive EDA report and visualization suite for a real-world retail dataset."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 02 · ADVANCED ANALYTICS & BUSINESS INTELLIGENCE",
+    "modules": [
+     {
+      "no": "04",
+      "title": "Business Intelligence with Power BI & AI Copilot",
+      "summary": "Build interactive, enterprise-grade dashboards leveraging Microsoft’s AI-driven analytics features.",
+      "topics": [
+       "Power BI architecture and Star Schema data modeling",
+       "DAX fundamentals and advanced time-intelligence calculations",
+       "Data transformation with Power Query (M Language)",
+       "Integrating Power BI Copilot for natural language queries",
+       "Row-level security (RLS) and workspace management",
+       "Publishing, sharing, and setting up automated data refreshes"
+      ],
+      "level": "Intermediate",
+      "build": "Build: An executive sales performance dashboard with AI-driven anomaly detection."
+     },
+     {
+      "no": "05",
+      "title": "Advanced Data Visualization & Storytelling with Tableau",
+      "summary": "Master Tableau to create highly interactive, visually stunning dashboards that drive business decisions.",
+      "topics": [
+       "Tableau interface, live connections, and extracts",
+       "Calculated fields and Level of Detail (LOD) expressions",
+       "Advanced visualizations: heatmaps, dual-axis charts, and geospatial maps",
+       "Dashboard actions, parameters, and interactivity",
+       "Data storytelling principles and dashboard design best practices",
+       "Tableau Server/Cloud deployment and user management"
+      ],
+      "level": "Intermediate",
+      "build": "Build: An interactive supply chain analytics dashboard with dynamic drill-down capabilities."
+     },
+     {
+      "no": "06",
+      "title": "Statistical Analysis & Predictive Modeling Basics",
+      "summary": "Apply machine learning concepts to forecast trends and classify business outcomes.",
+      "topics": [
+       "Probability distributions and sampling techniques",
+       "Correlation, multiple regression, and ANOVA",
+       "Time series analysis and forecasting basics (ARIMA, Prophet)",
+       "Introduction to Scikit-Learn for machine learning",
+       "Building and tuning linear and logistic regression models",
+       "Model evaluation metrics (RMSE, Accuracy, Precision, ROC-AUC)"
+      ],
+      "level": "Intermediate → Advanced",
+      "build": "Build: A customer churn prediction model with actionable business recommendations."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 03 · MODERN DATA STACK & ENGINEERING",
+    "modules": [
+     {
+      "no": "07",
+      "title": "Cloud Data Warehousing (Snowflake / BigQuery)",
+      "summary": "Store, manage, and query massive datasets using modern, scalable cloud architectures.",
+      "topics": [
+       "Cloud data warehouse architecture vs. traditional on-premise DBs",
+       "Snowflake/BigQuery setup, virtual warehouses, and compute scaling",
+       "Bulk data loading (COPY INTO / BQ Load Jobs)",
+       "Handling semi-structured data (JSON, Parquet, Avro)",
+       "Role-based access control (RBAC) and data governance",
+       "Cost optimization and query performance tuning"
+      ],
+      "level": "Advanced",
+      "build": "Build: A migrated, structured, and optimized multi-source dataset in a cloud data warehouse."
+     },
+     {
+      "no": "08",
+      "title": "Data Pipeline Automation (dbt & Apache Airflow)",
+      "summary": "Master the ELT paradigm to build reliable, tested, and documented data transformation pipelines.",
+      "topics": [
+       "ELT vs. ETL paradigms and the Analytics Engineering role",
+       "dbt core setup, project initialization, and directory structure",
+       "Writing modular SQL models, macros, and automated tests in dbt",
+       "DAG creation, task dependencies, and scheduling with Apache Airflow",
+       "Monitoring pipeline failures, logging, and alerting",
+       "Auto-generating data documentation and lineage graphs in dbt"
+      ],
+      "level": "Advanced",
+      "build": "Build: An automated daily ELT pipeline transforming raw cloud data into analytics-ready tables."
+     },
+     {
+      "no": "09",
+      "title": "Big Data Processing & Spark Basics",
+      "summary": "Handle massive datasets using distributed computing frameworks like Apache Spark.",
+      "topics": [
+       "Distributed computing concepts and Hadoop ecosystem overview",
+       "PySpark architecture: RDDs vs. DataFrames",
+       "Spark SQL for large-scale, distributed data querying",
+       "Handling data skew, partitioning, and bucketing",
+       "Integrating Spark with cloud storage (AWS S3 / Azure ADLS)",
+       "Performance tuning and caching strategies in Spark"
+      ],
+      "level": "Advanced",
+      "build": "Build: A PySpark pipeline to process, aggregate, and analyze a multi-gigabyte web log dataset."
+     }
+    ]
+   },
+   {
+    "name": "PHASE 04 · AI ENGINEERING, DEPLOYMENT & CORPORATE READINESS",
+    "modules": [
+     {
+      "no": "10",
+      "title": "Generative AI for Data Analytics",
+      "summary": "Leverage Large Language Models (LLMs) to automate reporting, query data, and build intelligent agents.",
+      "topics": [
+       "LLM fundamentals tailored for data professionals",
+       "Text-to-SQL generation using OpenAI API or local models",
+       "Building custom AI data agents with LangChain",
+       "Prompt engineering for automated data summarization",
+       "Automating narrative report generation with GenAI",
+       "Ethical AI, bias mitigation, and data privacy considerations"
+      ],
+      "level": "Advanced",
+      "build": "Build: A secure chatbot that answers natural language questions about a company database."
+     },
+     {
+      "no": "11",
+      "title": "MLOps & Real-World Model Deployment",
+      "summary": "Take analytics models out of notebooks and into production for real business use.",
+      "topics": [
+       "Introduction to the MLOps lifecycle and best practices",
+       "Containerization of analytics apps using Docker",
+       "Deploying predictive models as REST APIs (FastAPI / Flask)",
+       "CI/CD pipelines for data projects using GitHub Actions",
+       "Model monitoring, data drift detection, and retraining triggers",
+       "Basics of MLflow for experiment tracking and model registry"
+      ],
+      "level": "Expert",
+      "build": "Build: A deployed predictive analytics model as a live REST API with a Streamlit web frontend."
+     },
+     {
+      "no": "12",
+      "title": "Corporate Capstone, Resume Building & Interview Prep",
+      "summary": "Synthesize all learned skills into a portfolio-ready project while mastering the job-hunting process.",
+      "topics": [
+       "End-to-end execution of a comprehensive capstone project",
+       "Resume optimization for ATS (Applicant Tracking Systems)",
+       "Mock technical (SQL/Python) and behavioral HR interviews",
+       "Building a professional, well-documented GitHub portfolio",
+       "LinkedIn profile optimization and networking strategies",
+       "Agile, Scrum methodologies, and stakeholder communication in data teams"
+      ],
+      "level": "Professional",
+      "build": "Build: A fully documented, deployed capstone project presented to industry experts for feedback."
+     }
+    ]
+   }
+  ]
+ },
+ "tools": {
+  "eyebrow": "Toolset",
+  "title": "Tools &amp; Technologies Covered in Our Data Analytics Course",
+  "sub": "",
+  "items": [
+   {
+    "name": "Python",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><linearGradient id=\"python-original-a-t1\" gradientUnits=\"userSpaceOnUse\" x1=\"70.252\" y1=\"1237.476\" x2=\"170.659\" y2=\"1151.089\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#5A9FD4\"></stop><stop offset=\"1\" stop-color=\"#306998\"></stop></linearGradient><linearGradient id=\"python-original-b-t1\" gradientUnits=\"userSpaceOnUse\" x1=\"209.474\" y1=\"1098.811\" x2=\"173.62\" y2=\"1149.537\" gradientTransform=\"matrix(.563 0 0 -.568 -29.215 707.817)\"><stop offset=\"0\" stop-color=\"#FFD43B\"></stop><stop offset=\"1\" stop-color=\"#FFE873\"></stop></linearGradient><path fill=\"url(#python-original-a-t1)\" d=\"M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z\" transform=\"translate(0 10.26)\"></path><path fill=\"url(#python-original-b-t1)\" d=\"M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z\" transform=\"translate(0 10.26)\"></path><radialGradient id=\"python-original-c-t1\" cx=\"1825.678\" cy=\"444.45\" r=\"26.743\" gradientTransform=\"matrix(0 -.24 -1.055 0 532.979 557.576)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#B8B8B8\" stop-opacity=\".498\"></stop><stop offset=\"1\" stop-color=\"#7F7F7F\" stop-opacity=\"0\"></stop></radialGradient><path opacity=\".444\" fill=\"url(#python-original-c-t1)\" d=\"M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z\"></path></svg>"
+   },
+   {
+    "name": "Excel",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" data-name=\"Слой 1\" viewBox=\"0 0 486 500\"><defs><radialGradient id=\"a-t2\" cx=\"-746.66\" cy=\"781.44\" r=\"13.89\" data-name=\"Безымянный градиент\" fx=\"-746.66\" fy=\"781.44\" gradientTransform=\"matrix(-28.32596 -29.80763 -23.11916 21.97986 -2596.39 -38900.31)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".06\" stop-color=\"#379539\"></stop><stop offset=\".42\" stop-color=\"#297c2d\"></stop><stop offset=\".7\" stop-color=\"#15561c\"></stop></radialGradient><radialGradient id=\"b-t2\" cx=\"-773.19\" cy=\"771.25\" r=\"13.89\" data-name=\"Безымянный градиент 2\" fx=\"-773.19\" fy=\"771.25\" gradientTransform=\"matrix(-11.97612 -11.58137 -8.95853 9.26806 -2155.12 -15858.88)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#073b10\"></stop><stop offset=\".99\" stop-color=\"#084a13\" stop-opacity=\"0\"></stop></radialGradient><radialGradient id=\"f-t2\" cx=\"-824.11\" cy=\"810.99\" r=\"13.89\" data-name=\"Безымянный градиент 6\" fx=\"-824.11\" fy=\"810.99\" gradientTransform=\"matrix(-9.02 0 0 19.09 -7120.4 -15378.69)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".29\" stop-color=\"#4eb43b\"></stop><stop offset=\"1\" stop-color=\"#72cc61\" stop-opacity=\"0\"></stop></radialGradient><radialGradient id=\"h-t2\" cx=\"-769.14\" cy=\"808.9\" r=\"13.89\" data-name=\"Безымянный градиент 8\" fx=\"-769.14\" fy=\"808.9\" gradientTransform=\"matrix(-16.9077 -13.68182 13.64112 -16.86345 -23523.37 3309.71)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".44\" stop-color=\"#79e96d\"></stop><stop offset=\"1\" stop-color=\"#d0eb76\"></stop></radialGradient><radialGradient id=\"i-t2\" cx=\"-675.64\" cy=\"793.28\" r=\"13.89\" data-name=\"Безымянный градиент 9\" fx=\"-675.64\" fy=\"793.28\" gradientTransform=\"matrix(15.99196 15.99755 45.54153 -45.54797 -25315.85 47178.18)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#20a85e\"></stop><stop offset=\".94\" stop-color=\"#09442a\"></stop></radialGradient><radialGradient id=\"j-t2\" cx=\"-657.62\" cy=\"853.99\" r=\"13.89\" data-name=\"Безымянный градиент 10\" fx=\"-657.62\" fy=\"853.99\" gradientTransform=\"matrix(0 11.2 12.9 0 -10902.85 7734.8)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".58\" stop-color=\"#33a662\" stop-opacity=\"0\"></stop><stop offset=\".97\" stop-color=\"#98f0b0\"></stop></radialGradient><linearGradient id=\"c-t2\" x1=\"69.43\" x2=\"260.84\" y1=\"210.33\" y2=\"210.33\" data-name=\"Безымянный градиент 3\" gradientTransform=\"matrix(1 0 0 -1 0 502)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#52d17c\"></stop><stop offset=\".33\" stop-color=\"#4aa647\"></stop></linearGradient><linearGradient id=\"d-t2\" x1=\"194.4\" x2=\"194.4\" y1=\"335.33\" y2=\"161.68\" data-name=\"Безымянный градиент 4\" gradientTransform=\"matrix(1 0 0 -1 0 502)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#29852f\"></stop><stop offset=\".5\" stop-color=\"#4aa647\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"e-t2\" x1=\"80.49\" x2=\"311.45\" y1=\"297.22\" y2=\"497.54\" data-name=\"Безымянный градиент 5\" gradientTransform=\"matrix(1 0 0 -1 0 502)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#66d052\"></stop><stop offset=\"1\" stop-color=\"#85e972\"></stop></linearGradient><linearGradient id=\"g-t2\" x1=\"182.11\" x2=\"69.43\" y1=\"377\" y2=\"377\" data-name=\"Безымянный градиент 7\" gradientTransform=\"matrix(1 0 0 -1 0 502)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".18\" stop-color=\"#c0e075\" stop-opacity=\"0\"></stop><stop offset=\"1\" stop-color=\"#d1eb95\"></stop></linearGradient></defs><path d=\"M69.43 159.72c0-34.52 27.98-62.5 62.49-62.5h354.09v361.11c0 23.01-18.65 41.67-41.66 41.67H152.74c-46.01 0-83.31-37.31-83.31-83.33V159.72Z\" style=\"fill:url(#a-t2)\"></path><path d=\"M69.43 159.72c0-34.52 27.98-62.5 62.49-62.5h354.09v361.11c0 23.01-18.65 41.67-41.66 41.67H152.74c-46.01 0-83.31-37.31-83.31-83.33V159.72Z\" style=\"fill:url(#b-t2);fill-opacity:.7\"></path><path d=\"M69.43 229.17c0-34.52 27.98-62.5 62.49-62.5h187.46c-23.01 0-41.66 18.66-41.66 41.67v83.33c0 23.01-18.65 41.67-41.66 41.67h-83.31c-46.01 0-83.31 37.31-83.31 83.33v-187.5Z\" style=\"fill:url(#c-t2)\"></path><path d=\"M69.43 229.17c0-34.52 27.98-62.5 62.49-62.5h187.46c-23.01 0-41.66 18.66-41.66 41.67v83.33c0 23.01-18.65 41.67-41.66 41.67h-83.31c-46.01 0-83.31 37.31-83.31 83.33v-187.5Z\" style=\"fill:url(#d-t2);fill-opacity:.3\"></path><path d=\"M69.43 83.33C69.43 37.31 106.73 0 152.74 0h166.63v166.67H152.74c-46.01 0-83.31 37.31-83.31 83.33V83.33Z\" style=\"fill:url(#e-t2)\"></path><path d=\"M69.43 83.33C69.43 37.31 106.73 0 152.74 0h166.63v166.67H152.74c-46.01 0-83.31 37.31-83.31 83.33V83.33Z\" style=\"fill:url(#f-t2)\"></path><path d=\"M69.43 83.33C69.43 37.31 106.73 0 152.74 0h166.63v166.67H152.74c-46.01 0-83.31 37.31-83.31 83.33V83.33Z\" style=\"fill:url(#g-t2)\"></path><rect width=\"208.29\" height=\"166.67\" x=\"277.71\" rx=\"41.66\" ry=\"41.66\" style=\"fill:url(#h-t2)\"></rect><rect width=\"222.17\" height=\"222.22\" y=\"236.11\" rx=\"45.13\" ry=\"45.13\" style=\"fill:url(#i-t2)\"></rect><rect width=\"222.17\" height=\"222.22\" y=\"236.11\" rx=\"45.13\" ry=\"45.13\" style=\"fill-opacity:.3;fill:url(#j-t2)\"></rect><path d=\"M169.48 410.71h-34.25l-21.5-40.47c-.77-1.42-1.36-2.54-1.77-3.37-.35-.88-.74-1.89-1.15-3.01h-.35c-.53 1.42-1.03 2.57-1.5 3.45-.47.89-1.03 1.98-1.68 3.28l-22.3 40.11h-32.3l38.76-63.58-36.1-63.4h33.8l19.11 36.13c.77 1.48 1.42 2.78 1.95 3.9.59 1.06 1.18 2.33 1.77 3.81h.35l1.95-4.07c.53-1 1.24-2.33 2.12-3.98l19.82-35.77h32.21l-36.63 62.43 37.7 64.55Z\" style=\"fill:#fff\"></path></svg>"
+   },
+   {
+    "name": "Power BI",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 630 630\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n    <desc>Created with Sketch.</desc>\n    <defs>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-1-t3\">\n            <stop stop-color=\"#EBBB14\" offset=\"0%\"></stop>\n            <stop stop-color=\"#B25400\" offset=\"100%\"></stop>\n        </linearGradient>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-2-t3\">\n            <stop stop-color=\"#F9E583\" offset=\"0%\"></stop>\n            <stop stop-color=\"#DE9800\" offset=\"100%\"></stop>\n        </linearGradient>\n        <path d=\"M346,604 L346,630 L320,630 L153,630 C138.640597,630 127,618.359403 127,604 L127,183 C127,168.640597 138.640597,157 153,157 L320,157 C334.359403,157 346,168.640597 346,183 L346,604 Z\" id=\"path-3-t3\"></path>\n        <filter x=\"-9.1%\" y=\"-6.3%\" width=\"136.5%\" height=\"116.9%\" filterUnits=\"objectBoundingBox\" id=\"filter-4-t3\">\n            <feOffset dx=\"20\" dy=\"10\" in=\"SourceAlpha\" result=\"shadowOffsetOuter1\"></feOffset>\n            <feGaussianBlur stdDeviation=\"10\" in=\"shadowOffsetOuter1\" result=\"shadowBlurOuter1\"></feGaussianBlur>\n            <feColorMatrix values=\"0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.0530211976 0\" type=\"matrix\" in=\"shadowBlurOuter1\"></feColorMatrix>\n        </filter>\n        <linearGradient x1=\"50%\" y1=\"0%\" x2=\"50%\" y2=\"100%\" id=\"linearGradient-5-t3\">\n            <stop stop-color=\"#F9E68B\" offset=\"0%\"></stop>\n            <stop stop-color=\"#F3CD32\" offset=\"100%\"></stop>\n        </linearGradient>\n    </defs>\n    <g stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\">\n        <g transform=\"translate(77.500000, 0.000000)\">\n            <rect fill=\"url(#linearGradient-1-t3)\" x=\"256\" y=\"0\" width=\"219\" height=\"630\" rx=\"26\"></rect>\n            <g>\n                <use fill=\"black\" fill-opacity=\"1\" filter=\"url(#filter-4-t3)\" xlink:href=\"#path-3-t3\"></use>\n                <use fill=\"url(#linearGradient-2-t3)\" fill-rule=\"evenodd\" xlink:href=\"#path-3-t3\"></use>\n            </g>\n            <path d=\"M219,604 L219,630 L193,630 L26,630 C11.6405965,630 1.75851975e-15,618.359403 0,604 L0,341 C-1.75851975e-15,326.640597 11.6405965,315 26,315 L193,315 C207.359403,315 219,326.640597 219,341 L219,604 Z\" fill=\"url(#linearGradient-5-t3)\"></path>\n        </g>\n    </g>\n</svg>"
+   },
+   {
+    "name": "Tableau",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 53 53\">\n\t<g>\n\t\t<path style=\"fill: #7099a6;\" d=\"M26.19 2.45L26.19 4.91L21.79 4.91L21.79 6.51L26.19 6.51L26.19 11.41L27.91 11.41L27.91 6.51L32.42 6.51L32.42 4.91L27.91 4.91L27.91 0L26.19 0L26.19 2.45Z\"></path>\n\t\t<path style=\"fill: #eb912c;\" d=\"M11.81 8.69L11.81 12.26L5.15 12.26L5.15 14.5L11.81 14.5L11.81 21.75L14.28 21.75L14.28 14.5L21.04 14.5L21.04 12.26L14.28 12.26L14.28 5.12L11.81 5.12L11.81 8.69Z\"></path>\n\t\t<path style=\"fill: #59879b;\" d=\"M39.72 8.69L39.72 12.26L33.06 12.26L33.06 14.61L39.72 14.61L39.72 21.75L42.29 21.75L42.29 14.61L48.95 14.61L48.95 12.26L42.29 12.26L42.29 5.12L39.72 5.12L39.72 8.69Z\"></path>\n\t\t<path fill-rule=\"evenodd\" style=\"fill: #1f447e;\" d=\"M161.23 10.66L164.66 10.66L164.66 41.06L161.23 41.06L161.23 10.66ZM132.83 13.86L136.32 13.86L136.32 18.08C136.32 22.04 136.34 22.28 136.51 22.23C136.62 22.19 137.14 22.05 137.67 21.9C138.3 21.73 139.06 21.62 139.87 21.57C140.79 21.53 141.33 21.56 142.01 21.69C142.59 21.8 143.28 22.04 143.89 22.34C144.42 22.6 145.12 23.04 145.45 23.33C145.77 23.61 146.28 24.2 146.57 24.64C146.87 25.08 147.24 25.78 147.4 26.21C147.57 26.63 147.78 27.42 147.88 27.97C148 28.69 148.03 29.31 147.99 30.29C147.96 31.02 147.85 31.93 147.75 32.31C147.66 32.69 147.42 33.34 147.23 33.75C147.04 34.16 146.66 34.79 146.39 35.14C146.13 35.49 145.6 36.01 145.22 36.3C144.85 36.59 144.17 36.99 143.73 37.19C143.29 37.4 142.56 37.66 142.12 37.78C141.43 37.97 140.99 38 139.01 38.01C137.14 38.02 136.53 37.98 135.79 37.82C135.29 37.71 134.46 37.5 133.96 37.36C133.46 37.22 133.02 37.06 132.98 37.02C132.94 36.98 132.89 31.76 132.87 25.41L132.83 13.86ZM137.18 25.24L136.38 25.52L136.38 34.39C138.06 34.83 138.42 34.86 139.54 34.83C140.64 34.8 141 34.75 141.53 34.55C141.88 34.41 142.37 34.15 142.6 33.96C142.84 33.78 143.18 33.44 143.36 33.21C143.54 32.98 143.8 32.5 143.93 32.15C144.07 31.8 144.23 31.13 144.29 30.66C144.38 30.02 144.38 29.58 144.28 28.9C144.2 28.29 144.03 27.74 143.78 27.22C143.58 26.79 143.23 26.26 143.01 26.04C142.79 25.82 142.39 25.51 142.12 25.36C141.86 25.2 141.35 25 140.99 24.91C140.64 24.81 140.01 24.74 139.6 24.75C139.19 24.76 138.65 24.81 138.42 24.86C138.18 24.91 137.63 25.08 137.18 25.24ZM76 14.93L79.43 14.93L79.43 24.63L88.66 24.63L88.66 27.83L79.43 27.83L79.43 38.28L76 38.28L76 27.83L66.77 27.83L66.77 24.63L76 24.63L76 14.93Z\"></path>\n\t\t<path style=\"fill: #e8762c;\" d=\"M25.55 20.85L25.55 24.85L18.14 24.85L18.14 27.83L25.55 27.83L25.55 35.83L28.55 35.83L28.55 27.83L35.96 27.83L35.96 24.85L28.55 24.85L28.55 16.85L25.55 16.85L25.55 20.85Z\"></path>\n\t\t<path style=\"fill: #5b6591;\" d=\"M47.34 22.87L47.34 25.38L42.83 25.38L42.83 27.41L47.34 27.41L47.34 32.42L49.59 32.42L49.59 27.41L54.1 27.41L54.1 25.38L49.59 25.38L49.59 20.37L47.34 20.37L47.34 22.87Z\"></path>\n\t\t<path style=\"fill: #7099a6;\" d=\"M4.4 23.09L4.4 25.49L0 25.49L0 27.19L4.4 27.19L4.4 31.99L6.12 31.99L6.12 27.19L10.63 27.03L10.63 25.49L6.12 25.49L6.12 20.69L4.4 20.69L4.4 23.09Z\"></path>\n\t\t<path fill-rule=\"evenodd\" style=\"fill: #1f447e;\" d=\"M112.82 21.43L116.25 21.43L116.25 27.75C116.25 31.23 116.21 34.76 116.09 37.12L115.23 37.38C114.76 37.52 113.77 37.74 113.03 37.87C111.9 38.06 111.39 38.08 109.76 38.04C108.25 38 107.64 37.94 106.97 37.77C106.49 37.64 105.67 37.33 105.14 37.07C104.58 36.79 103.91 36.35 103.53 36.02C103.18 35.7 102.68 35.13 102.44 34.76C102.19 34.38 101.86 33.78 101.72 33.43C101.58 33.08 101.37 32.38 101.27 31.89C101.13 31.17 101.1 30.64 101.14 29.38C101.19 28.17 101.26 27.58 101.43 26.98C101.56 26.54 101.86 25.82 102.09 25.38C102.32 24.94 102.78 24.27 103.12 23.9C103.47 23.52 104.04 23.02 104.39 22.78C104.74 22.55 105.32 22.24 105.68 22.1C106.03 21.96 106.67 21.77 107.1 21.69C107.53 21.61 108.33 21.54 108.87 21.54C109.42 21.54 110.2 21.62 110.62 21.7C111.03 21.79 111.68 22.01 112.07 22.19C112.45 22.36 112.78 22.51 112.79 22.5C112.8 22.5 112.82 22.26 112.82 21.97L112.82 21.43ZM106.98 25.36C106.69 25.52 106.27 25.85 106.04 26.1C105.81 26.35 105.5 26.79 105.36 27.09C105.21 27.38 105.02 27.92 104.93 28.29C104.84 28.65 104.77 29.31 104.77 29.75C104.77 30.19 104.82 30.84 104.88 31.19C104.95 31.54 105.13 32.12 105.3 32.47C105.5 32.89 105.82 33.32 106.23 33.7C106.63 34.07 107.1 34.38 107.51 34.54C108.01 34.74 108.41 34.8 109.44 34.85C110.17 34.88 111.09 34.84 111.58 34.77C112.05 34.7 112.49 34.61 112.56 34.57C112.64 34.52 112.7 33.13 112.75 30.15L112.82 25.81C111.94 25.33 111.45 25.11 111.15 25.01C110.86 24.9 110.18 24.8 109.65 24.78C108.99 24.75 108.5 24.79 108.09 24.91C107.77 25 107.27 25.2 106.98 25.36ZM218.98 21.43L222.41 21.43L222.41 26.79C222.41 29.74 222.38 33.27 222.25 37.12L221.39 37.38C220.92 37.52 219.97 37.74 219.27 37.85C218.38 38.01 217.53 38.07 216.38 38.07C215.47 38.07 214.42 38.02 214.04 37.96C213.66 37.89 212.91 37.7 212.38 37.53C211.81 37.35 211.07 37 210.61 36.7C210.16 36.41 209.54 35.9 209.22 35.55C208.91 35.21 208.47 34.61 208.26 34.23C208.05 33.85 207.76 33.15 207.62 32.69C207.41 32.02 207.35 31.5 207.3 30.29C207.27 29.32 207.3 28.46 207.38 27.99C207.45 27.58 207.63 26.89 207.78 26.45C207.92 26.01 208.25 25.31 208.51 24.9C208.76 24.49 209.3 23.84 209.71 23.46C210.17 23.04 210.77 22.61 211.26 22.37C211.7 22.16 212.34 21.9 212.7 21.8C213.05 21.71 213.92 21.6 214.63 21.57C215.58 21.53 216.13 21.57 216.72 21.69C217.17 21.79 217.84 22.01 218.23 22.19C218.61 22.36 218.94 22.51 218.95 22.5C218.97 22.5 218.98 22.26 218.98 21.97L218.98 21.43ZM213.14 25.36C212.85 25.52 212.43 25.85 212.2 26.1C211.97 26.35 211.67 26.79 211.52 27.09C211.37 27.38 211.18 27.92 211.09 28.29C211 28.65 210.93 29.36 210.93 29.86C210.93 30.36 211 31.07 211.09 31.43C211.18 31.8 211.35 32.3 211.48 32.55C211.61 32.8 211.94 33.24 212.21 33.52C212.48 33.81 212.92 34.15 213.18 34.28C213.45 34.42 213.93 34.61 214.26 34.7C214.63 34.81 215.24 34.87 215.95 34.87C216.55 34.87 217.4 34.82 217.82 34.76C218.25 34.7 218.66 34.61 218.72 34.57C218.81 34.52 218.86 33.23 218.89 30.14L218.92 25.77C217.84 25.22 217.24 24.99 216.88 24.9C216.53 24.81 215.93 24.74 215.54 24.75C215.16 24.75 214.58 24.83 214.26 24.91C213.93 25 213.43 25.2 213.14 25.36ZM186.78 21.59C187.4 21.62 188.19 21.72 188.55 21.81C188.9 21.9 189.48 22.11 189.83 22.28C190.19 22.44 190.77 22.79 191.12 23.06C191.48 23.33 191.98 23.83 192.24 24.17C192.5 24.51 192.87 25.13 193.07 25.54C193.27 25.95 193.53 26.67 193.65 27.14C193.77 27.61 193.91 28.56 194.02 30.5L182.16 30.5L182.23 30.9C182.26 31.12 182.39 31.59 182.49 31.94C182.6 32.29 182.88 32.84 183.1 33.15C183.32 33.46 183.65 33.83 183.82 33.96C184 34.09 184.36 34.31 184.63 34.45C184.89 34.58 185.35 34.75 185.65 34.83C185.95 34.91 186.75 34.98 187.47 34.98C188.18 34.98 189.2 34.91 189.73 34.82C190.26 34.73 191.01 34.55 191.39 34.43C191.77 34.31 192.27 34.12 192.49 34.01C192.71 33.9 192.94 33.8 193 33.8C193.07 33.8 193.11 34.41 193.11 37L192.52 37.27C192.19 37.42 191.51 37.66 190.99 37.81C190.47 37.95 189.52 38.13 188.87 38.2C187.98 38.29 187.38 38.29 186.45 38.2C185.77 38.13 184.78 37.95 184.25 37.8C183.72 37.65 182.95 37.35 182.55 37.13C182.14 36.91 181.45 36.4 181.01 35.99C180.56 35.58 180 34.91 179.74 34.5C179.48 34.09 179.16 33.39 179.01 32.95C178.86 32.51 178.68 31.74 178.61 31.25C178.53 30.7 178.51 29.93 178.55 29.33C178.58 28.77 178.71 27.93 178.83 27.46C178.95 26.99 179.24 26.22 179.47 25.75C179.7 25.28 180.13 24.61 180.41 24.26C180.7 23.91 181.27 23.37 181.68 23.06C182.09 22.75 182.78 22.36 183.21 22.18C183.63 22 184.36 21.79 184.82 21.7C185.37 21.6 186.03 21.56 186.78 21.59ZM184.43 25.41C184.11 25.6 183.66 25.97 183.42 26.23C183.19 26.5 182.88 26.94 182.74 27.22C182.6 27.5 182.48 27.77 182.48 27.83C182.48 27.9 183.83 27.94 186.32 27.94L190.16 27.94C190.05 27.15 189.95 26.76 189.87 26.55C189.78 26.35 189.52 25.97 189.29 25.72C189.01 25.41 188.67 25.19 188.28 25.04C187.95 24.93 187.35 24.81 186.94 24.78C186.46 24.76 185.97 24.8 185.59 24.9C185.27 24.99 184.75 25.22 184.43 25.41ZM235.71 21.86L239.27 21.86L239.26 27.22C239.26 32.27 239.27 32.62 239.47 33.27C239.6 33.67 239.84 34.14 240.04 34.38C240.23 34.6 240.63 34.9 240.93 35.04C241.22 35.18 241.78 35.34 242.16 35.39C242.57 35.45 243.15 35.45 243.56 35.39C243.94 35.34 244.5 35.18 244.79 35.04C245.09 34.9 245.49 34.6 245.68 34.38C245.88 34.14 246.13 33.67 246.25 33.27C246.45 32.62 246.46 32.27 246.46 21.86L249.97 21.86L249.95 27.65C249.94 33.13 249.93 33.46 249.73 34.07C249.61 34.42 249.36 34.95 249.17 35.24C248.98 35.54 248.65 35.95 248.42 36.17C248.2 36.39 247.72 36.74 247.37 36.95C247.02 37.16 246.34 37.45 245.87 37.6C245.33 37.77 244.61 37.9 243.94 37.95C243.34 37.98 242.38 37.98 241.79 37.94C241.12 37.9 240.39 37.77 239.86 37.6C239.38 37.45 238.71 37.16 238.35 36.95C238 36.74 237.53 36.39 237.3 36.17C237.08 35.95 236.74 35.54 236.55 35.24C236.37 34.95 236.12 34.42 236 34.07C235.79 33.47 235.78 33.1 235.75 27.65L235.71 21.86Z\"></path>\n\t\t<path style=\"fill: #c72035;\" d=\"M11.81 34.39L11.81 37.96L5.15 37.96L5.15 40.31L11.81 40.31L11.81 47.45L14.38 47.45L14.38 40.31L21.04 40.31L21.04 37.96L14.38 37.96L14.38 30.82L11.81 30.82L11.81 34.39Z\"></path>\n\t\t<path style=\"fill: #1f447e;\" d=\"M39.72 34.39L39.72 37.96L33.06 37.96L33.06 40.2L39.72 40.2L39.72 47.45L42.29 47.45L42.29 40.2L48.95 40.2L48.95 37.96L42.29 37.96L42.29 30.82L39.72 30.82L39.72 34.39Z\"></path>\n\t\t<path style=\"fill: #5b6591;\" d=\"M25.98 43.46L25.98 45.96L21.47 45.96L21.47 47.99L25.98 47.99L25.98 53L28.23 53L28.23 47.99L32.74 47.99L32.74 45.96L28.23 45.96L28.23 40.95L25.98 40.95L25.98 43.46Z\"></path>\n\t</g>\n</svg>"
+   },
+   {
+    "name": "Numpy",
+    "svg": "<svg class=\"cs-tool-logo\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><path fill=\"#4DABCF\" d=\"m55.012 26.006-21.38-10.789L10.154 26.93l21.969 11.027Zm9.808 4.951L87.241 42.28 63.982 53.955l-22-11.043Zm29.948-15.581 23.037 11.552L97.2 37.272 74.735 25.938ZM84.853 10.4 64.113 0 43.598 10.24 64.97 21.014ZM68.64 99.702V128l25.122-12.537-.023-28.31ZM93.727 77.27l-.028-28.012-25.06 12.458V89.74Zm30.158-5.246v28.41l-21.43 10.69-.017-28.279zm0-9.935V34.25l-21.47 10.673.016 28.068z\"></path><path fill=\"#4c75cf\" d=\"m59.77 61.716-16.918-8.512V89.97s-20.7-44.033-22.612-47.99c-.246-.513-1.263-1.07-1.522-1.209-3.731-1.947-14.603-7.45-14.603-7.45v64.977l15.04 8.063V72.382s20.478 39.346 20.689 39.78c.214.429 2.257 4.57 4.459 6.028 2.92 1.939 15.458 9.477 15.458 9.477z\"></path></svg>"
+   }
+  ]
+ },
+ "projects": {
+  "eyebrow": "Projects",
+  "title": "What You’ll Build with Data Analytics Training in Sholinganallur",
+  "sub": "You’ll build working projects from the ground up, apply the concepts you learn, and add each completed project to your GitHub portfolio.",
+  "items": [
+   {
+    "tag": "Project 1",
+    "title": "E-Commerce Sales Performance",
+    "text": "Build a comprehensive data pipeline to clean raw transactional records and uncover hidden purchasing trends across multiple retail channels. Develop an interactive exploratory analysis that highlights seasonal sales spikes and identifies top-performing product categories."
+   },
+   {
+    "tag": "Project 2",
+    "title": "Supply Chain Logistics and Inventory Optimization Dashboard",
+    "text": "Design a dynamic Power BI dashboard to monitor real-time inventory levels and track supplier delivery performance across global warehouses. Create automated visual alerts that help operations teams prevent stockouts and reduce excess holding costs."
+   },
+   {
+    "tag": "Project 3",
+    "title": "Predictive Customer Churn and Retention Model for Banking",
+    "text": "Develop a machine learning model to predict which bank customers are most likely to close their accounts within the next quarter. Create actionable risk scores that allow the retention team to proactively offer targeted incentives."
+   },
+   {
+    "tag": "Project 4",
+    "title": "Automated SaaS Revenue and User Engagement Pipeline",
+    "text": "Build an automated ELT pipeline using dbt to transform raw subscription data into clean, analytics-ready financial models. Design a fully documented data warehouse schema that tracks monthly recurring revenue and user activation rates."
+   },
+   {
+    "tag": "Project 5",
+    "title": "Employee Attrition Prediction",
+    "text": "Develop a predictive analytics solution to identify key factors driving employee turnover and forecast future attrition risks across departments. Create an interactive HR dashboard that visualizes workforce demographics, satisfaction scores, and retention metrics for leadership."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your Course Trainers",
+  "title": "Guidance From Trainers With Real-World Experience",
+  "sub": "",
+  "items": [
+   {
+    "photo": "{{uploads}}/2026/10/s-hemalatha-1-300x300.jpg",
+    "name": "Hemalatha S",
+    "role": "Industry Mentor",
+    "bio": "Industry expert and technical trainer specializing in AI, Python, SQL, and Data Analysis, with corporate training experience and a strong focus on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Analysis",
+     "AI/ML",
+     "Data Structures & Algorithms"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/manoj-d-300x300.jpg",
+    "name": "Manoj D",
+    "role": "Data Engineering Mentor",
+    "bio": "Passionate about Data Engineering and AI/ML, with hands‑on experience in Python, SQL, Data Analytics, and modern data technologies. Helps learners understand concepts through practical, industry‑oriented training.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Data Engineering",
+     "AI/ML",
+     "AWS"
+    ]
+   },
+   {
+    "photo": "{{uploads}}/2026/10/mentor-new-300x300.jpg",
+    "name": "Faizal Ahmed",
+    "role": "Industry Mentor",
+    "bio": "Ex‑Fidelity industry expert and technical trainer specialising in Python, SQL and Azure data engineering with Data Factory, Databricks and PySpark. Focused on practical, industry‑oriented learning through real‑time examples and projects.",
+    "tags": [
+     "Python",
+     "SQL",
+     "Azure Data Factory",
+     "Azure Databricks",
+     "PySpark"
+    ]
+   }
+  ]
+ },
+ "cert": {
+  "eyebrow": "Certification",
+  "title": "Data Analytics Course Certification",
+  "sub": "",
+  "image": "",
+  "name": "",
+  "items": [
+   {
+    "title": "Verified Certificate",
+    "text": "Unique certificate ID that can be used to verify your credentials."
+   },
+   {
+    "title": "Shareable Credential",
+    "text": "Add your certificate to LinkedIn, your resume, or professional portfolio."
+   },
+   {
+    "title": "Based on Course Completion",
+    "text": "Earn your certificate after completing the required learning and project requirements."
+   }
+  ]
+ },
+ "placement": {
+  "eyebrow": "Placement",
+  "title": "Data Analytics Training Placement Assistance",
+  "sub": "Data Analytics Training Placement support continues even after your learning modules are complete, helping you strengthen your resume, present your projects, prepare for interviews, and pursue relevant job opportunities.",
+  "cta": "Talk to a placement counsellor",
+  "stats": [
+   {
+    "value": "500+",
+    "label": "Trained"
+   },
+   {
+    "value": "100%",
+    "label": "Placed"
+   },
+   {
+    "value": "120+",
+    "label": "Projects built"
+   }
+  ],
+  "kicker": "Your road to the offer",
+  "steps": [
+   {
+    "title": "Resume built around your projects",
+    "text": "Rewritten around the work in your portfolio, not a generic template."
+   },
+   {
+    "title": "Mock interviews with working mentors",
+    "text": "The technical and HR questions you will actually be asked, rehearsed until they are easy."
+   },
+   {
+    "title": "Referrals to our hiring partners",
+    "text": "Your portfolio goes in front of companies hiring for these roles."
+   },
+   {
+    "title": "Offer in hand? We stay until you join",
+    "text": "Negotiation guidance and joining support."
+   }
+  ]
+ },
+ "skills": {
+  "eyebrow": "Skills You’ll Gain from Data Analytics Training in Sholinganallur",
+  "title": "By the end, you can do this",
+  "items": [
+   "Turn raw datasets into meaningful business insights using practical analytics techniques.",
+   "Write advanced SQL queries to extract, transform, filter, join, and analyze data efficiently.",
+   "Use Python, Pandas, NumPy, Matplotlib, and Seaborn for data analysis and visualization.",
+   "Clean, organize, analyze, and report data using advanced Excel functions, Pivot Tables, and charts.",
+   "Build interactive dashboards with KPIs, filters, drill-throughs, and business-focused visualizations.",
+   "Create calculated measures, build relationships, and develop efficient analytical data models.",
+   "Present complex datasets through clear, interactive, and decision-focused visualizations.",
+   "Apply analytics skills to retail, ecommerce, finance, supply chain, and other business scenarios.",
+   "Develop practical analytics projects that demonstrate your SQL, Python, Excel, and Power BI capabilities.",
+   "Build the technical, analytical, and presentation skills required for Data Analyst and Business Intelligence opportunities."
+  ]
+ },
+ "roles": {
+  "eyebrow": "Job roles & salary",
+  "title": "Where this takes you",
+  "sub": "Learn practical skills and explore job roles that match your interests. Discover salary opportunities and take your first step toward a successful tech career.",
+  "cards": [
+   {
+    "title": "Data Analyst",
+    "text": "Analyze data, identify trends, and generate actionable insights using SQL, Excel, Python and visualization tools."
+   },
+   {
+    "title": "Business Analyst",
+    "text": "Analyze business requirements and data to support strategic decisions and improve business performance."
+   },
+   {
+    "title": "BI Analyst",
+    "text": "Build interactive dashboards, reports, and data visualizations to track KPIs and support data-driven decisions."
+   },
+   {
+    "title": "Reporting Analyst",
+    "text": "Create reports, analyze performance metrics, and transform business data into meaningful data."
+   }
+  ],
+  "table": {
+   "head": [
+    "Role",
+    "Fresher (0–2 yrs)",
+    "Mid (2–5 yrs)",
+    "Senior (5+ yrs)"
+   ],
+   "rows": [
+    [
+     "Data Analyst",
+     "₹4–6 LPA",
+     "₹6–10 LPA",
+     "₹10–15+ LPA"
+    ],
+    [
+     "Business Analyst",
+     "₹4–6 LPA",
+     "₹6–10 LPA",
+     "₹10–15+ LPA"
+    ],
+    [
+     "BI Analyst",
+     "₹4–6 LPA",
+     "₹7–11 LPA",
+     "₹11–16+ LPA"
+    ],
+    [
+     "Reporting Analyst",
+     "₹3.5–5.5 LPA",
+     "₹6–9 LPA",
+     "₹9–14+ LPA"
+    ]
+   ]
+  }
+ },
+ "videos": {
+  "eyebrow": "Video stories",
+  "title": "Hear it from our learners",
+  "sub": "Real learners on what changed for them after Intellea."
+ },
+ "reviews": {
+  "eyebrow": "Learner stories",
+  "title": "In their own words",
+  "sub": "",
+  "items": [
+   {
+    "name": "Harish",
+    "course": "",
+    "initials": "H",
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently."
+   },
+   {
+    "name": "Oviiyaa Chandrasekar",
+    "course": "",
+    "initials": "OC",
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate."
+   },
+   {
+    "name": "Kanagapriya",
+    "course": "",
+    "initials": "K",
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand."
+   },
+   {
+    "name": "Harikrishnan K",
+    "course": "",
+    "initials": "HK",
+    "text": "Learning at intellea IT company internship is exceeded my expectations and feels too confidence. The experienced trainers explained every topic with practical examples and industry insights. The AI-powered learning portal made it easy to revise concepts and practice anytime. The real-time projects improved my technical skills, problem-solving ability, and confidence. I highly recommend intellea to anyone looking for a software training institute in Chennai."
+   },
+   {
+    "name": "Mehshan Khan",
+    "course": "",
+    "initials": "MK",
+    "text": "I enrolled at INTELLEA to gain practical IT skills. The placement support, resume guidance, and mock interviews prepared me well for job opportunities. The real-time projects improved my technical skills, problem-solving ability, and confidence. The experienced trainers explained every topic with practical examples and industry insights. If you want practical learning and industry-ready skills, INTELLEA is an excellent choice."
+   },
+   {
+    "name": "Lamia Luqman",
+    "course": "",
+    "initials": "LL",
+    "text": "My friend referred me to this course, and It completely changed my Skills. The trainers are people with experience from Fidelity and Amazon."
+   },
+   {
+    "name": "Abu Baker",
+    "course": "",
+    "initials": "AB",
+    "text": "The internship certificate and real-world project validation gave a massive boost to my otherwise empty resume."
+   }
+  ]
+ },
+ "placed": {
+  "eyebrow": "Proudly placed",
+  "title": "Our learners, now at <b>leading companies</b>",
+  "sub": "Recent Intellea learners and the offers they earned.",
+  "items": [
+   {
+    "src": "{{theme}}/assets/home/placed-12.webp",
+    "alt": "Srinidhi R, Data Analyst, placed at TCS (36 LPA)",
+    "name": "Srinidhi R",
+    "role": "Data Analyst",
+    "company": "TCS",
+    "package": "36 LPA"
+   }
+  ]
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Common Questions About the Data Analytics Course in Sholinganallur",
+  "sub": "",
+  "items": [
+   {
+    "q": "Why should I choose Intellea for Data Analytics Training in Sholinganallur?",
+    "a": "<p>Intellea stands out by offering industry-focused, practical learning with real-world projects and strong placement support right in Sholinganallur. Our beginner-to-intermediate tracks ensure you build job-ready skills with dedicated expert guidance every step of the way.</p>"
+   },
+   {
+    "q": "How much does the Data Analytics course cost?",
+    "a": "<p>Our course offering incredible value for the comprehensive, hands-on training provided. We also occasionally run special offers or skill development initiatives, so it is best to check with our advisors for the latest fees.</p>"
+   },
+   {
+    "q": "Who are the Data Analytics trainers at Intellea?",
+    "a": "<p>You will learn from experienced industry experts who break down complex topics with practical examples and real-world insights. While specific trainer names vary by batch, all mentors are seasoned professionals dedicated to making you truly job-ready.</p>"
+   },
+   {
+    "q": "What training modes are available for the Data Analytics course?",
+    "a": "<p>Intellea offers flexible batch options, including offline classroom sessions at our Sholinganallur center and interactive live online training. This flexibility ensures you can easily pick a learning mode and schedule that perfectly fits your personal and professional life.</p>"
+   },
+   {
+    "q": "What real-world projects are included in the Data Analytics course?",
+    "a": "<p>The curriculum includes hands-on project portfolios where you apply tools like SQL, Python, Excel, and Power BI to actual business scenarios. These capstone projects are specifically designed to prove your practical skills to future employers and build an interview-ready portfolio.</p>"
+   },
+   {
+    "q": "How long does the Data Analytics course take to complete?",
+    "a": "<p>The program is structured as an intensive 3-month learning journey, balancing deep skill-building with a quick transition to the workforce. This duration is carefully designed to take you smoothly from a beginner level to a confident, intermediate data analyst.</p>"
+   },
+   {
+    "q": "What if I miss a Data Analytics training session?",
+    "a": "<p>Don’t stress, as Intellea provides flexible batch options and backup classes or recordings to ensure you never fall behind on your learning. Our 24/7 coding support and AI-powered Intellea Assistant also help you catch up on any missed concepts at your own comfortable pace.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement assistance after the Data Analytics course?",
+    "a": "<p>Absolutely, we offer dedicated career guidance, resume building, and strong placement support to help you confidently land your dream IT job. Our successful alumni network is already working in leading tech companies and growing startups, proving our reliable placement track record.</p>"
+   },
+   {
+    "q": "Is a Data Analytics certification worth it?",
+    "a": "<p>Yes, it is a powerful career accelerator that validates your hands-on skills and makes your resume stand out to top tech recruiters. Every industry today needs professionals who can turn raw data into actionable insights, making this certification highly valuable.</p>"
+   },
+   {
+    "q": "How can I contact the Intellea course advisor?",
+    "a": "<p>You can easily reach out to our friendly team by calling Please contact our course advisor at <a href=\"tel:+917448848481\">+91 7448848481</a>, or you can share your queries through <a href=\"mailto:info@intelleatech.com\">info@intelleatech.com</a>.</p>"
+   }
+  ]
+ },
+ "more": {
+  "eyebrow": "Keep exploring",
+  "title": "More career-focused tracks",
+  "sub": "",
+  "slugs": [
+   "generative-ai-training-in-sholinganallur",
+   "digital-marketing-training-course-in-sholinganallur"
+  ],
+  "all": "See all 3 courses"
+ },
+ "final": {
+  "title": "Not sure where to start?",
+  "text": "Talk to a counsellor about the right course, batch timings, fees, projects and placement support.",
+  "button": "Book a free counselling session"
+ }
+}

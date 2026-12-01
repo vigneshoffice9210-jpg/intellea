@@ -1,0 +1,44 @@
+{
+ "hero": {
+  "eyebrow": "Course catalog",
+  "title": "Pick your track. We build the rest around you.",
+  "sub": "Open any course for the full syllabus scope, tools and career paths."
+ },
+ "branchesQ": "Pick your branch, then your course",
+ "includes": {
+  "eyebrow": "Every course includes",
+  "title": "More than lectures: <b>a path into the job</b>",
+  "sub": "Whichever course you choose, the way we teach it stays the same: learn from experts in the classroom, build real projects, and get placed.",
+  "items": [
+   {
+    "title": "Expert-led classes",
+    "text": "Learn in person at our Chennai branches from trainers who work in the industry."
+   },
+   {
+    "title": "Industry-level projects",
+    "text": "Build portfolio projects the way teams build them at work, not slideware."
+   },
+   {
+    "title": "Dedicated mentor support",
+    "text": "Regular doubt-clearing sessions and a mentor who unblocks you as you go."
+   },
+   {
+    "title": "Placement support",
+    "text": "Resume building, mock interviews and direct referrals to hiring partners."
+   },
+   {
+    "title": "Industry certificate",
+    "text": "A certificate employers value, backed by a portfolio that proves your skills."
+   },
+   {
+    "title": "Flexible batches",
+    "text": "Morning and evening classes that fit around college or work."
+   }
+  ]
+ },
+ "final": {
+  "title": "Curious about enrollment procedures?",
+  "text": "Get clear guidance on program selection, batch timing, fees, project exposure and career support.",
+  "button": "Book a free counselling session"
+ }
+}

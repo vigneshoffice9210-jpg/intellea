@@ -1,0 +1,176 @@
+{
+ "hero": {
+  "eyebrow": "Why Intellea",
+  "title": "Proof beats theory, <em>every time.</em>",
+  "sub": "We built a Work & Learn school around one idea: you should graduate with real, shipped work and the confidence to prove it. Here’s what that looks like.",
+  "photo": {
+   "src": "{{theme}}/assets/course-hero/course-hero-practice.webp",
+   "alt": "Learners at their desks in an Intellea lab while a mentor checks in"
+  },
+  "rating": "4.9",
+  "reviews": "455 Google reviews",
+  "trust": "500+ trained · 100% placed · 120+ projects built",
+  "secondary": "Explore programs"
+ },
+ "points": {
+  "eyebrow": "",
+  "title": "What learning at Intellea looks like",
+  "sub": "Six things you get here that a certificate course will not give you.",
+  "cards": [
+   {
+    "title": "Small batches, real attention",
+    "text": "Batches stay small, so your mentor knows your code, your doubts and where you are stuck. You are never one face in a crowded hall."
+   },
+   {
+    "title": "Real projects from day one",
+    "text": "You build from the first week: data pipelines, dashboards, AI workflows and full applications, then deploy them and keep them in a portfolio you can show."
+   },
+   {
+    "title": "An internship after the course",
+    "text": "Once the course is done, an internship puts your skills to work on real tasks, with a certificate that tells employers what you actually did."
+   },
+   {
+    "title": "Courses built for AI-era jobs",
+    "text": "Data engineering, cloud, AI and full stack programs, taught with the tools and practices companies are hiring for now."
+   },
+   {
+    "title": "Batches that fit your life",
+    "text": "Weekday, weekend and fast-track batches, so you can learn alongside college or a job and still finish strong."
+   },
+   {
+    "title": "Taught in your language",
+    "text": "Concepts explained in English, Tamil or Hindi. When you message us, you reach the people who teach you, usually the same day."
+   }
+  ]
+ },
+ "approach": {
+  "eyebrow": "Our approach",
+  "title": "Built like an apprenticeship, not a lecture hall",
+  "sub": "Three principles shape everything we do, from your first session to your first offer.",
+  "rows": [
+   {
+    "eyebrow": "The gap we close",
+    "title": "Certificates don’t get you hired. Shipped work does",
+    "text": "Most courses stop at theory and a PDF. Employers ask a different question: can you actually build, deploy and explain something real? Every Intellea learner answers that with a portfolio of production-style projects, not just a completion badge.",
+    "image": {
+     "src": "{{theme}}/assets/photos/why-shipped.webp",
+     "alt": "A learner presenting his code on the projector"
+    }
+   },
+   {
+    "eyebrow": "How we teach",
+    "title": "Learn by doing, guided by people who ship for a living",
+    "text": "Our mentors are working engineers and product people. Sessions are hands-on: you build data pipelines, dashboards, AI workflows and full applications, reviewed the way a real team reviews code, so the habits you form are the ones industry expects.",
+    "image": {
+     "src": "{{theme}}/assets/course-hero/course-hero-mentor.webp",
+     "alt": "A mentor guiding learners at their laptops in an Intellea lab"
+    }
+   },
+   {
+    "eyebrow": "Where it leads",
+    "title": "A career engine that stays with you until you’re placed",
+    "text": "Skill assessment, a personal roadmap, mock interviews, resume and portfolio reviews, and referrals into hiring partners. Support doesn’t end when the syllabus does. It continues right up to your offer letter.",
+    "image": {
+     "src": "{{theme}}/assets/course-hero/course-hero-team.webp",
+     "alt": "Intellea learners at their laptops around a table in a session"
+    }
+   }
+  ]
+ },
+ "path": {
+  "eyebrow": "Your path",
+  "title": "From your first call to your first offer",
+  "sub": "What happens after you enquire, step by step.",
+  "steps": [
+   {
+    "title": "Free counselling",
+    "text": "Tell us your background and your goal. Together we pick the course, the batch and the branch that fit."
+   },
+   {
+    "title": "Learn by building",
+    "text": "Classes in small batches, where every concept turns into hands-on work, with your mentor in the room."
+   },
+   {
+    "title": "Projects, reviewed",
+    "text": "Real projects, reviewed the way a team reviews code, collected into a portfolio you can show."
+   },
+   {
+    "title": "Interview ready",
+    "text": "Resume and portfolio reviews and mock interviews, until you can explain your work with confidence."
+   },
+   {
+    "title": "Internship and offers",
+    "text": "An internship after the course, then referrals to hiring companies, right up to your offer letter."
+   }
+  ]
+ },
+ "mentors": {
+  "eyebrow": "Your mentors",
+  "title": "Learn from people who do this work every day",
+  "sub": "The mentors who run your sessions, review your projects and get you ready for interviews."
+ },
+ "note": {
+  "lead": "Why we started Intellea",
+  "paras": [
+   "We kept meeting sharp, capable people who couldn't get past the first interview, not because they lacked the ability, but because a certificate can't show what you can actually build. That never sat right with us.",
+   "So we started Intellea in Chennai with one stubborn idea: learn the way you'll actually work. Small batches. Real projects from day one. Mentors who still write production code and will tell you honestly when something isn't good enough yet. We're not a giant institute, and we don't want to be. When you message us, you reach the people who teach you, in English, Tamil or Hindi, usually the same day.",
+   "If that sounds like the kind of team you'd want in your corner, come build something with us. We'll take it seriously, because it's your career, and we don't forget that."
+  ],
+  "sign": "The team at Intellea",
+  "place": "Perungudi, Chennai · we read every message ourselves"
+ },
+ "stats": {
+  "eyebrow": "",
+  "title": "Numbers that mean something",
+  "sub": "The same numbers you will see across our site, counted from real learners and real reviews.",
+  "items": [
+   {
+    "value": "500",
+    "suffix": "+",
+    "label": "Students trained"
+   },
+   {
+    "value": "100",
+    "suffix": "%",
+    "label": "Learners placed"
+   },
+   {
+    "value": "120",
+    "suffix": "+",
+    "label": "Projects built"
+   },
+   {
+    "value": "4.9",
+    "suffix": "★",
+    "label": "Google rating, 455 reviews"
+   }
+  ]
+ },
+ "reviews": {
+  "eyebrow": "In their words",
+  "title": "What learners say on Google",
+  "sub": "Rated 4.9 out of 5 from 455 reviews. A few of them, word for word.",
+  "items": [
+   {
+    "text": "The course is simple to follow and matches exactly what companies look for. The mentors guide you through every single step patiently.",
+    "initials": "H",
+    "name": "Harish"
+   },
+   {
+    "text": "The internship support here is the real deal. You get to work on practical tasks that help you understand how IT companies actually operate.",
+    "initials": "OC",
+    "name": "Oviiyaa Chandrasekar"
+   },
+   {
+    "text": "A fantastic starting point for college graduates near Karapakkam. They turn confusing coding theories into simple logic anyone can understand.",
+    "initials": "K",
+    "name": "Kanagapriya"
+   }
+  ]
+ },
+ "final": {
+  "title": "Like what you've read? Come build with us.",
+  "text": "Have a chat with the people who'll actually teach you, about programs, batches, fees and the career support behind them.",
+  "button": "Book a free counselling session"
+ }
+}

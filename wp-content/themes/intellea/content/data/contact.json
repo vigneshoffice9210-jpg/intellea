@@ -1,0 +1,119 @@
+{
+ "hero": {
+  "eyebrow": "Contact",
+  "title": "Let’s talk about <em>your career</em>",
+  "sub": "Get clear guidance on program selection, batch timing, fees, project exposure and placement support. Reach us however you like, and a real person replies, usually the same day, in English, Tamil or Hindi.",
+  "photo": {
+   "src": "{{theme}}/assets/photos/contact-hero.webp",
+   "alt": "An Intellea counsellor talking one to one with a learner"
+  }
+ },
+ "talk": {
+  "eyebrow": "Talk to us",
+  "title": "However you reach us, a <b>real person</b> replies",
+  "sub": "Programs, batch timings, fees, projects or placement support: ask us anything. We usually reply the same day.",
+  "kicker": "Call a counsellor",
+  "hours": "Mon–Sat, 9am–7pm IST",
+  "langs": [
+   "English",
+   "Tamil",
+   "Hindi"
+  ],
+  "tiles": [
+   {
+    "label": "Free counselling",
+    "title": "Prefer we call you?",
+    "sub": "Leave your details and a counsellor walks you through programs, fees and the next batch. No pressure, just clarity.",
+    "href": ""
+   },
+   {
+    "label": "Email",
+    "title": "info@intelleatech.com",
+    "sub": "For course details and fees",
+    "href": "mailto:info@intelleatech.com"
+   }
+  ]
+ },
+ "next": {
+  "eyebrow": "What happens next",
+  "title": "From hello to a <b>clear plan</b>",
+  "steps": [
+   {
+    "title": "You reach out",
+    "text": "Call, WhatsApp, email or leave your details, whichever is easiest for you."
+   },
+   {
+    "title": "A counsellor calls you",
+    "text": "Usually the same day. We ask where you are today and where you want to get to."
+   },
+   {
+    "title": "You get a clear plan",
+    "text": "The right course, a batch that fits your day, the fees, and an invitation to visit a branch."
+   }
+  ]
+ },
+ "visit": {
+  "eyebrow": "Visit us",
+  "title": "Three branches, <b>one Intellea</b>",
+  "branches": [
+   {
+    "name": "Intellea Perungudi",
+    "address": "1st Floor, 1st Main Road, Nehru Nagar, Perungudi, OMR, Chennai 600041",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Plot%20No.389%2C%201st%20Floor%2C%201st%20Main%20Road%2C%20Nehru%20Nagar%2C%20Perungudi%2C%20OMR%2C%20Chennai%20600041"
+   },
+   {
+    "name": "Intellea Anna Nagar",
+    "address": "2nd Floor, PD Trade Center, 2nd Ave, Y Block, Anna Nagar, Chennai 600040",
+    "maps": "https://maps.google.com/maps?sca_esv=3df275b9ba1b61df&pvq=Cg0vZy8xMV8wYzNyX21rSiZpbnRlbGxlYSBhbm5hIG5hZ2FyIGdpdmUgbWUgZ29vZ2xlIG1hcIABAQ&fvr=1&vet=10CAAQoqAOahcKEwio08X4vaeYAxUAAAAAHQAAAAAQCA..i&cs=1&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a526505f833ad53:0x850a927f10fbb737"
+   },
+   {
+    "name": "Intellea Sholinganallur",
+    "address": "3rd Floor, Rajiv Gandhi Salai, Pallikoodam Street, New Kumaran Nagar, Sholinganallur, Chennai 600119",
+    "maps": ""
+   }
+  ]
+ },
+ "times": {
+  "eyebrow": "Batch timings",
+  "title": "Pick a time that <b>fits your day</b>",
+  "note": "Morning and evening classes, so you can learn around college or work.",
+  "cta": "Ask about a seat"
+ },
+ "faq": {
+  "eyebrow": "FAQ",
+  "title": "Questions, answered",
+  "sub": "Everything you need to know about learning and getting placed with Intellea.",
+  "items": [
+   {
+    "q": "What is Intellea?",
+    "a": "<p>Intellea is a Work &amp; Learn school based in Chennai, India where you build real cloud, data engineering and AI projects alongside industry teams, learn job-ready skills, and get placement support into top tech companies.</p>"
+   },
+   {
+    "q": "What programs does Intellea offer?",
+    "a": "<p>Intellea offers Cloud Data Engineering, AI &amp; Machine Learning, Full-Stack Development, and DevOps &amp; Cloud. Every program is taught through hands-on, real-world projects with mentors who work in the field, not theory alone.</p>"
+   },
+   {
+    "q": "Does Intellea provide placement support?",
+    "a": "<p>Yes. Placement support is included with every program, and our learners have moved into roles at companies such as Google Cloud, Microsoft, Amazon, IBM, Oracle and leading Indian tech firms.</p>"
+   },
+   {
+    "q": "What is the “Work & Learn” model?",
+    "a": "<p>Work &amp; Learn means you learn by building real industry projects from day one, guided by working professionals. You graduate with a portfolio and genuine experience, not just certificates.</p>"
+   },
+   {
+    "q": "Who are Intellea’s programs for?",
+    "a": "<p>They are designed for students, freshers and early-career professionals who want practical, job-ready skills in cloud, data engineering and AI, including those bridging the experience gap to their first tech job.</p>"
+   },
+   {
+    "q": "Where is Intellea located?",
+    "a": "<p>Intellea is in Perungudi, Chennai (Tamil Nadu, India), and runs regular weekday and weekend classroom batches at its Chennai centres in Perungudi, Anna Nagar and OMR.</p>"
+   },
+   {
+    "q": "How do I enroll or get course details?",
+    "a": "<p>Send us an enquiry at intelleatech.com, message us on WhatsApp at +91 74488 48481, or email info@intelleatech.com for course details, fees and batch timings.</p>"
+   }
+  ],
+  "moreTitle": "Still have questions?",
+  "moreText": "Our counsellors love a good chat. Get clear answers on fees, batches and placements in minutes."
+ }
+}
